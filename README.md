@@ -3,6 +3,14 @@ University project for the course "Basic Programming & Practice" at Inha Univers
 
 This repository contains the code and data needed to reproduce the analysis.
 
+## Student Names and ID Numbers:
+- Keyvan Goddard (12264787)
+- Laia Lishuang Orús Vázquez (12264626)
+- Choi Lisa (12230347)
+- Polotov Arlen (12235632)
+- Kurmanbekova Aizat (12235576)
+
+
 # 1. Title of the Project
 The Working Mother Paradox: Female Employment and Fertility in the OECD (The Case of South Korea)
 # 2. Introduction and Project Overview
