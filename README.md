@@ -1,2 +1,14 @@
 # BPP-The-Working-Mother-Paradox
-University project of the subject "Basic Programming &amp; Practice" of INHA Universe. The backrest saves the code and files needed to replicate the data analysis-oriented project. This project deals with demographic and socio-economic criticism between South Korea and other OCED countries
+University project of the subject "Basic Programming &amp; Practice" of INHA Universe. 
+The backrest saves the code and files needed to replicate the data analysis-oriented project. 
+
+# 1. Title of the Project
+The Working Mother Paradox: Female Employment and Fertility in the OECD (The Case of South Korea)
+# 2. Introduction and Project Overview
+This project addresses a critical demographic and socio-economic paradox: why does high female labor force participation lead to a drastic collapse in fertility rates in some countries (such as South Korea), while these two factors successfully coexist in others (such as Scandinavian countries)?
+
+A very low birth rate affects a country’s future workforce, its economy and its welfare system. Knowing why some countries manage to combine work and family better than others can help explain South Korea’s situation. 
+
+We will use Python to collect, clean, combine and analyze data from the OECD. We will not study only one country. Instead, we will work with data from all 38 OECD countries over the last 20–30 years. South Korea will be our main example of an extreme case, and the Scandinavian countries will act as benchmarks.
+
+We will use OECD data on fertility rates, women’s employment, working hours, the gender wage gap, university education and government spending on childcare. We expect to show that women working does not, by itself, lead to low birth rates. The problem appears when working women also face very long working hours, large wage gaps and little childcare support and that turn female employment into a barrier to childbirth.
