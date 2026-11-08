@@ -10,7 +10,7 @@ Rules for any AI tool (Claude, Copilot, Codex, Cursor, Gemini...) working in thi
 - `src/wmp/` — reusable Python code (loading, cleaning, merging, plots). Paths live in `src/wmp/paths.py`.
 - `notebooks/` — exploration and charts, named `NN_<topic>.ipynb` (e.g. `01_klowf_balanced_panel.ipynb`). Move reusable logic to `src/wmp/`.
 - `reports/figures/`, `reports/tables/` — final outputs for the report.
-- `docs/` — shared documentation (e.g. `docs/datasets/klowf_overview.md`).
+- `docs/` — shared documentation (e.g. `docs/datasets/klowf_overview.md`) and the decision log, `docs/decisions.md`.
 
 ## Conventions
 
@@ -19,6 +19,7 @@ Rules for any AI tool (Claude, Copilot, Codex, Cursor, Gemini...) working in thi
 - Prefer small, descriptively named Python functions.
 - Everything in the repository is in English: code identifiers, file names, comments, docstrings, notebook text and documentation.
 - Do not commit credentials or private data.
+- Record every decision that affects data, method, structure or conventions in `docs/decisions.md` (next `D-NNN`, newest at the bottom). Never delete an entry: mark it `Superseded by D-NNN`.
 
 ## Commit messages
 
