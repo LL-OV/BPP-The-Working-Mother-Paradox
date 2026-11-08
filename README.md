@@ -3,6 +3,30 @@ University project for the course "Basic Programming & Practice" at Inha Univers
 
 This repository contains the code and data needed to reproduce the analysis.
 
+## Project structure
+
+```
+data/
+  raw/klowf/        KLoWF downloads + codebook (not in git, KWDI licence)
+  raw/oecd/         OECD CSV downloads
+  interim/          intermediate files (not in git)
+  processed/        clean tables (processed/klowf/ not in git)
+docs/               shared documentation
+notebooks/          exploration and charts (NN_<author>_<topic>.ipynb)
+reports/            final figures and tables
+src/wmp/            reusable Python code
+```
+
+## Setup
+
+```
+py -m pip install -r requirements.txt
+py -m pip install -e .
+```
+
+The second command makes `src/wmp` importable from any notebook (`from wmp.paths import PERSON_SAV`).
+Download the KLoWF files from KWDI and unzip them into `data/raw/klowf/` (see `docs/datasets/klowf_overview.md`).
+
 ## Student Names and ID Numbers:
 - Keyvan Goddard (12264787)
 - Laia Lishuang Orús Vázquez (12264626)
