@@ -140,7 +140,8 @@ The codebook labels the `Pwei*` variables "household weight", but they are store
 
 | Concept | Variable(s) | Waves |
 |---|---|---|
-| Ever given birth / number of children | `P15PG01`, `P15PG02`, `PP15PG02` | 1–10 |
+| Ever given birth / number of children born | `P15PG01`, `P15PG02`, `PP15PG02` | asked at panel entry (wave 1, and wave 6 for the additional panel); few cases in other waves |
+| Number of children (created) | `PP15CN`; living with her / apart: `PP15CN14`, `P15CN13` | 7–10 |
 | Number of preschool children at home | `P18CN02` | 1–10 |
 | Childcare arrangements (who cares for the child) | `PP18CA07A`… | some waves only |
 | Employment status | `ECST02` (1-month basis), `ECST03`/`ECST04` (employed yes/no) | 1–10 |
@@ -152,11 +153,19 @@ The codebook labels the `Pwei*` variables "household weight", but they are store
 | Job change around childbirth | `P16WC*`, `P17WC*` | — |
 | Education | `PP02ED01` (attainment), `PP99ED15` (years) | 1–10 |
 | Marital status | `PP07ML02B` | 1–10 |
+| Lives apart from husband (married women) / reason | `P10LA01`, `P10LA02` | 1–10 |
+| Lives with spouse or not / reason (all women) | `P99LT01`, `P99LT10` | 1–2 |
+| Husband's working hours | `P09WH*` | — |
+| Household size | `HH01HZ` (household file) | 1–10 |
+| Relationship of each member to the household head (to derive family type) | `HH01RHC*` (existing members), `HH01RHD*` (new members) (household file) | 1–10 |
 | Housework time | `PP08HW*` | 7+ waves |
 | Household income | `HH03TI03` (household file) | — |
 
 `JOBWH` and `JOBSAL` are labelled "(1st–7th wave)", but the file has valid values in all 10 waves
 (about 4,000–5,600 per wave). Check comparability across waves before pooling them.
+
+There is no ready-made family-type variable. `H00TYPEww` is the household *panel* type (original
+or split-off household), not the family type. Family type has to be derived from the household roster.
 
 ## 9. Caveats
 

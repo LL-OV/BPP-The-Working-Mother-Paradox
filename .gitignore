@@ -1,8 +1,8 @@
-# Carpetes personals (no compartides amb l'equip)
+# Personal folders (not shared with the team)
 .claude/
 project/
 
-# Dades KLoWF: llicència KWDI, no es poden versionar (inclou microdades derivades)
+# KLoWF data: KWDI licence, must not be versioned (includes derived microdata)
 data/raw/klowf/*
 !data/raw/klowf/.gitkeep
 data/interim/*
@@ -10,11 +10,11 @@ data/interim/*
 data/processed/klowf/*
 !data/processed/klowf/.gitkeep
 
-# Xarxa de seguretat per si algun fitxer KLoWF acaba fora de lloc
+# Safety net in case a KLoWF file ends up in the wrong place
 *.zip
 *.sav
 
-# Python i Jupyter
+# Python and Jupyter
 __pycache__/
 *.egg-info/
 .ipynb_checkpoints/
