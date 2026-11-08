@@ -3,6 +3,30 @@ University project for the course "Basic Programming & Practice" at Inha Univers
 
 This repository contains the code and data needed to reproduce the analysis.
 
+## Project structure
+
+```
+data/
+  raw/klowf/        KLoWF downloads + codebook (not in git, KWDI licence)
+  raw/oecd/         OECD CSV downloads
+  interim/          intermediate files (not in git)
+  processed/        clean tables (processed/klowf/ not in git)
+docs/               shared documentation
+notebooks/          exploration and charts (NN_<author>_<topic>.ipynb)
+reports/            final figures and tables
+src/wmp/            reusable Python code
+```
+
+## Setup
+
+```
+py -m pip install -r requirements.txt
+py -m pip install -e .
+```
+
+The second command makes `src/wmp` importable from any notebook (`from wmp.paths import PERSON_SAV`).
+Download the KLoWF files from KWDI and unzip them into `data/raw/klowf/` (see `docs/datasets/klowf_overview.md`).
+
 ## Student Names and ID Numbers:
 - Keyvan Goddard (12264787)
 - Laia Lishuang Orús Vázquez (12264626)
@@ -21,3 +45,7 @@ A very low birth rate affects a country’s future workforce, its economy and it
 We will use Python to collect, clean, combine and analyze data from the OECD. We will not study only one country. Instead, we will work with data from all 38 OECD countries over the last 20–30 years. South Korea will be our main example of an extreme case, and the Scandinavian countries will act as benchmarks.
 
 We will use OECD data on fertility rates, women’s employment, working hours, the gender wage gap, university education and government spending on childcare. We expect to show that women working does not, by itself, lead to low birth rates. The problem appears when working women also face very long working hours, large wage gaps and little childcare support and that turn female employment into a barrier to childbirth.
+
+
+DATASET:
+- KLoWF: https://gsis.kwdi.re.kr/klowf/portal/eng/dataSet/rdssFileEngListPage.do
