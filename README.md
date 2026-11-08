@@ -12,7 +12,7 @@ data/
   interim/          intermediate files (not in git)
   processed/        clean tables (processed/klowf/ not in git)
 docs/               shared documentation
-notebooks/          exploration and charts (NN_<author>_<topic>.ipynb)
+notebooks/          exploration and charts (NN_<topic>.ipynb)
 reports/            final figures and tables
 src/wmp/            reusable Python code
 ```

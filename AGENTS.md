@@ -8,7 +8,7 @@ Rules for any AI tool (Claude, Copilot, Codex, Cursor, Gemini...) working in thi
 - `data/interim/` — intermediate files (e.g. column subsets of the KLoWF `.sav`). Git-ignored.
 - `data/processed/` — clean tables ready for analysis (`oecd/`, `klowf/`; `klowf/` is git-ignored).
 - `src/wmp/` — reusable Python code (loading, cleaning, merging, plots). Paths live in `src/wmp/paths.py`.
-- `notebooks/` — exploration and charts, named `NN_<author>_<topic>.ipynb`. One owner per notebook; move reusable logic to `src/wmp/`.
+- `notebooks/` — exploration and charts, named `NN_<topic>.ipynb` (e.g. `01_klowf_balanced_panel.ipynb`). Move reusable logic to `src/wmp/`.
 - `reports/figures/`, `reports/tables/` — final outputs for the report.
 - `docs/` — shared documentation (e.g. `docs/datasets/klowf_overview.md`).
 
