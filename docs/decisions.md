@@ -1,0 +1,160 @@
+# Decision log
+
+Record of the decisions that shape this project: data, method, repository structure and conventions.
+Add an entry whenever the team (or an AI tool on its behalf) makes such a decision; implementation
+details do not belong here. Use the next free `D-NNN`, add new entries at the bottom and never delete
+one: if a decision is replaced, set its status to `Superseded by D-NNN` and link the new entry back to it.
+
+**Status values:** `Proposed` (suggested, not yet agreed by the team), `Accepted`, `Superseded by D-NNN`.
+
+## Index
+
+| ID | Decision | Status | Date |
+|---|---|---|---|
+| [D-001](#d-001--study-all-38-oecd-countries-with-korea-as-the-extreme-case) | Study all 38 OECD countries, with Korea as the extreme case | Accepted | 2026-10-28 |
+| [D-002](#d-002--agentsmd-is-the-single-source-of-rules-for-ai-tools) | `AGENTS.md` is the single source of rules for AI tools | Accepted | 2026-10-28 |
+| [D-003](#d-003--type-only-conventional-commits-subject-line-only) | Type-only Conventional Commits, subject line only | Accepted | 2026-10-28 |
+| [D-004](#d-004--pinned-requirements-and-an-editable-wmp-package) | Pinned requirements and an editable `wmp` package | Accepted | 2026-10-28 |
+| [D-005](#d-005--klowf-data-is-never-committed) | KLoWF data is never committed | Accepted | 2026-11-08 |
+| [D-006](#d-006--claude-and-project-are-personal-folders) | `.claude/` and `project/` are personal folders | Accepted | 2026-11-08 |
+| [D-007](#d-007--data-folders-by-stage-and-source) | Data folders by stage and source | Accepted | 2026-11-08 |
+| [D-008](#d-008--all-paths-live-in-srcwmppathspy) | All paths live in `src/wmp/paths.py` | Accepted | 2026-11-08 |
+| [D-009](#d-009--rename-the-klowf-codebooks) | Rename the KLoWF codebooks | Accepted | 2026-11-08 |
+| [D-010](#d-010--everything-in-the-repository-is-in-english) | Everything in the repository is in English | Accepted | 2026-11-08 |
+| [D-011](#d-011--notebooks-are-named-nn_topicipynb) | Notebooks are named `NN_<topic>.ipynb` | Accepted | 2026-11-08 |
+| [D-012](#d-012--read-the-klowf-sav-with-pyreadstat-and-a-column-subset) | Read the KLoWF `.sav` with `pyreadstat` and a column subset | Accepted | 2026-11-08 |
+| [D-013](#d-013--use-the-unbalanced-klowf-panel-with-survey-weights) | Use the unbalanced KLoWF panel with survey weights | Proposed | 2026-11-08 |
+
+---
+
+## D-001 — Study all 38 OECD countries, with Korea as the extreme case
+
+- **Date:** 2026-10-28
+- **Status:** Accepted
+- **Context:** In South Korea rising female employment comes with a drastic fall in fertility, while in the Nordic countries the two coexist. A single-country study cannot show what makes the difference.
+- **Decision:** Use OECD data for all 38 member countries over the last 20–30 years. South Korea is the main (extreme) case and the Nordic countries are the benchmark. Indicators: fertility rate, female employment, working hours, gender wage gap, university education and public childcare spending.
+- **Consequences:** Every OECD indicator must be collected as a country × year table covering all 38 countries. KLoWF adds individual-level detail for Korea only.
+- **Source:** `README.md` (sections 1–2).
+
+## D-002 — `AGENTS.md` is the single source of rules for AI tools
+
+- **Date:** 2026-10-28 (consolidated on 2026-11-08)
+- **Status:** Accepted
+- **Context:** Team members use different AI tools (Claude, Copilot, Codex…), and each had its own guidance file (`d44e868`, `c5b750d`), so the same rule had to be kept in several places.
+- **Decision:** Shared rules (structure, data rules, commit format) live only in `AGENTS.md`. Tool-specific files only point to it.
+- **Consequences:** Any rule change is made in `AGENTS.md`, never in a tool-specific file.
+- **Source:** commits `eeba415`, `c3f2d0c`.
+
+## D-003 — Type-only Conventional Commits, subject line only
+
+- **Date:** 2026-10-28
+- **Status:** Accepted
+- **Context:** Five people commit to the same repository; history must stay readable and each commit revertible on its own.
+- **Decision:** `<type>: <subject>` with types `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `data`. No scope, imperative subject of 50 characters or fewer, no body, no footer, no trailers. One commit, one reason to change.
+- **Consequences:** Changes with two reasons are split into two commits. AI tools never commit without the user's approval.
+- **Source:** commit `eeba415`, `AGENTS.md` → Commit messages.
+
+## D-004 — Pinned requirements and an editable `wmp` package
+
+- **Date:** 2026-10-28 (package added on 2026-11-08)
+- **Status:** Accepted
+- **Context:** Everyone must get the same results on their own computer, and notebooks need to import shared code without path hacks.
+- **Decision:** Exact versions are pinned in `requirements.txt` and installed with pip. The reusable code in `src/wmp/` is installed in editable mode (`py -m pip install -e .`, configured in `pyproject.toml`).
+- **Consequences:** A new dependency is added to `requirements.txt` with an exact version. Notebooks import with `from wmp... import ...`.
+- **Source:** commits `24c3130`, `5e82251`; `README.md` → Setup.
+
+## D-005 — KLoWF data is never committed
+
+- **Date:** 2026-11-08
+- **Status:** Accepted
+- **Context:** KLoWF microdata and its codebook are distributed by KWDI under data-use terms that forbid redistribution.
+- **Decision:** Raw KLoWF files, the codebook and any person-level data derived from them stay out of git (`data/raw/klowf/`, `data/interim/`, `data/processed/klowf/`, and `*.sav` / `*.zip` as a safety net). Notebooks may only show aggregates.
+- **Consequences:** Each member downloads KLoWF from KWDI. Results from KLoWF must be reproducible from the raw files instead of shared as data.
+- **Source:** commit `a1d0750`, `.gitignore`.
+
+## D-006 — `.claude/` and `project/` are personal folders
+
+- **Date:** 2026-11-08
+- **Status:** Accepted
+- **Context:** Some members keep personal notes and tool configuration that are not useful to the rest of the team.
+- **Decision:** `.claude/` and `project/` are git-ignored. Documentation the team needs goes in `docs/`; shared rules go in `AGENTS.md`.
+- **Consequences:** Nothing in those folders can be referenced as shared documentation.
+- **Source:** commit `a1d0750`, `.gitignore`.
+
+## D-007 — Data folders by stage and source
+
+- **Date:** 2026-11-08
+- **Status:** Accepted
+- **Context:** OECD CSVs and KLoWF files were mixed in `data/raw/`, and there was no place for intermediate or clean data.
+- **Decision:** `data/raw/<source>/` (untouched downloads, never edited in place), `data/interim/` (intermediate files, git-ignored) and `data/processed/<source>/` (clean tables ready for analysis).
+- **Consequences:** Every transformation reads from `raw/` and writes to `interim/` or `processed/`, so it can be rerun from scratch.
+- **Source:** commit `b4edffa`, `AGENTS.md` → Project structure.
+
+## D-008 — All paths live in `src/wmp/paths.py`
+
+- **Date:** 2026-11-08
+- **Status:** Accepted
+- **Context:** Hard-coded relative paths break when a notebook runs from another folder or another computer.
+- **Decision:** Project paths are computed once, from the location of `src/wmp/paths.py`, and imported everywhere else (e.g. `from wmp.paths import PERSON_SAV`).
+- **Consequences:** A new data file gets a constant in `paths.py` instead of a path written inside a notebook.
+- **Source:** commit `5e82251`, `src/wmp/paths.py`.
+
+## D-009 — Rename the KLoWF codebooks
+
+- **Date:** 2026-11-08
+- **Status:** Accepted
+- **Context:** KWDI ships the codebooks as `(codebook) klowf_p_01-10(260612).xlsx` and `(codebook) klowf_h_01-10(260612).xlsx`; spaces and brackets are awkward in code and shells.
+- **Decision:** Rename them to `klowf_p_01-10_codebook_260612.xlsx` and `klowf_h_01-10_codebook_260612.xlsx`. The `.sav` folders keep the names they have in the KWDI zips.
+- **Consequences:** Each member renames the codebooks after downloading them, otherwise `PERSON_CODEBOOK` / `HOUSEHOLD_CODEBOOK` in `paths.py` do not match.
+- **Source:** `docs/datasets/klowf_overview.md`, `src/wmp/paths.py`.
+
+## D-010 — Everything in the repository is in English
+
+- **Date:** 2026-11-08
+- **Status:** Accepted
+- **Context:** The earlier rule (identifiers in English, comments and docstrings in Catalan) left text that most of the team could not read.
+- **Decision:** Code identifiers, file names, comments, docstrings, notebook text and documentation are all in English. This replaces the earlier rule, which had no entry of its own.
+- **Consequences:** Existing Catalan comments were translated (commit `8b3a0ff`).
+- **Source:** commit `7b00f49`, `AGENTS.md` → Conventions.
+
+## D-011 — Notebooks are named `NN_<topic>.ipynb`
+
+- **Date:** 2026-11-08
+- **Status:** Accepted
+- **Context:** The earlier rule (`NN_<author>_<topic>.ipynb`, one owner per notebook) tied each notebook to one owner, so others could not work on it.
+- **Decision:** Notebooks are named by number and topic only, e.g. `01_klowf_balanced_panel.ipynb`. Reusable logic moves to `src/wmp/`. This replaces the earlier rule, which had no entry of its own.
+- **Consequences:** Anyone can edit any notebook; authorship is visible in the git history.
+- **Source:** commit `1f84097`, `AGENTS.md` → Project structure.
+
+## D-012 — Read the KLoWF `.sav` with `pyreadstat` and a column subset
+
+- **Date:** 2026-11-08
+- **Status:** Accepted
+- **Context:** The KLoWF person file is 4.7 GB with 2,584 columns; loading it whole is slow and memory-hungry.
+- **Decision:** Read it with `pyreadstat.read_sav(..., usecols=[...])`, loading only the columns each analysis needs. The codes `-9` (don't know / no response) and `-8` (refused) are converted to missing values.
+- **Consequences:** `pyreadstat` is pinned in `requirements.txt`. Each analysis declares its column list explicitly.
+- **Source:** commit `1ab2c82`, `notebooks/01_klowf_balanced_panel.ipynb` (section 1).
+
+## D-013 — Use the unbalanced KLoWF panel with survey weights
+
+- **Date:** 2026-11-08
+- **Status:** Proposed
+- **Context:** Only 4,752 of 15,319 women (31%) answer all 10 waves. Keeping only them would remove the whole additional panel, over-represent older and married women, and overstate employment by about 8 percentage points in waves 1–5. Only 684 women of childbearing age (19–49) would remain by wave 10.
+- **Decision:** Keep all women (unbalanced panel). Weight cross-sections with `PweiC` (waves 1–5) or `PweiCA` (waves 6–10, both panels), and use `PweiL` for longitudinal analyses. Each analysis requires only the waves it needs. The balanced panel is used only as a robustness check.
+- **Consequences:** Every KLoWF result states which weight and which waves it uses, and the main result is rerun on the balanced panel.
+- **Source:** `notebooks/01_klowf_balanced_panel.ipynb` (section 9, Verdict).
+
+---
+
+## Template
+
+```markdown
+## D-NNN — <short decision title>
+
+- **Date:** YYYY-MM-DD
+- **Status:** Proposed | Accepted | Superseded by D-NNN
+- **Context:** Why a decision was needed (1–3 lines).
+- **Decision:** What was decided (1–3 lines).
+- **Consequences:** What changes because of it (1–3 lines).
+- **Source:** Commit hash, PR, notebook or document.
+```
