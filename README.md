@@ -21,3 +21,7 @@ A very low birth rate affects a country’s future workforce, its economy and it
 We will use Python to collect, clean, combine and analyze data from the OECD. We will not study only one country. Instead, we will work with data from all 38 OECD countries over the last 20–30 years. South Korea will be our main example of an extreme case, and the Scandinavian countries will act as benchmarks.
 
 We will use OECD data on fertility rates, women’s employment, working hours, the gender wage gap, university education and government spending on childcare. We expect to show that women working does not, by itself, lead to low birth rates. The problem appears when working women also face very long working hours, large wage gaps and little childcare support and that turn female employment into a barrier to childbirth.
+
+
+DATASET:
+- KLoWF: https://gsis.kwdi.re.kr/klowf/portal/eng/dataSet/rdssFileEngListPage.do
