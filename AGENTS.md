@@ -17,7 +17,7 @@ Rules for any AI tool (Claude, Copilot, Codex, Cursor, Gemini...) working in thi
 - KLoWF data (raw files, codebook and any person-level data derived from them) is under KWDI terms: never commit it.
 - Transformations must be reproducible from raw data, with assumptions documented.
 - Prefer small, descriptively named Python functions.
-- Code identifiers and file names in English; comments and docstrings in Catalan.
+- Everything in the repository is in English: code identifiers, file names, comments, docstrings, notebook text and documentation.
 - Do not commit credentials or private data.
 
 ## Commit messages
