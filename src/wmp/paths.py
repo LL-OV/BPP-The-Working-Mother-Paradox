@@ -1,12 +1,12 @@
-"""Camins del projecte, calculats des de la ubicació d'aquest fitxer.
+"""Project paths, computed from the location of this file.
 
-Així funcionen igual a qualsevol ordinador i des de qualsevol carpeta
-(per exemple, des d'un notebook dins de `notebooks/`).
+This way they work the same on any computer and from any folder
+(for example, from a notebook inside `notebooks/`).
 """
 
 from pathlib import Path
 
-# Arrel del repositori: src/wmp/paths.py -> tres nivells amunt
+# Repository root: src/wmp/paths.py -> three levels up
 ROOT = Path(__file__).resolve().parents[2]
 
 DATA = ROOT / "data"
@@ -22,7 +22,7 @@ REPORTS = ROOT / "reports"
 FIGURES = REPORTS / "figures"
 TABLES = REPORTS / "tables"
 
-# Fitxers KLoWF (onades 1-10), tal com surten dels zips de KWDI
+# KLoWF files (waves 1-10), as they come out of the KWDI zips
 PERSON_SAV = RAW_KLOWF / "klowf_01_10_p_E_spss" / "klowf_01_10_p_L_E.sav"
 HOUSEHOLD_SAV = RAW_KLOWF / "klowf_01_10_h_E_spss" / "klowf_01_10_h_L_E.sav"
 PERSON_CODEBOOK = RAW_KLOWF / "klowf_p_01-10_codebook_260612.xlsx"

@@ -1,5 +1,5 @@
-"""Paquet del projecte The Working Mother Paradox.
+"""The Working Mother Paradox project package.
 
-Conté les funcions reutilitzables (càrrega, neteja, combinació i gràfics)
-que fan servir els notebooks de `notebooks/`.
+Holds the reusable functions (loading, cleaning, merging and plotting)
+used by the notebooks in `notebooks/`.
 """
