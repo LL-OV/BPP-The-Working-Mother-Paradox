@@ -1,11 +1,12 @@
 # KLoWF dataset overview (waves 1–10)
 
 Overview of the KLoWF (Korean Longitudinal Survey of Women and Families) public files used in this
-project. The figures below were read from the `.sav` metadata and the English person codebook
-(`data/raw/klowf/klowf_p_01-10_codebook_260612.xlsx`). A household codebook is also available
-(`data/raw/klowf/klowf_h_01-10_codebook_260612.xlsx`) but has not been reviewed for this document yet.
+project. The figures below were read from the data files themselves and from the English person and
+household codebooks (`data/raw/klowf/klowf_p_01-10_codebook_260612.xlsx`,
+`data/raw/klowf/klowf_h_01-10_codebook_260612.xlsx`).
 KWDI ships them as `(codebook) klowf_p_01-10(260612).xlsx` and `(codebook) klowf_h_01-10(260612).xlsx`;
-they were renamed to drop spaces and brackets.
+they were renamed to drop spaces and brackets. The birth-history and job-history files (section 7)
+come without a codebook; their description comes from the variable and value labels stored in the files.
 
 ## 1. What it is
 
@@ -20,15 +21,20 @@ they were renamed to drop spaces and brackets.
 ## 2. Files (`data/raw/klowf/`, not in git)
 
 Unzip each download from KWDI into `data/raw/klowf/` and keep the folder names below. The paths
-are also defined in `src/wmp/paths.py` (`PERSON_SAV`, `HOUSEHOLD_SAV`, `PERSON_CODEBOOK`, `HOUSEHOLD_CODEBOOK`).
+are also defined in `src/wmp/paths.py` (`PERSON_SAV`, `HOUSEHOLD_SAV`, `PERSON_CODEBOOK`,
+`HOUSEHOLD_CODEBOOK`, `BIRTH_HISTORY_SAV`, `JOB_HISTORY_DTA`).
 
-| File | Level | Rows | Columns | Unique key |
-|---|---|---|---|---|
-| `klowf_01_10_p_E_spss/klowf_01_10_p_L_E.sav` (4.7 GB) | Woman × wave | 89,680 | 2,584 | `OPID` + `Pwave` |
-| `klowf_01_10_h_E_spss/klowf_01_10_h_L_E.sav` (0.6 GB) | Household × wave | 76,891 | 1,064 | `H00HHIDww` + `Hwave` |
+| File | Level | Waves | Rows | Columns | Women | Unique key |
+|---|---|---|---|---|---|---|
+| `klowf_01_10_p_E_spss/klowf_01_10_p_L_E.sav` (4.7 GB) | Woman × wave | 1–10 | 89,680 | 2,584 | 15,319 | `OPID` + `Pwave` |
+| `klowf_01_10_h_E_spss/klowf_01_10_h_L_E.sav` (0.6 GB) | Household × wave | 1–10 | 76,891 | 1,064 | — | `H00HHIDww` + `Hwave` |
+| `KLOWF_birth_history_01-08(220419)_eng_SPSS/KLOWF_birth_history_01-08(220419)_EN.sav` (2 MB) | Birth (one row per child) | 1–8 | 24,066 | 44 | 10,905 | `OPID` + `BTNUM` (= `OPIDBN`) |
+| `KLoWF_08_job history(220422)_eng_STATA/KLoWF_08_job history(220422)_eng_STATA.dta` (86 MB) | Job × wave | 1–8 | 45,322 | 236 | 9,657 | `OPID` + `JOBWAVE` + `JOBSEQ` |
 
-Both files are in long format (stacked waves). The person file contains 15,319 distinct women.
-The `_L_` in the file names means longitudinal. A variable that was not asked in a given wave is empty in that wave's rows.
+The person and household files are in long format (stacked waves). The `_L_` in their file names
+means longitudinal. A variable that was not asked in a given wave is empty in that wave's rows.
+The two history files are older releases (April 2022) and stop at wave 8 (2020–21); the folder
+names are kept as they come out of the KWDI zips, spaces and brackets included.
 
 ## 3. Waves
 
@@ -55,8 +61,20 @@ The `_L_` in the file names means longitudinal. A variable that was not asked in
   - Household file: `H00HHIDww` = the same ID; `Hwave` = wave.
 - **Person → household join:** for a person row with `Pwave = w`, join on
   `H{w:02d}HHID == H00HHID{w:02d}` together with `Hwave == w`. This matches all 89,680 person rows.
+- **Woman → her slot in the household roster:** the roster stores each member's original PID in
+  `O01ID01C1`…`C15` (existing members) and `O01ID07D1`…`D5` (new members). Every woman is found by
+  her `OPID` in one of those slots of her own household row (≥ 99.98% in every wave), so the
+  variables of that slot (e.g. `H01AGC*`, `H01JH01C*`) can be attached to her. The variables on
+  members who left or died (`H01MO*`, `H01PA*`) use another slot index (`A`, `B`, …); how it maps to
+  a member has not been verified yet.
+- **Household follow-up:** the household file only contains households that were surveyed in that
+  wave. A row of wave `w+1` carries the household's earlier IDs (`H00HHID{w}`), so the household of a
+  woman seen in wave `w` can be looked up in wave `w+1`; if it is not there, the whole household was
+  not surveyed. `H00ANww` (1 = Success, 2 = Non-success) records the household's response history.
 - **Response flags:** `WAVE1` … `WAVE10` record whether the woman responded in each wave.
   `ROUNDF` = wave of first entry.
+- **History files → person file:** every `OPID` in the birth-history and job-history files is
+  in the person file (100%). Join on `OPID`; for the job history, `JOBWAVE` corresponds to `Pwave`.
 
 ## 5. Naming convention and codes
 
@@ -115,17 +133,73 @@ Most variable names follow the pattern `<module><section><topic><number>`. For e
 
 ### Household file (1,064 variables)
 
+Counts by variable-name prefix (`H01`/`HH01`/`O01`/`E01` = A, `H02` = B, …; `H00` and the unprefixed ones = Admin).
+
 | Section | Topic | Vars |
 |---|---|---|
-| A | Household members and family. A roster with up to ~15 member slots (relationship, sex, age, education, activity…) | 826 |
-| B | Housing status | 27 |
-| C | Household income: earned, transfers, social insurance, total (`HH03TI03`) | 63 |
-| D | Household spending (`HH04LE17` = total living expenses) | 13 |
-| E | Assets and debts | 38 |
+| A | Household members and family: a roster with 15 slots for existing members (suffix `C1`…`C15`) and 5 for new members (`D1`…`D5`); also `HH01HZ` = household size | 854 |
+| B | Housing status: tenure, housing type, value/rent, moved since the last survey (`H02HS15`) and reason for moving (`H02HS15B`, waves 7–10) | 35 |
+| C | Household income: earned, financial, property, social insurance (incl. maternity pay `H03SI03H` and maternity-leave allowance `H03SI03R`), public/private transfers, total (`HH03TI03`) | 72 |
+| D | Household spending (incl. children's public/private education `H04LE03`/`H04LE04`; `HH04LE17` = total living expenses), savings | 14 |
+| E | Assets and debts | 40 |
 | F | Changes in family life due to COVID-19 | 11 |
-| Admin | IDs per wave, `Hwave`, `HDAY`, weights, `HH01HZ` = household size | ~85 |
+| Admin | IDs per wave, `H00TYPEww` (original / split-off household), `H00ANww` (surveyed or not), `HGUBUN`, `H00INYY` (year of entry), `H00CI01` (region, 17 cities/provinces), `Hwave`, `HDAY`, weights | 38 |
 
-## 7. Weights
+Roster variables, one per slot (`…C1`…`C15` / `…D1`…`D5`):
+
+| Block | Variables |
+|---|---|
+| Identity | original PID `O01ID01C*` / `O01ID07D*`, PID and member number in each wave (`H01IDwwC*`, `H01MNwwC*`), wave of first entry (`E01ID01C*`) |
+| Demographics | relationship to head (`H01RHC*`, created `HH01RHC*`), sex (`H01SXC*`), age (`H01AGC*`), year/month of birth (`H01BT02C*`, `H01BT03C*`) |
+| Education and work | highest school and completion (`H01ED01C*`, `H01ED02C*`), has a job (`H01JH01C*`), type of job (`H01CJC*`) |
+| Living arrangements | marital status (`H01ML01C*`), lives in the household or not (`H01LT02C*`), reason for temporarily living apart (`H01LA02C*`); new members: when and why they moved in (`H01JF01D*`–`H01JF03D*`) |
+| Members who left (slots `A`…`I`, not `C1`…`C15`) | year/month and reason for moving out (`H01MO01*`–`H01MO03*`: marriage, divorce, economic independence, other), year/month of death (`H01PA01*`, `H01PA02*`) |
+| Other | long-term patients and who cares for them (`H01LP*`), members from abroad (`H01FO*`) |
+
+Only 135 of the 826 variables labelled "A. Household Members and Family" have values in all 10 waves; check the per-wave counts in the codebook.
+
+## 7. History files (waves 1–8)
+
+Both files were released by KWDI in April 2022 and cover waves 1–8 only. They have no codebook:
+variable and value labels are stored in the files (`meta.column_labels`, `meta.variable_value_labels`).
+Recode `-9` / `-8` to NaN as in the main files.
+
+### Birth history (`BIRTH_HISTORY_SAV`)
+
+One row per child ever born, for the 10,905 women with at least one birth (1–9 births each,
+median 2). Read with `pyreadstat.read_sav`; labels are in English.
+
+| Block | Variables |
+|---|---|
+| Survey info | `OPID`, `ENTERW` (wave of first entry), `PwaveB_1`…`_8` (new/existing response by wave), `FIRST` / `LAST` (first / last birth) |
+| Birth | `BTNUM` (birth order), `BTY` / `BTM` (year / month, 1958–2021), `BTSEX`; `WBOD` = where the birth was recorded: 1–8 = retrospective record at entry in that wave, `w1`…`w4` (e.g. 21, 84) = new birth reported in wave `w` |
+| After the birth | breastfeeding `LACTA`, child's and mother's health `HTHBABY` / `HTHMOM` (wave 6+), postnatal depression `HTHDEP` (wave 7+) — few cases (≤ 1,243) |
+| Mother | birth year/month `MOMBTY` / `MOMBTM`, death `MOMDTY` / `MOMDTM`, first marriage `MLY` / `MLM` |
+| **Job around the birth** | `WSTAT` job changed in the year before/after the birth (1 = yes, 2 = no); if not, `WCONS` (kept the same job / stayed jobless); if yes, `WCHNG` (got a new job / quit); start of new job `WNY` / `WNM`; quit date `WSY` / `WSM`; **`WSR` main reason for quitting** (15 codes, e.g. "to devote myself to childcare", "no one to take care of the child"); job held: occupation `WCJ`, wage/non-wage `WRJ`, regular/non-regular `WES`, contract length `WET`; `WORKW` = wave the job information comes from |
+
+`WSTAT` is answered for 19,703 births (87% of births since 1990). 1,036 births are followed by
+quitting a job and 1,040 have a quit reason in `WSR`.
+
+### Job history (`JOB_HISTORY_DTA`)
+
+One row per job and wave (45,322 rows, 9,657 women): every job held at the survey, or held at the
+previous survey or started since and quit before this one. Each woman-wave has exactly one main job
+(`JOBMAIN = 1`). The number of women per wave (4,285 in wave 1 … 5,853 in wave 8) is close to the
+number of employed women in the person file. Read with `pyreadstat.read_dta`. **The value labels
+are in Korean** (despite `_eng_` in the name); the variable labels are in English.
+
+| Block | Variables |
+|---|---|
+| IDs | `OPID`, `JOBID` (person + job number), `JOBWAVE`, `JOBSEQ`, `JOBNUM` (= wave × 100 + sequence), household / person IDs per wave (`H100HHID`…, `P100ID01`…), `WAVE1`…`WAVE8`, `GUBUN` |
+| Job status | `JOBCENS` / `JOBCLASS` (previous-wave job kept or quit; new job since the last survey kept or quit; by job type), `JOBTYPE` (wage / own business / unpaid family worker / special-type), `JOBOX` (has a job at the survey), `ECST01`–`ECST05` |
+| Dates | start `JOBSTARTY` / `JOBSTARTM`, end `JOBENDY` / `JOBENDM` |
+| Job | industry `JOB_IND*`, occupation `JOB_OCC*`, weekly hours `JOBWH`, monthly pay `JOBSAL`, workplace location and commuting `JOBLO` / `JOBST`, social insurance `JOBSI*`, job search and reason for taking the job (`JOBSEARCH*`, `JOBREASON`) |
+| Wage workers | regular/non-regular `WCSEL01`, full/part-time `WCSEL03`, contract (`WCT*`), company type and size `WCKD` / `WCEMP`, union `WCUNI*`, **benefits `WCBE*`** (childbirth leave, maternity leave, husband's parental leave, childbirth subsidy, childcare cost support, workplace childcare, shorter hours for childcare…; suffix 1 = provided, 2 = received, 3 = days used) |
+| Non-wage / special-type | `NC*`, `NF*`, `SC*` |
+| Intentions | keep or change the job (`JOBMCH*` waves 6–8; `WM*`, `NM*`, `SM*` waves 1–5) |
+| **Reasons for quitting** | waves 1–5: `WRED01` (employer's demand / own will), `WRED02` (21 reasons, incl. pregnancy or childbirth, no one to look after the children, children's education, housework); waves 6–8: `JOBRED` (workplace / personal / work–family reconciliation), with details in `JOBRED01`, `JOBRED02` and `JOBRED03` (no childcare, marriage, pregnancy or childbirth, childcare, children's education…); severance and unemployment benefit (`WROUT*`, `JOBROUT*`) |
+
+## 8. Weights
 
 | Var | Type |
 |---|---|
@@ -136,7 +210,7 @@ Most variable names follow the pattern `<module><section><topic><number>`. For e
 
 The codebook labels the `Pwei*` variables "household weight", but they are stored at person level.
 
-## 8. Variables most relevant to this project
+## 9. Variables most relevant to this project
 
 | Concept | Variable(s) | Waves |
 |---|---|---|
@@ -159,7 +233,15 @@ The codebook labels the `Pwei*` variables "household weight", but they are store
 | Household size | `HH01HZ` (household file) | 1–10 |
 | Relationship of each member to the household head (to derive family type) | `HH01RHC*` (existing members), `HH01RHD*` (new members) (household file) | 1–10 |
 | Housework time | `PP08HW*` | 7+ waves |
-| Household income | `HH03TI03` (household file) | — |
+| Household income | `HH03TI03` (household file) | 1–10 |
+| Maternity pay / maternity-leave allowance received by the household | `H03SI03H`, `H03SI03R` (household file) | 3 / 4 waves |
+| Region | `H00CI01` (household file, 17 cities/provinces) | 1–10 |
+| Moved since the last survey / reason | `H02HS15`, `H02HS15B` (household file) | 9 / 7–10 |
+| Full birth history: date, order, sex of each child | `BTY`, `BTM`, `BTNUM`, `BTSEX` (birth history) | 1–8 |
+| Job change around each birth and reason for quitting | `WSTAT`, `WCONS`, `WCHNG`, `WSY`, **`WSR`** (birth history) | 1–8 |
+| Job held at the birth | `WCJ`, `WRJ`, `WES`, `WET` (birth history) | 1–8 |
+| Start and end date of every job | `JOBSTARTY`/`M`, `JOBENDY`/`M` (job history) | 1–8 |
+| Reason for quitting a job (incl. pregnancy, childbirth, childcare) | `WRED01`, `WRED02` (waves 1–5); `JOBRED`, `JOBRED01`–`03` (waves 6–8) (job history) | 1–8 |
 
 `JOBWH` and `JOBSAL` are labelled "(1st–7th wave)", but the file has valid values in all 10 waves
 (about 4,000–5,600 per wave). Check comparability across waves before pooling them.
@@ -167,13 +249,18 @@ The codebook labels the `Pwei*` variables "household weight", but they are store
 There is no ready-made family-type variable. `H00TYPEww` is the household *panel* type (original
 or split-off household), not the family type. Family type has to be derived from the household roster.
 
-## 9. Caveats
+## 10. Caveats
 
 - **Uneven coverage:** only 690 of the 2,584 person variables have responses in all 10 waves. 445 appear in a single wave, and 229 have no counted responses in the codebook. Before using a variable, check its per-wave frequency in the codebook.
 - **Panel change in wave 6:** the jump in sample size is the additional panel. Use `PweiCA` for
   cross-sections that pool both panels, and `PGUBUN` to separate them.
 - **Skip logic:** many sections only apply to subgroups (married, mothers of preschool children, wage
   workers…). An empty value usually means "not asked", not missing at random.
+- **History files stop at wave 8.** Births and job spells after 2021 are only in the main files
+  (e.g. `PP15CN`, `ECST03`), and the 2022 release may differ slightly from the 2026 release of the
+  main files. Check counts before combining them.
+- **Korean value labels in the job history.** Translate the codes you use (the same questions have
+  English labels in the person codebook, e.g. `WCSEL01`, `WCBE051`).
 - **Size:** the person file is 4.7 GB. Read only the columns you need:
   `pyreadstat.read_sav(path, usecols=[...])`, or `metadataonly=True` to list the variables.
 - **Licence:** the raw data and codebook are distributed under KWDI terms. Do not commit them, or any
