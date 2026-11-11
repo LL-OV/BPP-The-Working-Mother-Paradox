@@ -24,6 +24,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-011](#d-011--notebooks-are-named-nn_topicipynb) | Notebooks are named `NN_<topic>.ipynb` | Accepted | 2026-11-08 |
 | [D-012](#d-012--read-the-klowf-sav-with-pyreadstat-and-a-column-subset) | Read the KLoWF `.sav` with `pyreadstat` and a column subset | Accepted | 2026-11-08 |
 | [D-013](#d-013--use-the-unbalanced-klowf-panel-with-survey-weights) | Use the unbalanced KLoWF panel with survey weights | Proposed | 2026-11-08 |
+| [D-014](#d-014--define-panel-exits-as-transitions-and-classify-them-with-the-next-household-roster) | Define panel exits as transitions and classify them with the next household roster | Proposed | 2026-11-11 |
 
 ---
 
@@ -143,6 +144,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** Keep all women (unbalanced panel). Weight cross-sections with `PweiC` (waves 1–5) or `PweiCA` (waves 6–10, both panels), and use `PweiL` for longitudinal analyses. Each analysis requires only the waves it needs. The balanced panel is used only as a robustness check.
 - **Consequences:** Every KLoWF result states which weight and which waves it uses, and the main result is rerun on the balanced panel.
 - **Source:** `notebooks/01_klowf_balanced_panel.ipynb` (section 9, Verdict).
+
+## D-014 — Define panel exits as transitions and classify them with the next household roster
+
+- **Date:** 2026-11-11
+- **Status:** Proposed
+- **Context:** KLoWF has no variable that says why a woman leaves the survey, but the household roster of the next wave records what happened to each member.
+- **Decision:** An exit is a transition: the woman answers wave `w` and not `w+1` (w = 1–9; permanent if she never answers again). Each exit is classified with the roster of wave `w+1`: household not surveyed, lives there but not interviewed, temporarily apart, moved out (with reason) or died (`H01LT02C*`, `H01LA02C*`, `H01MO03*`). The helpers live in `src/wmp/klowf.py`.
+- **Consequences:** Attrition analyses use these definitions (`transitions`, `roster_status`). For 88% of the exits (lost household or not interviewed) the reason stays unknown.
+- **Source:** `notebooks/02_klowf_attrition.ipynb`.
 
 ---
 
