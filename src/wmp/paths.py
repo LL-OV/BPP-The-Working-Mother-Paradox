@@ -27,3 +27,9 @@ PERSON_SAV = RAW_KLOWF / "klowf_01_10_p_E_spss" / "klowf_01_10_p_L_E.sav"
 HOUSEHOLD_SAV = RAW_KLOWF / "klowf_01_10_h_E_spss" / "klowf_01_10_h_L_E.sav"
 PERSON_CODEBOOK = RAW_KLOWF / "klowf_p_01-10_codebook_260612.xlsx"
 HOUSEHOLD_CODEBOOK = RAW_KLOWF / "klowf_h_01-10_codebook_260612.xlsx"
+
+# KLoWF history files (waves 1-8, 2022 release), as they come out of the KWDI zips
+BIRTH_HISTORY_SAV = (RAW_KLOWF / "KLOWF_birth_history_01-08(220419)_eng_SPSS"
+                     / "KLOWF_birth_history_01-08(220419)_EN.sav")
+JOB_HISTORY_DTA = (RAW_KLOWF / "KLoWF_08_job history(220422)_eng_STATA"
+                   / "KLoWF_08_job history(220422)_eng_STATA.dta")
