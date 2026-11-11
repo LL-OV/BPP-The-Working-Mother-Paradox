@@ -65,8 +65,14 @@ names are kept as they come out of the KWDI zips, spaces and brackets included.
   `O01ID01C1`…`C15` (existing members) and `O01ID07D1`…`D5` (new members). Every woman is found by
   her `OPID` in one of those slots of her own household row (≥ 99.98% in every wave), so the
   variables of that slot (e.g. `H01AGC*`, `H01JH01C*`) can be attached to her. The variables on
-  members who left or died (`H01MO*`, `H01PA*`) use another slot index (`A`, `B`, …); how it maps to
-  a member has not been verified yet.
+  members who left or died (`H01MO*`, `H01PA*`) use letters instead: `A`…`I`, `A0` = existing
+  members 1…10 (codebook label "Existing household member 1…10"; counts match `H01LT02C`). Members
+  11–15 have no such variables.
+- **What happened to a member since the last wave:** `H01LT02C*` = 1 lives in the household,
+  2 temporarily lives apart (reason `H01LA02C*`: work, study, medical treatment…), 3 moved out
+  (reason `H01MO03*`: marriage, divorce, economic independence, other), 4 died (date `H01PA01*`).
+  A woman who answered wave `w` but not `w+1` can be looked up in the roster of `w+1` this way
+  (see `notebooks/02_klowf_attrition.ipynb`).
 - **Household follow-up:** the household file only contains households that were surveyed in that
   wave. A row of wave `w+1` carries the household's earlier IDs (`H00HHID{w}`), so the household of a
   woman seen in wave `w` can be looked up in wave `w+1`; if it is not there, the whole household was
@@ -153,7 +159,7 @@ Roster variables, one per slot (`…C1`…`C15` / `…D1`…`D5`):
 | Demographics | relationship to head (`H01RHC*`, created `HH01RHC*`), sex (`H01SXC*`), age (`H01AGC*`), year/month of birth (`H01BT02C*`, `H01BT03C*`) |
 | Education and work | highest school and completion (`H01ED01C*`, `H01ED02C*`), has a job (`H01JH01C*`), type of job (`H01CJC*`) |
 | Living arrangements | marital status (`H01ML01C*`), lives in the household or not (`H01LT02C*`), reason for temporarily living apart (`H01LA02C*`); new members: when and why they moved in (`H01JF01D*`–`H01JF03D*`) |
-| Members who left (slots `A`…`I`, not `C1`…`C15`) | year/month and reason for moving out (`H01MO01*`–`H01MO03*`: marriage, divorce, economic independence, other), year/month of death (`H01PA01*`, `H01PA02*`) |
+| Members who left (letters `A`…`I`, `A0` = members 1…10) | year/month and reason for moving out (`H01MO01*`–`H01MO03*`: marriage, divorce, economic independence, other), year/month of death (`H01PA01*`, `H01PA02*`) |
 | Other | long-term patients and who cares for them (`H01LP*`), members from abroad (`H01FO*`) |
 
 Only 135 of the 826 variables labelled "A. Household Members and Family" have values in all 10 waves; check the per-wave counts in the codebook.
