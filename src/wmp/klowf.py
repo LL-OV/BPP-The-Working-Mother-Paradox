@@ -55,6 +55,21 @@ def load_job_history(columns):
     return _read(pyreadstat.read_dta, JOB_HISTORY_DTA, columns)
 
 
+def birth_dates(births):
+    """Add `birth_date` and `month_known` to the birth history.
+
+    The day of birth is not recorded, so every birth is dated on the 15th of its month. When the
+    month is unknown (`BTM` missing) the birth is dated mid-year (15 July). Births without a year
+    are dropped.
+    """
+    b = births.dropna(subset=["BTY"]).copy()
+    b["month_known"] = b["BTM"].between(1, 12)
+    month = b["BTM"].where(b["month_known"], 7).astype(int)
+    b["birth_date"] = pd.to_datetime(pd.DataFrame({"year": b["BTY"].astype(int),
+                                                   "month": month, "day": 15}))
+    return b
+
+
 def presence_matrix(person):
     """Woman x wave table: True if the woman has a row (answered) in that wave."""
     return (person.assign(_present=True)
