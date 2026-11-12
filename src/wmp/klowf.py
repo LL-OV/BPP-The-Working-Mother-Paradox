@@ -137,3 +137,36 @@ def smd(data, var, group):
     b = data.loc[~data[group], var].astype(float).dropna()
     pooled_sd = np.sqrt((a.var() + b.var()) / 2)
     return (a.mean() - b.mean()) / pooled_sd
+
+
+def _strata_stats(data, var, group, strata):
+    """Per stratum: mean of each group, pooled SD and size of the `group` True side."""
+    rows = []
+    for key, g in data.groupby(strata):
+        a = g.loc[g[group], var].astype(float).dropna()
+        b = g.loc[~g[group], var].astype(float).dropna()
+        if len(a) < 2 or len(b) < 2:
+            continue
+        rows.append({"stratum": key, "mean_true": a.mean(), "mean_false": b.mean(),
+                     "sd": np.sqrt((a.var() + b.var()) / 2), "n_true": len(a)})
+    stats = pd.DataFrame(rows)
+    stats["weight"] = stats["n_true"] / stats["n_true"].sum()
+    return stats
+
+
+def smd_within(data, var, group, strata="Pwave"):
+    """Standardised mean difference of `var` between `group` True and False, within strata.
+
+    The difference of means is computed in each stratum (e.g. each wave) and averaged with the
+    stratum distribution of the `group` True side; it is divided by the pooled SD averaged the
+    same way. Differences in the strata mix of the two groups therefore do not enter the result.
+    """
+    s = _strata_stats(data, var, group, strata)
+    diff = (s["mean_true"] - s["mean_false"]) @ s["weight"]
+    return diff / (s["sd"] @ s["weight"])
+
+
+def means_within(data, var, group, strata="Pwave"):
+    """Means of `var` for `group` True and False, both standardised to the strata mix of True."""
+    s = _strata_stats(data, var, group, strata)
+    return pd.Series({True: s["mean_true"] @ s["weight"], False: s["mean_false"] @ s["weight"]})
