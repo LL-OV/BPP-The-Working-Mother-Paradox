@@ -23,7 +23,9 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-010](#d-010--everything-in-the-repository-is-in-english) | Everything in the repository is in English | Accepted | 2026-11-08 |
 | [D-011](#d-011--notebooks-are-named-nn_topicipynb) | Notebooks are named `NN_<topic>.ipynb` | Accepted | 2026-11-08 |
 | [D-012](#d-012--read-the-klowf-sav-with-pyreadstat-and-a-column-subset) | Read the KLoWF `.sav` with `pyreadstat` and a column subset | Accepted | 2026-11-08 |
-| [D-013](#d-013--use-the-unbalanced-klowf-panel-with-survey-weights) | Use the unbalanced KLoWF panel with survey weights | Proposed | 2026-11-08 |
+| [D-013](#d-013--use-the-unbalanced-klowf-panel-with-survey-weights) | Use the unbalanced KLoWF panel with survey weights | Accepted | 2026-11-08 |
+| [D-014](#d-014--define-panel-exits-as-transitions-and-classify-them-with-the-next-household-roster) | Define panel exits as transitions and classify them with the next household roster | Accepted | 2026-11-11 |
+| [D-015](#d-015--figures-in-one-svg-folder-per-notebook-committed-to-git) | Figures in one SVG folder per notebook, committed to git | Accepted | 2026-11-12 |
 
 ---
 
@@ -138,11 +140,29 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 ## D-013 — Use the unbalanced KLoWF panel with survey weights
 
 - **Date:** 2026-11-08
-- **Status:** Proposed
+- **Status:** Accepted
 - **Context:** Only 4,752 of 15,319 women (31%) answer all 10 waves. Keeping only them would remove the whole additional panel, over-represent older and married women, and overstate employment by about 8 percentage points in waves 1–5. Only 684 women of childbearing age (19–49) would remain by wave 10.
 - **Decision:** Keep all women (unbalanced panel). Weight cross-sections with `PweiC` (waves 1–5) or `PweiCA` (waves 6–10, both panels), and use `PweiL` for longitudinal analyses. Each analysis requires only the waves it needs. The balanced panel is used only as a robustness check.
 - **Consequences:** Every KLoWF result states which weight and which waves it uses, and the main result is rerun on the balanced panel.
 - **Source:** `notebooks/01_klowf_balanced_panel.ipynb` (section 9, Verdict).
+
+## D-014 — Define panel exits as transitions and classify them with the next household roster
+
+- **Date:** 2026-11-11
+- **Status:** Accepted
+- **Context:** KLoWF has no variable that says why a woman leaves the survey, but the household roster of the next wave records what happened to each member.
+- **Decision:** An exit is a transition: the woman answers wave `w` and not `w+1` (w = 1–9; permanent if she never answers again). Each exit is classified with the roster of wave `w+1`: household not surveyed, lives there but not interviewed, temporarily apart, moved out (with reason) or died (`H01LT02C*`, `H01LA02C*`, `H01MO03*`). The helpers live in `src/wmp/klowf.py`.
+- **Consequences:** Attrition analyses use these definitions (`transitions`, `roster_status`). For 88% of the exits (lost household or not interviewed) the reason stays unknown.
+- **Source:** `notebooks/02_klowf_attrition.ipynb`.
+
+## D-015 — Figures in one SVG folder per notebook, committed to git
+
+- **Date:** 2026-11-12
+- **Status:** Accepted
+- **Context:** Notebook charts were only visible inside the executed notebook, and running the KLoWF notebooks needs the licensed raw files and several minutes.
+- **Decision:** Each notebook saves its figures in `reports/figures/<notebook name>/` (e.g. `reports/figures/02_klowf_attrition/`), as SVG, with `wmp.plots.save_figure`, and the figures are committed. They only show aggregates. The SVG output is deterministic (no date, fixed ids), so a figure only changes in git when its data changes.
+- **Consequences:** The team and the report can use the figures without running the notebooks. Charts share the style and palette in `src/wmp/plots.py`.
+- **Source:** `AGENTS.md` → Project structure, `notebooks/02_klowf_attrition.ipynb`.
 
 ---
 
