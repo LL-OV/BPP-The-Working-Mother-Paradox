@@ -23,7 +23,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-010](#d-010--everything-in-the-repository-is-in-english) | Everything in the repository is in English | Accepted | 2026-11-08 |
 | [D-011](#d-011--notebooks-are-named-nn_topicipynb) | Notebooks are named `NN_<topic>.ipynb` | Accepted | 2026-11-08 |
 | [D-012](#d-012--read-the-klowf-sav-with-pyreadstat-and-a-column-subset) | Read the KLoWF `.sav` with `pyreadstat` and a column subset | Accepted | 2026-11-08 |
-| [D-013](#d-013--use-the-unbalanced-klowf-panel-with-survey-weights) | Use the unbalanced KLoWF panel with survey weights | Proposed | 2026-11-08 |
+| [D-013](#d-013--use-the-unbalanced-klowf-panel-with-survey-weights) | Use the unbalanced KLoWF panel with survey weights | Accepted | 2026-11-08 |
 | [D-014](#d-014--define-panel-exits-as-transitions-and-classify-them-with-the-next-household-roster) | Define panel exits as transitions and classify them with the next household roster | Accepted | 2026-11-11 |
 
 ---
@@ -139,7 +139,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 ## D-013 — Use the unbalanced KLoWF panel with survey weights
 
 - **Date:** 2026-11-08
-- **Status:** Proposed
+- **Status:** Accepted
 - **Context:** Only 4,752 of 15,319 women (31%) answer all 10 waves. Keeping only them would remove the whole additional panel, over-represent older and married women, and overstate employment by about 8 percentage points in waves 1–5. Only 684 women of childbearing age (19–49) would remain by wave 10.
 - **Decision:** Keep all women (unbalanced panel). Weight cross-sections with `PweiC` (waves 1–5) or `PweiCA` (waves 6–10, both panels), and use `PweiL` for longitudinal analyses. Each analysis requires only the waves it needs. The balanced panel is used only as a robustness check.
 - **Consequences:** Every KLoWF result states which weight and which waves it uses, and the main result is rerun on the balanced panel.
