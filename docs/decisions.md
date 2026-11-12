@@ -25,6 +25,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-012](#d-012--read-the-klowf-sav-with-pyreadstat-and-a-column-subset) | Read the KLoWF `.sav` with `pyreadstat` and a column subset | Accepted | 2026-11-08 |
 | [D-013](#d-013--use-the-unbalanced-klowf-panel-with-survey-weights) | Use the unbalanced KLoWF panel with survey weights | Accepted | 2026-11-08 |
 | [D-014](#d-014--define-panel-exits-as-transitions-and-classify-them-with-the-next-household-roster) | Define panel exits as transitions and classify them with the next household roster | Accepted | 2026-11-11 |
+| [D-015](#d-015--figures-in-one-svg-folder-per-notebook-committed-to-git) | Figures in one SVG folder per notebook, committed to git | Accepted | 2026-11-12 |
 
 ---
 
@@ -153,6 +154,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** An exit is a transition: the woman answers wave `w` and not `w+1` (w = 1–9; permanent if she never answers again). Each exit is classified with the roster of wave `w+1`: household not surveyed, lives there but not interviewed, temporarily apart, moved out (with reason) or died (`H01LT02C*`, `H01LA02C*`, `H01MO03*`). The helpers live in `src/wmp/klowf.py`.
 - **Consequences:** Attrition analyses use these definitions (`transitions`, `roster_status`). For 88% of the exits (lost household or not interviewed) the reason stays unknown.
 - **Source:** `notebooks/02_klowf_attrition.ipynb`.
+
+## D-015 — Figures in one SVG folder per notebook, committed to git
+
+- **Date:** 2026-11-12
+- **Status:** Accepted
+- **Context:** Notebook charts were only visible inside the executed notebook, and running the KLoWF notebooks needs the licensed raw files and several minutes.
+- **Decision:** Each notebook saves its figures in `reports/figures/<notebook name>/` (e.g. `reports/figures/02_klowf_attrition/`), as SVG, with `wmp.plots.save_figure`, and the figures are committed. They only show aggregates. The SVG output is deterministic (no date, fixed ids), so a figure only changes in git when its data changes.
+- **Consequences:** The team and the report can use the figures without running the notebooks. Charts share the style and palette in `src/wmp/plots.py`.
+- **Source:** `AGENTS.md` → Project structure, `notebooks/02_klowf_attrition.ipynb`.
 
 ---
 

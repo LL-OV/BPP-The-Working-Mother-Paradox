@@ -10,6 +10,7 @@ Rules for any AI tool (Claude, Copilot, Codex, Cursor, Gemini...) working in thi
 - `src/wmp/` — reusable Python code (loading, cleaning, merging, plots). Paths live in `src/wmp/paths.py`.
 - `notebooks/` — exploration and charts, named `NN_<topic>.ipynb` (e.g. `01_klowf_balanced_panel.ipynb`). Move reusable logic to `src/wmp/`.
 - `reports/figures/`, `reports/tables/` — final outputs for the report.
+  Figures go in one subfolder per notebook, named like the notebook (`reports/figures/02_klowf_attrition/`), as SVG, and are committed. Save them with `wmp.plots.save_figure`.
 - `docs/` — shared documentation (e.g. `docs/datasets/klowf_overview.md`) and the decision log, `docs/decisions.md`.
 
 ## Conventions
