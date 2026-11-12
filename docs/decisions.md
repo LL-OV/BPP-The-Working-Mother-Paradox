@@ -26,6 +26,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-013](#d-013--use-the-unbalanced-klowf-panel-with-survey-weights) | Use the unbalanced KLoWF panel with survey weights | Accepted | 2026-11-08 |
 | [D-014](#d-014--define-panel-exits-as-transitions-and-classify-them-with-the-next-household-roster) | Define panel exits as transitions and classify them with the next household roster | Accepted | 2026-11-11 |
 | [D-015](#d-015--figures-in-one-svg-folder-per-notebook-committed-to-git) | Figures in one SVG folder per notebook, committed to git | Accepted | 2026-11-12 |
+| [D-016](#d-016--use-the-stata-version-of-the-klowf-job-history) | Use the STATA version of the KLoWF job history | Accepted | 2026-11-11 |
 
 ---
 
@@ -163,6 +164,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** Each notebook saves its figures in `reports/figures/<notebook name>/` (e.g. `reports/figures/02_klowf_attrition/`), as SVG, with `wmp.plots.save_figure`, and the figures are committed. They only show aggregates. The SVG output is deterministic (no date, fixed ids), so a figure only changes in git when its data changes.
 - **Consequences:** The team and the report can use the figures without running the notebooks. Charts share the style and palette in `src/wmp/plots.py`.
 - **Source:** `AGENTS.md` → Project structure, `notebooks/02_klowf_attrition.ipynb`.
+
+## D-016 — Use the STATA version of the KLoWF job history
+
+- **Date:** 2026-11-11
+- **Status:** Accepted
+- **Context:** KWDI offers the job history (waves 1–8, 2022 release) in SPSS and STATA formats. The SPSS download failed, so the `.sav` version could not be obtained.
+- **Decision:** Use the STATA file `KLoWF_08_job history(220422)_eng_STATA.dta`, read with `pyreadstat.read_dta`. All other KLoWF files stay `.sav`.
+- **Consequences:** `paths.py` exposes it as `JOB_HISTORY_DTA` (not `_SAV`), and each member must download the STATA zip. Its value labels are in Korean, so the codes in use must be translated. The D-012 rules (column subset, -9/-8 converted to missing values) still apply.
+- **Source:** commit `e91dc33`, `docs/datasets/klowf_overview.md` (Job history).
 
 ---
 

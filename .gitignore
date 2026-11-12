@@ -13,6 +13,7 @@ data/processed/klowf/*
 # Safety net in case a KLoWF file ends up in the wrong place
 *.zip
 *.sav
+*.dta
 
 # Python and Jupyter
 __pycache__/
