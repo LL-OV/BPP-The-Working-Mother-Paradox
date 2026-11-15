@@ -17,7 +17,8 @@ MISSING_CODES = [-9, -8]
 # Household roster: original PID of existing members (slots C1..C15) and the status of each
 # member in the current wave (1 lives here, 2 temporarily apart, 3 moved out, 4 died).
 ROSTER_SLOTS = list(range(1, 16))
-LIVING_STATUS = {1: "lives in the household", 2: "temporarily apart",
+LIVES_HERE, TEMPORARILY_APART = 1, 2
+LIVING_STATUS = {LIVES_HERE: "lives in the household", TEMPORARILY_APART: "temporarily apart",
                  3: "moved out", 4: "died"}
 # Reason for moving out is stored per member with letters: A..I = members 1..9, A0 = member 10
 MOVED_OUT_SUFFIX = {i: s for i, s in enumerate([*"ABCDEFGHI", "A0"], start=1)}
@@ -140,10 +141,227 @@ def roster_status(transit, person, household):
 def roster_columns():
     """Household columns needed by `roster_status`."""
     return (["Hwave", *[f"H00HHID{w:02d}" for w in WAVES]]
-            + [f"O01ID01C{i}" for i in ROSTER_SLOTS]
-            + [f"H01LT02C{i}" for i in ROSTER_SLOTS]
-            + [f"H01LA02C{i}" for i in ROSTER_SLOTS]
+            + _roster_columns("O01ID01", new_members=False)
+            + _roster_columns("H01LT02", new_members=False)
+            + _roster_columns("H01LA02", new_members=False)
             + [f"H01MO03{s}" for s in MOVED_OUT_SUFFIX.values()])
+
+
+# --- Woman x wave panel -------------------------------------------------------------------------
+
+NEW_MEMBER_SLOTS = list(range(1, 6))
+# Created relationship to the household head (HH01RHC* / HH01RHD*; 5 = the head)
+CHILD, SPOUSE = 6, 7
+OTHER_KIN = [1, 2, 3, 4, 8, 9, 10, 11, 12, 13, 14, 15, 997]   # 998 = non-relative cohabitant
+# A household member lives there or temporarily lives apart: this is the definition behind
+# HH01HZ (it matches the roster count in 100% of households but 3).
+MEMBER_STATUS = [LIVES_HERE, TEMPORARILY_APART]
+PANEL_TYPE = {1: "existing", 2: "additional"}   # PGUBUN
+FAMILY_TYPES = ["one person", "couple only", "couple with children", "single parent",
+                "extended family", "other"]
+
+MARITAL_STATUS = {1: "never married", 2: "married", 3: "separated", 4: "divorced", 5: "widowed"}
+EMPLOYMENT_STATUS = {1: "employed", 2: "unemployed", 3: "inactive"}
+# Code 2 is labelled "Preschool" in English but 초졸 (primary school graduate) in Korean
+EDUCATION = {1: "no schooling", 2: "primary school", 3: "middle school", 4: "high school",
+             5: "2-3 year college", 6: "university", 7: "graduate school"}
+SPOUSE_APART_REASON = {1: "husband's job", 2: "own job", 3: "children's education",
+                       4: "caring for family", 5: "study", 6: "financial difficulties",
+                       7: "health", 8: "military service", 9: "other"}
+SPOUSAL_ARRANGEMENTS = ["lives with spouse", "lives apart from spouse", "separated", "no spouse"]
+REGION = {1: "Seoul", 2: "Busan", 3: "Daegu", 4: "Incheon", 5: "Gwangju", 6: "Daejeon",
+          7: "Ulsan", 8: "Gyeonggi", 9: "Gangwon", 10: "Chungbuk", 11: "Chungnam", 12: "Jeonbuk",
+          13: "Jeonnam", 14: "Gyeongbuk", 15: "Gyeongnam", 16: "Jeju", 17: "Sejong"}
+LAST_HISTORY_WAVE = 8   # the birth history stops at wave 8
+
+PANEL_PERSON_COLUMNS = (["OPID", "Pwave", "PDAY", "P99AG", "PGUBUN", "PP02ED01", "PP07ML02B",
+                         "P10LA01", "P10LA02", "ECST02", "ECST03", "JOBWH", "P15PG01",
+                         "PP15PG02", "PP15CN",
+                         "PweiC", "PweiCA", "PweiL"]
+                        + [f"H{w:02d}HHID" for w in WAVES])
+
+
+def _roster_columns(prefix, new_members=True):
+    """Names of a roster variable for the existing member slots (C1..C15) and, unless
+    `new_members` is False, the new member slots (D1..D5)."""
+    return ([f"{prefix}C{i}" for i in ROSTER_SLOTS]
+            + ([f"{prefix}D{i}" for i in NEW_MEMBER_SLOTS] if new_members else []))
+
+
+def panel_household_columns():
+    """Household columns needed by `build_panel`."""
+    return (["Hwave", "HH01HZ", "H00CI01", *[f"H00HHID{w:02d}" for w in WAVES]]
+            + _roster_columns("HH01RH") + _roster_columns("H01LT02"))
+
+
+def attach_household(person, household, columns):
+    """Add household `columns` to each person row (person `HwwHHID` == household `H00HHIDww`, same wave)."""
+    parts = []
+    for w, rows in person.groupby("Pwave"):
+        h = (household.loc[household["Hwave"] == w, [f"H00HHID{w:02d}", *columns]]
+                      .set_index(f"H00HHID{w:02d}"))
+        parts.append(rows.join(h, on=f"H{w:02d}HHID"))
+    return pd.concat(parts).sort_index()
+
+
+def family_type(household):
+    """Family type of each household row, from the members' relationship to the household head.
+
+    Members are those who live in the household or temporarily live apart (`MEMBER_STATUS`).
+    Non-relative cohabitants (code 998) are ignored. Priority: one person; extended family (any
+    relative other than the head, spouse and children, e.g. parents, grandchildren, in-laws,
+    siblings); couple with children; couple only; single parent (head with children, no spouse);
+    other (head with non-relatives only, or no head recorded).
+    """
+    status = household[_roster_columns("H01LT02")].to_numpy()
+    relation = household[_roster_columns("HH01RH")].to_numpy()
+    member = np.isin(status, MEMBER_STATUS)
+
+    def has(codes):
+        return (member & np.isin(relation, codes)).any(axis=1)
+
+    spouse, child = has([SPOUSE]), has([CHILD])
+    kind = np.select(
+        [member.sum(axis=1) == 1, has(OTHER_KIN), spouse & child, spouse, child],
+        FAMILY_TYPES[:-1], default=FAMILY_TYPES[-1])
+    return pd.Series(pd.Categorical(kind, categories=FAMILY_TYPES), index=household.index)
+
+
+def coresident_size(household):
+    """Number of members who live in the household now (without those temporarily apart)."""
+    return pd.Series((household[_roster_columns("H01LT02")].to_numpy() == LIVES_HERE).sum(axis=1),
+                     index=household.index)
+
+
+def children_ever_born(person, births):
+    """Number of children each woman has given birth to by her interview, per wave.
+
+    Waves 1-8: births in the birth history dated on or before the interview date (`person` needs an
+    `interview_date` column, see `interview_dates`; see `birth_dates` for how births are dated). A woman with no row in the birth history has 0
+    children unless she ever answered `P15PG01` = 1 (has given birth), and women with an undated
+    birth get NaN in waves 1-8.
+    Waves 9-10 (after the birth history): the count of her previous wave plus the births she
+    reports since then (`P15PG01` = 1 has given birth, `PP15PG02` how many; 0 if `P15PG01` = 2).
+    In waves 2-8 these new births match the increase of the birth-history count in 99.9% of the
+    cases. In her first interview the same questions give her lifetime births (99.5-99.9% match
+    with the birth history in waves 2-8). The first interview is her first row in the person
+    file, not `ROUNDF`, which is the wave she entered the sample and often precedes it.
+    Returns `OPID`, `Pwave`, `children`, `children_source` and `children_pp15cn` (`PP15CN` as is;
+    it differs from the birth history in 13% of the cases and is not used for `children`).
+    """
+    dated = birth_dates(births)
+    in_history = set(births["OPID"])
+    undated = set(births.loc[births["BTY"].isna(), "OPID"])
+    reported_birth = set(person.loc[person["P15PG01"] == 1, "OPID"])
+
+    early = person.loc[person["Pwave"] <= LAST_HISTORY_WAVE, ["OPID", "Pwave", "interview_date"]]
+    pairs = early.merge(dated[["OPID", "birth_date"]], on="OPID", how="inner")
+    born = pairs["birth_date"] <= pairs["interview_date"]
+    count = born.groupby([pairs["OPID"], pairs["Pwave"]]).sum().rename("history_count")
+    early = early.join(count, on=["OPID", "Pwave"])
+    no_history = ~early["OPID"].isin(in_history)
+    early.loc[no_history, "history_count"] = 0
+    no_births_known = no_history & early["OPID"].isin(reported_birth)
+    early.loc[no_births_known | early["OPID"].isin(undated), "history_count"] = np.nan
+
+    out = (person[["OPID", "Pwave", "P15PG01", "PP15PG02", "PP15CN"]]
+           .merge(early[["OPID", "Pwave", "history_count"]], on=["OPID", "Pwave"], how="left")
+           .sort_values(["OPID", "Pwave"]))
+    # Births reported in this wave: since the previous wave, or lifetime births in her first interview
+    reported = out["PP15PG02"].where(out["P15PG01"] == 1, 0.0).where(out["P15PG01"].isin([1, 2]))
+    first_interview = out.groupby("OPID")["Pwave"].transform("min")
+    previous, children = {}, []
+    for opid, wave, first, history, new in zip(out["OPID"], out["Pwave"], first_interview,
+                                               out["history_count"], reported):
+        if wave <= LAST_HISTORY_WAVE:
+            value = history
+        elif wave == first:
+            value = new
+        else:
+            value = previous.get(opid, np.nan) + new
+        previous[opid] = value
+        children.append(value)
+    out["children"] = children
+    out["children_source"] = np.where(out["Pwave"] <= LAST_HISTORY_WAVE,
+                                      "birth history", "previous wave + new births")
+    return (out.rename(columns={"PP15CN": "children_pp15cn"})
+               [["OPID", "Pwave", "children", "children_source", "children_pp15cn"]])
+
+
+def spousal_arrangement(person):
+    """Living arrangement with the spouse: from marital status `PP07ML02B` and, for married
+    women, whether they live apart from the husband (`P10LA01`)."""
+    married = person["PP07ML02B"] == 2
+    kind = np.select(
+        [married & (person["P10LA01"] == 2), married & (person["P10LA01"] == 1),
+         person["PP07ML02B"] == 3, person["PP07ML02B"].isin([1, 4, 5])],
+        SPOUSAL_ARRANGEMENTS, default="")
+    return pd.Series(pd.Categorical(kind, categories=SPOUSAL_ARRANGEMENTS), index=person.index)
+
+
+def _labelled(values, labels, ordered=True):
+    """Codes -> categorical with the given labels (unlisted codes become NaN)."""
+    return pd.Categorical(values.map(labels), categories=list(labels.values()), ordered=ordered)
+
+
+def interview_dates(person):
+    """Interview date of each person row (`PDAY` is text `YYYY-MM-DD`)."""
+    return pd.to_datetime(person["PDAY"].str.strip(), format="%Y-%m-%d")
+
+
+def build_panel():
+    """Clean woman x wave panel (one row per woman and wave) with the variables of the analysis.
+
+    Reads the person and household files and the birth history; see `children_ever_born`,
+    `family_type` and `spousal_arrangement` for the derived variables. Household variables follow
+    the KLoWF definition of a member (lives there or temporarily apart), like `HH01HZ`.
+    """
+    person = load_person(PANEL_PERSON_COLUMNS)
+    person["interview_date"] = interview_dates(person)
+
+    household = load_household(panel_household_columns())
+    household["family_type"] = family_type(household)
+    household["household_coresident"] = coresident_size(household)
+    person = attach_household(person, household,
+                              ["HH01HZ", "H00CI01", "family_type", "household_coresident"])
+
+    births = load_birth_history(["OPID", "BTY", "BTM"])
+    children = children_ever_born(person, births)
+    person = person.merge(children, on=["OPID", "Pwave"], how="left", validate="one_to_one")
+
+    employed = person["ECST03"] == 1
+    panel = pd.DataFrame({
+        "OPID": person["OPID"],
+        "Pwave": person["Pwave"],
+        "interview_date": person["interview_date"],
+        "age": person["P99AG"],
+        # PGUBUN exists from wave 6, when the additional panel joined: earlier rows are all existing
+        "panel": person["PGUBUN"].where(person["Pwave"] >= 6, 1).map(PANEL_TYPE).astype("category"),
+        "education": _labelled(person["PP02ED01"], EDUCATION),
+        "region": _labelled(person["H00CI01"], REGION, ordered=False),
+        "children": person["children"],
+        "children_source": person["children_source"].astype("category"),
+        "children_pp15cn": person["children_pp15cn"],
+        "employment_status": _labelled(person["ECST02"], EMPLOYMENT_STATUS),
+        "employed": person["ECST03"].map({1: True, 2: False}).astype("boolean"),
+        "weekly_hours": person["JOBWH"].where(employed),
+        "marital_status": _labelled(person["PP07ML02B"], MARITAL_STATUS),
+        "spousal_arrangement": spousal_arrangement(person),
+        "spouse_apart_reason": _labelled(person["P10LA02"], SPOUSE_APART_REASON, ordered=False),
+        "family_type": person["family_type"],
+        "household_size": person["HH01HZ"],
+        "household_coresident": person["household_coresident"],
+        "weight_cross": person["PweiC"],
+        "weight_cross_pooled": person["PweiCA"],
+        "weight_long": person["PweiL"],
+    })
+    return panel.sort_values(["OPID", "Pwave"]).reset_index(drop=True)
+
+
+def cross_section_weight(panel):
+    """Cross-sectional weight of each panel row (D-013): `weight_cross` in waves 1-5 and
+    `weight_cross_pooled` (existing + additional panel) in waves 6-10."""
+    return panel["weight_cross"].where(panel["Pwave"] <= 5, panel["weight_cross_pooled"])
 
 
 def smd(data, var, group):

@@ -33,3 +33,6 @@ BIRTH_HISTORY_SAV = (RAW_KLOWF / "KLOWF_birth_history_01-08(220419)_eng_SPSS"
                      / "KLOWF_birth_history_01-08(220419)_EN.sav")
 JOB_HISTORY_DTA = (RAW_KLOWF / "KLoWF_08_job history(220422)_eng_STATA"
                    / "KLoWF_08_job history(220422)_eng_STATA.dta")
+
+# Clean woman x wave panel built by `wmp.klowf.build_panel` (git-ignored: derived microdata)
+KLOWF_PANEL = PROCESSED_KLOWF / "klowf_panel.parquet"
