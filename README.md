@@ -27,6 +27,11 @@ py -m pip install -e .
 The second command makes `src/wmp` importable from any notebook (`from wmp.paths import PERSON_SAV`).
 Download the KLoWF files from KWDI and unzip them into `data/raw/klowf/` (see `docs/datasets/klowf_overview.md`).
 
+The clean KLoWF woman × wave panel (`data/processed/klowf/klowf_panel.parquet`) is not in the
+repository, because it is licensed person-level data: run `notebooks/04_klowf_panel.ipynb` to
+build it on your computer. Why it is not shared and the steps to rebuild it are in
+`docs/datasets/klowf_overview.md` (section 10).
+
 ## Student Names and ID Numbers:
 - Keyvan Goddard (12264787)
 - Laia Lishuang Orús Vázquez (12264626)

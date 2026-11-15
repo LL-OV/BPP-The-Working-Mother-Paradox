@@ -257,7 +257,68 @@ The codebook labels the `Pwei*` variables "household weight", but they are store
 There is no ready-made family-type variable. `H00TYPEww` is the household *panel* type (original
 or split-off household), not the family type. Family type has to be derived from the household roster.
 
-## 10. Caveats
+## 10. Clean woman × wave panel
+
+`wmp.klowf.build_panel()` combines the person file, the household file and the birth history
+into one row per woman and wave (89,680 rows, 22 columns). `notebooks/04_klowf_panel.ipynb`
+builds it, checks it and saves it as `data/processed/klowf/klowf_panel.parquet` (`KLOWF_PANEL`,
+about 2.5 MB, git-ignored: it is person-level data). The job history is not used yet.
+
+| Column | Definition |
+|---|---|
+| `OPID`, `Pwave`, `interview_date` | Keys and interview date (`PDAY`, format `YYYY-MM-DD`) |
+| `age`, `panel`, `education`, `region` | `P99AG`; `PGUBUN` (exists from wave 6; earlier rows are all the existing panel); `PP02ED01`; `H00CI01` |
+| `children` | Children ever born by the interview. Waves 1–8: birth history (births dated on or before the interview). Waves 9–10: previous count + births reported since then (`P15PG01`, `PP15PG02`); in the first interview these questions give lifetime births |
+| `children_pp15cn` | `PP15CN` as is (waves 7–10); differs from the birth history in 13–16% of rows and is not used for `children` |
+| `employment_status`, `employed` | `ECST02` (employed / unemployed / inactive), `ECST03` (employed yes/no) |
+| `weekly_hours` | `JOBWH`, employed women only (`ECST03` = 1) |
+| `marital_status`, `spousal_arrangement`, `spouse_apart_reason` | `PP07ML02B`; lives with spouse / lives apart from spouse (`P10LA01`) / separated / no spouse; `P10LA02` |
+| `family_type` | Household seen from its head (`HH01RHC*`, `HH01RHD*`): one person, couple only, couple with children, single parent, extended family, other |
+| `household_size`, `household_coresident` | `HH01HZ` (members living there or temporarily apart); members living there now |
+| `weight_cross`, `weight_cross_pooled`, `weight_long` | `PweiC`, `PweiCA`, `PweiL`; `wmp.klowf.cross_section_weight` picks the cross-sectional weight by wave (D-013) |
+
+Value labels to know: `PP02ED01` = 2 is labelled "Preschool" in English but 초졸 (primary school
+graduate) in Korean; the panel uses "primary school". `HH01HZ` counts the members who live in the
+household **or temporarily live apart** (status 1 or 2 in `H01LT02C*`/`H01LT02D*`), not only those
+living there.
+
+### Why the panel file is not shared
+
+The panel is not in git and must not be sent to anyone, even inside the team or in a private
+repository:
+
+- **Licence.** It has one row per woman and wave with her interview date, age, region, marital
+  status, children and household composition. That is person-level data derived from KLoWF, and
+  the KWDI terms do not allow redistributing it (D-005).
+- **It cannot be taken back.** A committed file stays in the git history and in every clone,
+  even after it is deleted.
+- **It is not needed.** Everyone who works with KLoWF already downloads the raw files from KWDI,
+  and the same code rebuilds exactly the same panel in a few minutes.
+
+What is shared instead: the code (`wmp.klowf.build_panel`), the notebook, and the aggregate
+outputs in `reports/tables/04_klowf_panel/` and `reports/figures/04_klowf_panel/`. To use the
+results per wave, the table is enough; nothing needs to be run.
+
+### How to rebuild it
+
+1. Register at the KWDI download page (section 1), accept the data-use terms and download the
+   person file, the household file and the birth history (the job history is not needed yet).
+2. Unzip them into `data/raw/klowf/`, keeping the folder names of the zips (section 2).
+3. Install the environment from the repository root (`README.md` → Setup):
+   `py -m pip install -r requirements.txt` and `py -m pip install -e .`
+4. Run `notebooks/04_klowf_panel.ipynb` from top to bottom (about 3–6 minutes, mostly reading the
+   4.7 GB person file). Its checks stop it if anything differs, and it writes
+   `data/processed/klowf/klowf_panel.parquet`.
+5. Load it in any notebook:
+
+   ```python
+   import pandas as pd
+   from wmp.paths import KLOWF_PANEL
+
+   panel = pd.read_parquet(KLOWF_PANEL)
+   ```
+
+## 11. Caveats
 
 - **Uneven coverage:** only 690 of the 2,584 person variables have responses in all 10 waves. 445 appear in a single wave, and 229 have no counted responses in the codebook. Before using a variable, check its per-wave frequency in the codebook.
 - **Panel change in wave 6:** the jump in sample size is the additional panel. Use `PweiCA` for
