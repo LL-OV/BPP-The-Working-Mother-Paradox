@@ -78,7 +78,9 @@ names are kept as they come out of the KWDI zips, spaces and brackets included.
   woman seen in wave `w` can be looked up in wave `w+1`; if it is not there, the whole household was
   not surveyed. `H00ANww` (1 = Success, 2 = Non-success) records the household's response history.
 - **Response flags:** `WAVE1` … `WAVE10` record whether the woman responded in each wave.
-  `ROUNDF` = wave of first entry.
+  `ROUNDF` = wave in which she entered the sample. It is not always her first interview: in 12% of
+  the person rows her first row in the file is a later wave (e.g. women listed in a wave-1
+  household who were first interviewed in wave 2). Use her first row for the first interview.
 - **History files → person file:** every `OPID` in the birth-history and job-history files is
   in the person file (100%). Join on `OPID`; for the job history, `JOBWAVE` corresponds to `Pwave`.
 
