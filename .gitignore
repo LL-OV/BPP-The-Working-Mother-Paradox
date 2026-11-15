@@ -14,6 +14,7 @@ data/processed/klowf/*
 *.zip
 *.sav
 *.dta
+*.parquet
 
 # Python and Jupyter
 __pycache__/
