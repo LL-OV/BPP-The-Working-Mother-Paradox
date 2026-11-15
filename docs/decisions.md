@@ -28,6 +28,9 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-015](#d-015--figures-in-one-svg-folder-per-notebook-committed-to-git) | Figures in one SVG folder per notebook, committed to git | Accepted | 2026-11-12 |
 | [D-016](#d-016--use-the-stata-version-of-the-klowf-job-history) | Use the STATA version of the KLoWF job history | Accepted | 2026-11-11 |
 | [D-017](#d-017--clean-oecd-education-table-wide-no-imputation-status-per-value) | Clean OECD education table: wide, no imputation, status per value | Accepted | 2026-11-15 |
+| [D-018](#d-018--one-clean-klowf-woman--wave-panel-saved-as-parquet) | One clean KLoWF woman × wave panel, saved as Parquet | Accepted | 2026-11-15 |
+| [D-019](#d-019--children-ever-born-from-the-birth-history-extended-with-births-reported-each-wave) | Children ever born from the birth history, extended with births reported each wave | Accepted | 2026-11-15 |
+| [D-020](#d-020--family-type-and-household-size-follow-the-klowf-household-member-definition) | Family type and household size follow the KLoWF household-member definition | Accepted | 2026-11-15 |
 
 ---
 
@@ -183,6 +186,33 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** One row per country-year for the 38 member countries (aggregate removed), one column per education level, and one `<level>_status` column (`normal`, `break`, `other_category`, `missing`, `confidential`, `no_row`). Gaps stay NaN: no interpolation and no value derived from the other levels. Japan 2025 upper secondary, which already adds up to 100 with tertiary, is flagged `other_category`.
 - **Consequences:** `data/processed/oecd/oecd_female_education_attainment_1996_2025.csv` holds every published value unchanged. Analyses filter by the status columns (e.g. exclude `break` years for trends), and any imputation is an explicit, separate decision.
 - **Source:** `notebooks/03_oecd_female_education_cleaning.ipynb`, `docs/datasets/oecd_female_education_rate_overview.md`.
+
+## D-018 — One clean KLoWF woman × wave panel, saved as Parquet
+
+- **Date:** 2026-11-15
+- **Status:** Accepted
+- **Context:** Each notebook read and cleaned its own columns from the four KLoWF files (5.3 GB). Merging every column of every file would give a multi-GB table, mostly empty, and the files have different units (woman, household, birth, job).
+- **Decision:** `wmp.klowf.build_panel()` builds one row per woman and wave (89,680 rows, 22 columns: keys, context, weights and the six analysis parameters) from the person file, household file and birth history. It is saved as `data/processed/klowf/klowf_panel.parquet` (`KLOWF_PANEL`, about 2.5 MB); `pyarrow` is added to `requirements.txt`.
+- **Consequences:** Later KLoWF analyses start from the panel instead of the raw files. It is person-level data: git-ignored like the rest of `data/processed/klowf/` (D-005), with `*.parquet` ignored as a safety net. Published tables hide shares based on fewer than 10 women.
+- **Source:** `notebooks/04_klowf_panel.ipynb`, `docs/datasets/klowf_overview.md` (section 10).
+
+## D-019 — Children ever born from the birth history, extended with births reported each wave
+
+- **Date:** 2026-11-15
+- **Status:** Accepted
+- **Context:** The birth history stops at wave 8. The created variable `PP15CN` (waves 7–10) differs from it in 13% of the rows, and adding up its increases between waves inflates the count (1.82 → 2.04 children in two waves for women aged 54 on average).
+- **Decision:** Waves 1–8: births in the birth history dated on or before the interview. Waves 9–10: the previous count plus the births reported since the last interview (`P15PG01`, `PP15PG02`), which match the birth-history increase in 99.9% of the cases in waves 2–8. At a woman's first interview (her first row, not `ROUNDF`) these questions give lifetime births. `PP15CN` is kept only for comparison.
+- **Consequences:** `children` never decreases within a woman and is missing for 0.7% of rows. The count is a stock (all women, all ages), not a fertility rate.
+- **Source:** `src/wmp/klowf.py` (`children_ever_born`), `notebooks/04_klowf_panel.ipynb` (sections 2–3).
+
+## D-020 — Family type and household size follow the KLoWF household-member definition
+
+- **Date:** 2026-11-15
+- **Status:** Accepted
+- **Context:** KLoWF has no family-type variable. `HH01HZ` (household size) counts the members who live in the household or temporarily live apart; counting only those living there differs in 11% of households and leaves 962 without a head.
+- **Decision:** A household member lives there or temporarily apart (`H01LT02C*`/`D*` = 1 or 2), as in `HH01HZ`. Family type is derived from the members' relationship to the head (`HH01RHC*`, `HH01RHD*`), in this order: one person, extended family (any relative other than spouse and children), couple with children, couple only, single parent, other; non-relatives are ignored. Spousal arrangement: lives with spouse or apart (`P10LA01`), separated, no spouse.
+- **Consequences:** Family type describes the woman's household seen from its head, so an adult daughter living with her widowed mother is in a "single parent" household. `household_coresident` keeps the count of members living there now.
+- **Source:** `src/wmp/klowf.py` (`family_type`, `spousal_arrangement`), `docs/datasets/klowf_overview.md` (section 10).
 
 ---
 
