@@ -27,6 +27,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-014](#d-014--define-panel-exits-as-transitions-and-classify-them-with-the-next-household-roster) | Define panel exits as transitions and classify them with the next household roster | Accepted | 2026-11-11 |
 | [D-015](#d-015--figures-in-one-svg-folder-per-notebook-committed-to-git) | Figures in one SVG folder per notebook, committed to git | Accepted | 2026-11-12 |
 | [D-016](#d-016--use-the-stata-version-of-the-klowf-job-history) | Use the STATA version of the KLoWF job history | Accepted | 2026-11-11 |
+| [D-017](#d-017--clean-oecd-education-table-wide-no-imputation-status-per-value) | Clean OECD education table: wide, no imputation, status per value | Accepted | 2026-11-15 |
 
 ---
 
@@ -173,6 +174,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** Use the STATA file `KLoWF_08_job history(220422)_eng_STATA.dta`, read with `pyreadstat.read_dta`. All other KLoWF files stay `.sav`.
 - **Consequences:** `paths.py` exposes it as `JOB_HISTORY_DTA` (not `_SAV`), and each member must download the STATA zip. Its value labels are in Korean, so the codes in use must be translated. The D-012 rules (column subset, -9/-8 converted to missing values) still apply.
 - **Source:** commit `e91dc33`, `docs/datasets/klowf_overview.md` (Job history).
+
+## D-017 — Clean OECD education table: wide, no imputation, status per value
+
+- **Date:** 2026-11-15
+- **Status:** Accepted
+- **Context:** The OECD female educational attainment file is SDMX long format with 502 gaps out of 3,510 cells, a status flag that does not always match the gaps, about a third of the values flagged as series breaks, and the OECD aggregate mixed with the countries.
+- **Decision:** One row per country-year for the 38 member countries (aggregate removed), one column per education level, and one `<level>_status` column (`normal`, `break`, `other_category`, `missing`, `confidential`, `no_row`). Gaps stay NaN: no interpolation and no value derived from the other levels. Japan 2025 upper secondary, which already adds up to 100 with tertiary, is flagged `other_category`.
+- **Consequences:** `data/processed/oecd/oecd_female_education_attainment_1996_2025.csv` holds every published value unchanged. Analyses filter by the status columns (e.g. exclude `break` years for trends), and any imputation is an explicit, separate decision.
+- **Source:** `notebooks/03_oecd_female_education_cleaning.ipynb`, `docs/datasets/oecd_female_education_rate_overview.md`.
 
 ---
 
