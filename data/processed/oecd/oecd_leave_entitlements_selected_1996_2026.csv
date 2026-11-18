@@ -1,0 +1,1179 @@
+country,year,maternity_paid_weeks,maternity_paid_weeks_status,maternity_leave_weeks,maternity_leave_weeks_status,parental_protected_weeks,parental_protected_weeks_status
+Australia,1996,0.0,reported,0.0,reported,52.0,reported
+Australia,1997,0.0,reported,0.0,reported,52.0,reported
+Australia,1998,0.0,reported,0.0,reported,52.0,reported
+Australia,1999,0.0,reported,0.0,reported,52.0,reported
+Australia,2000,0.0,reported,0.0,reported,52.0,reported
+Australia,2001,0.0,reported,0.0,reported,52.0,reported
+Australia,2002,0.0,reported,0.0,reported,52.0,reported
+Australia,2003,0.0,reported,0.0,reported,52.0,reported
+Australia,2004,0.0,reported,0.0,reported,52.0,reported
+Australia,2005,0.0,reported,0.0,reported,52.0,reported
+Australia,2006,0.0,reported,6.0,reported,46.0,reported
+Australia,2007,0.0,reported,6.0,reported,46.0,reported
+Australia,2008,0.0,reported,6.0,reported,46.0,reported
+Australia,2009,0.0,reported,6.0,reported,46.0,reported
+Australia,2010,0.0,reported,6.0,reported,46.0,reported
+Australia,2011,18.0,reported,18.0,reported,34.0,reported
+Australia,2012,18.0,reported,18.0,reported,34.0,reported
+Australia,2013,18.0,reported,18.0,reported,34.0,reported
+Australia,2014,18.0,reported,18.0,reported,34.0,reported
+Australia,2015,18.0,reported,18.0,reported,34.0,reported
+Australia,2016,18.0,reported,18.0,reported,34.0,reported
+Australia,2017,18.0,reported,18.0,reported,34.0,reported
+Australia,2018,18.0,reported,18.0,reported,34.0,reported
+Australia,2019,18.0,reported,18.0,reported,34.0,reported
+Australia,2020,18.0,reported,18.0,reported,34.0,reported
+Australia,2021,12.0,reported,12.0,reported,40.0,reported
+Australia,2022,12.0,reported,12.0,reported,40.0,reported
+Australia,2023,12.0,reported,12.0,reported,40.0,reported
+Australia,2024,2.0,reported,2.0,reported,50.0,reported
+Australia,2025,2.0,reported,2.0,reported,50.0,reported
+Australia,2026,3.0,reported,3.0,reported,49.0,reported
+Austria,1996,16.0,reported,16.0,reported,96.0,reported
+Austria,1997,16.0,reported,16.0,reported,70.0,reported
+Austria,1998,16.0,reported,16.0,reported,70.0,reported
+Austria,1999,16.0,reported,16.0,reported,70.0,reported
+Austria,2000,16.0,reported,16.0,reported,70.0,reported
+Austria,2001,16.0,reported,16.0,reported,70.0,reported
+Austria,2002,16.0,reported,16.0,reported,70.0,reported
+Austria,2003,16.0,reported,16.0,reported,70.0,reported
+Austria,2004,16.0,reported,16.0,reported,70.0,reported
+Austria,2005,16.0,reported,16.0,reported,70.0,reported
+Austria,2006,16.0,reported,16.0,reported,70.0,reported
+Austria,2007,16.0,reported,16.0,reported,70.0,reported
+Austria,2008,16.0,reported,16.0,reported,83.0,reported
+Austria,2009,16.0,reported,16.0,reported,83.0,reported
+Austria,2010,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2011,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2012,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2013,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2014,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2015,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2016,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2017,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2018,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2019,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2020,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2021,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2022,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2023,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2024,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2025,16.0,reported,16.0,reported,87.33333400000001,reported
+Austria,2026,16.0,reported,16.0,reported,87.33333400000001,reported
+Belgium,1996,15.0,reported,15.0,reported,0.0,reported
+Belgium,1997,15.0,reported,15.0,reported,0.0,reported
+Belgium,1998,15.0,reported,15.0,reported,13.0,reported
+Belgium,1999,15.0,reported,15.0,reported,13.0,reported
+Belgium,2000,15.0,reported,15.0,reported,13.0,reported
+Belgium,2001,15.0,reported,15.0,reported,13.0,reported
+Belgium,2002,15.0,reported,15.0,reported,13.0,reported
+Belgium,2003,15.0,reported,15.0,reported,13.0,reported
+Belgium,2004,15.0,reported,15.0,reported,13.0,reported
+Belgium,2005,15.0,reported,15.0,reported,13.0,reported
+Belgium,2006,15.0,reported,15.0,reported,13.0,reported
+Belgium,2007,15.0,reported,15.0,reported,13.0,reported
+Belgium,2008,15.0,reported,15.0,reported,13.0,reported
+Belgium,2009,15.0,reported,15.0,reported,13.0,reported
+Belgium,2010,15.0,reported,15.0,reported,13.0,reported
+Belgium,2011,15.0,reported,15.0,reported,13.0,reported
+Belgium,2012,15.0,reported,15.0,reported,17.333,reported
+Belgium,2013,15.0,reported,15.0,reported,17.333,reported
+Belgium,2014,15.0,reported,15.0,reported,17.333,reported
+Belgium,2015,15.0,reported,15.0,reported,17.333,reported
+Belgium,2016,15.0,reported,15.0,reported,17.333,reported
+Belgium,2017,15.0,reported,15.0,reported,17.333,reported
+Belgium,2018,15.0,reported,15.0,reported,17.333,reported
+Belgium,2019,15.0,reported,15.0,reported,17.333,reported
+Belgium,2020,15.0,reported,15.0,reported,17.333,reported
+Belgium,2021,15.0,reported,15.0,reported,17.333,reported
+Belgium,2022,15.0,reported,15.0,reported,17.333,reported
+Belgium,2023,15.0,reported,15.0,reported,17.333,reported
+Belgium,2024,15.0,reported,15.0,reported,17.333,reported
+Belgium,2025,15.0,reported,15.0,reported,17.333,reported
+Belgium,2026,15.0,reported,15.0,reported,17.333,reported
+Canada,1996,17.0,reported,17.0,reported,10.0,reported
+Canada,1997,17.0,reported,17.0,reported,10.0,reported
+Canada,1998,17.0,reported,17.0,reported,10.0,reported
+Canada,1999,17.0,reported,17.0,reported,10.0,reported
+Canada,2000,17.0,reported,17.0,reported,10.0,reported
+Canada,2001,17.0,reported,17.0,reported,35.0,reported
+Canada,2002,17.0,reported,17.0,reported,35.0,reported
+Canada,2003,17.0,reported,17.0,reported,35.0,reported
+Canada,2004,17.0,reported,17.0,reported,35.0,reported
+Canada,2005,17.0,reported,17.0,reported,35.0,reported
+Canada,2006,17.0,reported,17.0,reported,35.0,reported
+Canada,2007,17.0,reported,17.0,reported,35.0,reported
+Canada,2008,17.0,reported,17.0,reported,35.0,reported
+Canada,2009,17.0,reported,17.0,reported,35.0,reported
+Canada,2010,17.0,reported,17.0,reported,35.0,reported
+Canada,2011,17.0,reported,17.0,reported,35.0,reported
+Canada,2012,17.0,reported,17.0,reported,35.0,reported
+Canada,2013,17.0,reported,17.0,reported,35.0,reported
+Canada,2014,17.0,reported,17.0,reported,35.0,reported
+Canada,2015,17.0,reported,17.0,reported,35.0,reported
+Canada,2016,17.0,reported,17.0,reported,35.0,reported
+Canada,2017,16.0,reported,16.0,reported,35.0,reported
+Canada,2018,16.0,reported,16.0,reported,61.0,reported
+Canada,2019,16.0,reported,16.0,reported,61.0,reported
+Canada,2020,16.0,reported,16.0,reported,61.0,reported
+Canada,2021,16.0,reported,16.0,reported,61.0,reported
+Canada,2022,16.0,reported,16.0,reported,61.0,reported
+Canada,2023,16.0,reported,16.0,reported,61.0,reported
+Canada,2024,16.0,reported,16.0,reported,61.0,reported
+Canada,2025,16.0,reported,16.0,reported,61.0,reported
+Canada,2026,16.0,reported,16.0,reported,61.0,reported
+Chile,1996,18.0,reported,18.0,reported,0.0,reported
+Chile,1997,18.0,reported,18.0,reported,0.0,reported
+Chile,1998,18.0,reported,18.0,reported,0.0,reported
+Chile,1999,18.0,reported,18.0,reported,0.0,reported
+Chile,2000,18.0,reported,18.0,reported,0.0,reported
+Chile,2001,18.0,reported,18.0,reported,0.0,reported
+Chile,2002,18.0,reported,18.0,reported,0.0,reported
+Chile,2003,18.0,reported,18.0,reported,0.0,reported
+Chile,2004,18.0,reported,18.0,reported,0.0,reported
+Chile,2005,18.0,reported,18.0,reported,0.0,reported
+Chile,2006,18.0,reported,18.0,reported,0.0,reported
+Chile,2007,18.0,reported,18.0,reported,0.0,reported
+Chile,2008,18.0,reported,18.0,reported,0.0,reported
+Chile,2009,18.0,reported,18.0,reported,0.0,reported
+Chile,2010,18.0,reported,18.0,reported,0.0,reported
+Chile,2011,18.0,reported,18.0,reported,0.0,reported
+Chile,2012,18.0,reported,18.0,reported,12.0,reported
+Chile,2013,18.0,reported,18.0,reported,12.0,reported
+Chile,2014,18.0,reported,18.0,reported,12.0,reported
+Chile,2015,18.0,reported,18.0,reported,12.0,reported
+Chile,2016,18.0,reported,18.0,reported,12.0,reported
+Chile,2017,18.0,reported,18.0,reported,12.0,reported
+Chile,2018,18.0,reported,18.0,reported,12.0,reported
+Chile,2019,18.0,reported,18.0,reported,12.0,reported
+Chile,2020,18.0,reported,18.0,reported,12.0,reported
+Chile,2021,18.0,reported,18.0,reported,12.0,reported
+Chile,2022,18.0,reported,18.0,reported,12.0,reported
+Chile,2023,18.0,reported,18.0,reported,12.0,reported
+Chile,2024,18.0,reported,18.0,reported,12.0,reported
+Chile,2025,18.0,reported,18.0,reported,12.0,reported
+Chile,2026,18.0,reported,18.0,reported,12.0,reported
+Colombia,1996,12.0,reported,12.0,reported,0.0,reported
+Colombia,1997,12.0,reported,12.0,reported,0.0,reported
+Colombia,1998,12.0,reported,12.0,reported,0.0,reported
+Colombia,1999,12.0,reported,12.0,reported,0.0,reported
+Colombia,2000,12.0,reported,12.0,reported,0.0,reported
+Colombia,2001,12.0,reported,12.0,reported,0.0,reported
+Colombia,2002,12.0,reported,12.0,reported,0.0,reported
+Colombia,2003,12.0,reported,12.0,reported,0.0,reported
+Colombia,2004,12.0,reported,12.0,reported,0.0,reported
+Colombia,2005,12.0,reported,12.0,reported,0.0,reported
+Colombia,2006,12.0,reported,12.0,reported,0.0,reported
+Colombia,2007,12.0,reported,12.0,reported,0.0,reported
+Colombia,2008,12.0,reported,12.0,reported,0.0,reported
+Colombia,2009,12.0,reported,12.0,reported,0.0,reported
+Colombia,2010,12.0,reported,12.0,reported,0.0,reported
+Colombia,2011,14.0,reported,14.0,reported,0.0,reported
+Colombia,2012,14.0,reported,14.0,reported,0.0,reported
+Colombia,2013,14.0,reported,14.0,reported,0.0,reported
+Colombia,2014,14.0,reported,14.0,reported,0.0,reported
+Colombia,2015,14.0,reported,14.0,reported,0.0,reported
+Colombia,2016,14.0,reported,14.0,reported,0.0,reported
+Colombia,2017,18.0,reported,18.0,reported,0.0,reported
+Colombia,2018,18.0,reported,18.0,reported,0.0,reported
+Colombia,2019,18.0,reported,18.0,reported,0.0,reported
+Colombia,2020,18.0,reported,18.0,reported,0.0,reported
+Colombia,2021,18.0,reported,18.0,reported,0.0,reported
+Colombia,2022,18.0,reported,18.0,reported,0.0,reported
+Colombia,2023,18.0,reported,18.0,reported,0.0,reported
+Colombia,2024,18.0,reported,18.0,reported,0.0,reported
+Colombia,2025,18.0,reported,18.0,reported,0.0,reported
+Colombia,2026,18.0,reported,18.0,reported,0.0,reported
+Costa Rica,1996,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,1997,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,1998,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,1999,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2000,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2001,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2002,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2003,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2004,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2005,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2006,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2007,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2008,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2009,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2010,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2011,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2012,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2013,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2014,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2015,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2016,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2017,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2018,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2019,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2020,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2021,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2022,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2023,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2024,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2025,17.32,reported,17.32,reported,0.0,reported
+Costa Rica,2026,17.32,reported,17.32,reported,0.0,reported
+Czechia,1996,28.0,reported,28.0,reported,136.0,reported
+Czechia,1997,28.0,reported,28.0,reported,136.0,reported
+Czechia,1998,28.0,reported,28.0,reported,136.0,reported
+Czechia,1999,28.0,reported,28.0,reported,136.0,reported
+Czechia,2000,28.0,reported,28.0,reported,136.0,reported
+Czechia,2001,28.0,reported,28.0,reported,136.0,reported
+Czechia,2002,28.0,reported,28.0,reported,136.0,reported
+Czechia,2003,28.0,reported,28.0,reported,136.0,reported
+Czechia,2004,28.0,reported,28.0,reported,136.0,reported
+Czechia,2005,28.0,reported,28.0,reported,136.0,reported
+Czechia,2006,28.0,reported,28.0,reported,136.0,reported
+Czechia,2007,28.0,reported,28.0,reported,136.0,reported
+Czechia,2008,28.0,reported,28.0,reported,136.0,reported
+Czechia,2009,28.0,reported,28.0,reported,136.0,reported
+Czechia,2010,28.0,reported,28.0,reported,136.0,reported
+Czechia,2011,28.0,reported,28.0,reported,136.0,reported
+Czechia,2012,28.0,reported,28.0,reported,136.0,reported
+Czechia,2013,28.0,reported,28.0,reported,136.0,reported
+Czechia,2014,28.0,reported,28.0,reported,136.0,reported
+Czechia,2015,28.0,reported,28.0,reported,136.0,reported
+Czechia,2016,28.0,reported,28.0,reported,136.0,reported
+Czechia,2017,28.0,reported,28.0,reported,136.0,reported
+Czechia,2018,28.0,reported,28.0,reported,136.0,reported
+Czechia,2019,28.0,reported,28.0,reported,136.0,reported
+Czechia,2020,28.0,reported,28.0,reported,136.0,reported
+Czechia,2021,28.0,reported,28.0,reported,136.0,reported
+Czechia,2022,28.0,reported,28.0,reported,136.0,reported
+Czechia,2023,28.0,reported,28.0,reported,136.0,reported
+Czechia,2024,28.0,reported,28.0,reported,136.0,reported
+Czechia,2025,28.0,reported,28.0,reported,136.0,reported
+Czechia,2026,28.0,reported,28.0,reported,136.0,reported
+Denmark,1996,18.0,reported,18.0,reported,10.0,reported
+Denmark,1997,18.0,reported,18.0,reported,10.0,reported
+Denmark,1998,18.0,reported,18.0,reported,10.0,reported
+Denmark,1999,18.0,reported,18.0,reported,10.0,reported
+Denmark,2000,18.0,reported,18.0,reported,10.0,reported
+Denmark,2001,18.0,reported,18.0,reported,10.0,reported
+Denmark,2002,18.0,reported,18.0,reported,32.0,reported
+Denmark,2003,18.0,reported,18.0,reported,32.0,reported
+Denmark,2004,18.0,reported,18.0,reported,32.0,reported
+Denmark,2005,18.0,reported,18.0,reported,32.0,reported
+Denmark,2006,18.0,reported,18.0,reported,32.0,reported
+Denmark,2007,18.0,reported,18.0,reported,32.0,reported
+Denmark,2008,18.0,reported,18.0,reported,32.0,reported
+Denmark,2009,18.0,reported,18.0,reported,32.0,reported
+Denmark,2010,18.0,reported,18.0,reported,32.0,reported
+Denmark,2011,18.0,reported,18.0,reported,32.0,reported
+Denmark,2012,18.0,reported,18.0,reported,32.0,reported
+Denmark,2013,18.0,reported,18.0,reported,32.0,reported
+Denmark,2014,18.0,reported,18.0,reported,32.0,reported
+Denmark,2015,18.0,reported,18.0,reported,32.0,reported
+Denmark,2016,18.0,reported,18.0,reported,32.0,reported
+Denmark,2017,18.0,reported,18.0,reported,32.0,reported
+Denmark,2018,18.0,reported,18.0,reported,32.0,reported
+Denmark,2019,18.0,reported,18.0,reported,32.0,reported
+Denmark,2020,18.0,reported,18.0,reported,32.0,reported
+Denmark,2021,18.0,reported,18.0,reported,32.0,reported
+Denmark,2022,18.0,reported,18.0,reported,32.0,reported
+Denmark,2023,22.0,reported,22.0,reported,19.0,reported
+Denmark,2024,22.0,reported,22.0,reported,19.0,reported
+Denmark,2025,22.0,reported,22.0,reported,19.0,reported
+Denmark,2026,22.0,reported,22.0,reported,19.0,reported
+Estonia,1996,,source_marker,,source_marker,,source_marker
+Estonia,1997,,source_marker,,source_marker,,source_marker
+Estonia,1998,,source_marker,,source_marker,,source_marker
+Estonia,1999,,source_marker,,source_marker,,source_marker
+Estonia,2000,,source_marker,,source_marker,,source_marker
+Estonia,2001,,source_marker,,source_marker,,source_marker
+Estonia,2002,,source_marker,,source_marker,,source_marker
+Estonia,2003,,source_marker,,source_marker,,source_marker
+Estonia,2004,20.0,reported,20.0,reported,146.0,reported
+Estonia,2005,20.0,reported,20.0,reported,146.0,reported
+Estonia,2006,20.0,reported,20.0,reported,146.0,reported
+Estonia,2007,20.0,reported,20.0,reported,146.0,reported
+Estonia,2008,20.0,reported,20.0,reported,146.0,reported
+Estonia,2009,20.0,reported,20.0,reported,146.0,reported
+Estonia,2010,20.0,reported,20.0,reported,146.0,reported
+Estonia,2011,20.0,reported,20.0,reported,146.0,reported
+Estonia,2012,20.0,reported,20.0,reported,146.0,reported
+Estonia,2013,20.0,reported,20.0,reported,146.0,reported
+Estonia,2014,20.0,reported,20.0,reported,146.0,reported
+Estonia,2015,20.0,reported,20.0,reported,146.0,reported
+Estonia,2016,20.0,reported,20.0,reported,146.0,reported
+Estonia,2017,20.0,reported,20.0,reported,146.0,reported
+Estonia,2018,20.0,reported,20.0,reported,146.0,reported
+Estonia,2019,20.0,reported,20.0,reported,146.0,reported
+Estonia,2020,20.0,reported,20.0,reported,146.0,reported
+Estonia,2021,20.0,reported,20.0,reported,146.0,reported
+Estonia,2022,14.285714285714292,reported,14.285714285714286,reported,151.71428571428572,reported
+Estonia,2023,14.285714285714292,reported,14.285714285714286,reported,151.71428571428572,reported
+Estonia,2024,14.285714285714292,reported,14.285714285714286,reported,151.71428571428572,reported
+Estonia,2025,14.285714285714292,reported,14.285714285714286,reported,151.71428571428572,reported
+Estonia,2026,14.285714285714292,reported,14.285714285714286,reported,151.71428571428572,reported
+Finland,1996,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,1997,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,1998,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,1999,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2000,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2001,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2002,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2003,17.5,reported,17.5,reported,24.3,reported
+Finland,2004,17.5,reported,17.5,reported,24.3,reported
+Finland,2005,17.5,reported,17.5,reported,24.3,reported
+Finland,2006,17.5,reported,17.5,reported,24.3,reported
+Finland,2007,17.5,reported,17.5,reported,24.3,reported
+Finland,2008,17.5,reported,17.5,reported,24.3,reported
+Finland,2009,17.5,reported,17.5,reported,24.3,reported
+Finland,2010,17.5,reported,17.5,reported,24.3,reported
+Finland,2011,17.5,reported,17.5,reported,24.3,reported
+Finland,2012,17.5,reported,17.5,reported,24.3,reported
+Finland,2013,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2014,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2015,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2016,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2017,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2018,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2019,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2020,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2021,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2022,17.49999999999997,reported,17.5,reported,26.333333333333332,reported
+Finland,2023,6.669999999999973,reported,6.67,reported,37.166,reported
+Finland,2024,6.669999999999973,reported,6.67,reported,37.166,reported
+Finland,2025,6.669999999999973,reported,6.67,reported,37.166,reported
+Finland,2026,6.669999999999973,reported,6.67,reported,37.166,reported
+France,1996,16.0,reported,16.0,reported,146.0,reported
+France,1997,16.0,reported,16.0,reported,146.0,reported
+France,1998,16.0,reported,16.0,reported,146.0,reported
+France,1999,16.0,reported,16.0,reported,146.0,reported
+France,2000,16.0,reported,16.0,reported,146.0,reported
+France,2001,16.0,reported,16.0,reported,146.0,reported
+France,2002,16.0,reported,16.0,reported,146.0,reported
+France,2003,16.0,reported,16.0,reported,146.0,reported
+France,2004,16.0,reported,16.0,reported,146.0,reported
+France,2005,16.0,reported,16.0,reported,146.0,reported
+France,2006,16.0,reported,16.0,reported,146.0,reported
+France,2007,16.0,reported,16.0,reported,146.0,reported
+France,2008,16.0,reported,16.0,reported,146.0,reported
+France,2009,16.0,reported,16.0,reported,146.0,reported
+France,2010,16.0,reported,16.0,reported,146.0,reported
+France,2011,16.0,reported,16.0,reported,146.0,reported
+France,2012,16.0,reported,16.0,reported,146.0,reported
+France,2013,16.0,reported,16.0,reported,146.0,reported
+France,2014,16.0,reported,16.0,reported,146.0,reported
+France,2015,16.0,reported,16.0,reported,146.0,reported
+France,2016,16.0,reported,16.0,reported,146.0,reported
+France,2017,16.0,reported,16.0,reported,146.0,reported
+France,2018,16.0,reported,16.0,reported,146.0,reported
+France,2019,16.0,reported,16.0,reported,146.0,reported
+France,2020,16.0,reported,16.0,reported,146.0,reported
+France,2021,16.0,reported,16.0,reported,146.0,reported
+France,2022,16.0,reported,16.0,reported,146.0,reported
+France,2023,16.0,reported,16.0,reported,146.0,reported
+France,2024,16.0,reported,16.0,reported,146.0,reported
+France,2025,16.0,reported,16.0,reported,146.0,reported
+France,2026,16.0,reported,16.0,reported,146.0,reported
+Germany,1996,14.0,reported,14.0,reported,148.0,reported
+Germany,1997,14.0,reported,14.0,reported,148.0,reported
+Germany,1998,14.0,reported,14.0,reported,148.0,reported
+Germany,1999,14.0,reported,14.0,reported,148.0,reported
+Germany,2000,14.0,reported,14.0,reported,148.0,reported
+Germany,2001,14.0,reported,14.0,reported,148.0,reported
+Germany,2002,14.0,reported,14.0,reported,148.0,reported
+Germany,2003,14.0,reported,14.0,reported,148.0,reported
+Germany,2004,14.0,reported,14.0,reported,148.0,reported
+Germany,2005,14.0,reported,14.0,reported,148.0,reported
+Germany,2006,14.0,reported,14.0,reported,148.0,reported
+Germany,2007,14.0,reported,14.0,reported,148.0,reported
+Germany,2008,14.0,reported,14.0,reported,148.0,reported
+Germany,2009,14.0,reported,14.0,reported,148.0,reported
+Germany,2010,14.0,reported,14.0,reported,148.0,reported
+Germany,2011,14.0,reported,14.0,reported,148.0,reported
+Germany,2012,14.0,reported,14.0,reported,148.0,reported
+Germany,2013,14.0,reported,14.0,reported,148.0,reported
+Germany,2014,14.0,reported,14.0,reported,148.0,reported
+Germany,2015,14.0,reported,14.0,reported,148.0,reported
+Germany,2016,14.0,reported,14.0,reported,148.0,reported
+Germany,2017,14.0,reported,14.0,reported,148.0,reported
+Germany,2018,14.0,reported,14.0,reported,148.0,reported
+Germany,2019,14.0,reported,14.0,reported,148.0,reported
+Germany,2020,14.0,reported,14.0,reported,148.0,reported
+Germany,2021,14.0,reported,14.0,reported,148.0,reported
+Germany,2022,14.0,reported,14.0,reported,148.0,reported
+Germany,2023,14.0,reported,14.0,reported,148.0,reported
+Germany,2024,14.0,reported,14.0,reported,148.0,reported
+Germany,2025,14.0,reported,14.0,reported,148.0,reported
+Germany,2026,14.0,reported,14.0,reported,148.0,reported
+Greece,1996,16.0,reported,16.0,reported,15.166666666666666,reported
+Greece,1997,16.0,reported,16.0,reported,15.166666666666666,reported
+Greece,1998,16.0,reported,16.0,reported,15.166666666666666,reported
+Greece,1999,16.0,reported,16.0,reported,15.166666666666666,reported
+Greece,2000,17.0,reported,17.0,reported,15.166666666666666,reported
+Greece,2001,17.0,reported,17.0,reported,15.166666666666666,reported
+Greece,2002,17.0,reported,17.0,reported,15.166666666666666,reported
+Greece,2003,17.0,reported,17.0,reported,15.166666666666666,reported
+Greece,2004,17.0,reported,17.0,reported,15.166666666666666,reported
+Greece,2005,17.0,reported,17.0,reported,15.166666666666666,reported
+Greece,2006,17.0,reported,17.0,reported,15.166666666666666,reported
+Greece,2007,17.0,reported,17.0,reported,15.166666666666666,reported
+Greece,2008,43.0,reported,43.0,reported,15.166666666666666,reported
+Greece,2009,43.0,reported,43.0,reported,15.166666666666666,reported
+Greece,2010,43.0,reported,43.0,reported,15.166666666666666,reported
+Greece,2011,43.0,reported,43.0,reported,15.166666666666666,reported
+Greece,2012,43.0,reported,43.0,reported,17.3332,reported
+Greece,2013,43.0,reported,43.0,reported,17.3332,reported
+Greece,2014,43.0,reported,43.0,reported,17.3332,reported
+Greece,2015,43.0,reported,43.0,reported,17.3332,reported
+Greece,2016,43.0,reported,43.0,reported,17.3332,reported
+Greece,2017,43.0,reported,43.0,reported,17.3332,reported
+Greece,2018,43.0,reported,43.0,reported,17.3332,reported
+Greece,2019,43.0,reported,43.0,reported,17.3332,reported
+Greece,2020,43.0,reported,43.0,reported,17.3332,reported
+Greece,2021,43.0,reported,43.0,reported,17.3332,reported
+Greece,2022,43.0,reported,43.0,reported,17.3332,reported
+Greece,2023,56.00000000000001,reported,56.0,reported,17.3332,reported
+Greece,2024,56.00000000000001,reported,56.0,reported,17.3332,reported
+Greece,2025,56.00000000000001,reported,56.0,reported,17.3332,reported
+Greece,2026,56.00000000000001,reported,56.0,reported,17.3332,reported
+Hungary,1996,24.0,reported,24.0,reported,0.0,reported
+Hungary,1997,24.0,reported,24.0,reported,0.0,reported
+Hungary,1998,24.0,reported,24.0,reported,0.0,reported
+Hungary,1999,24.0,reported,24.0,reported,84.0,reported
+Hungary,2000,24.0,reported,24.0,reported,84.0,reported
+Hungary,2001,24.0,reported,24.0,reported,84.0,reported
+Hungary,2002,24.0,reported,24.0,reported,84.0,reported
+Hungary,2003,24.0,reported,24.0,reported,84.0,reported
+Hungary,2004,24.0,reported,24.0,reported,84.0,reported
+Hungary,2005,24.0,reported,24.0,reported,84.0,reported
+Hungary,2006,24.0,reported,24.0,reported,84.0,reported
+Hungary,2007,24.0,reported,24.0,reported,84.0,reported
+Hungary,2008,24.0,reported,24.0,reported,84.0,reported
+Hungary,2009,24.0,reported,24.0,reported,84.0,reported
+Hungary,2010,24.0,reported,24.0,reported,84.0,reported
+Hungary,2011,24.0,reported,24.0,reported,84.0,reported
+Hungary,2012,24.0,reported,24.0,reported,84.0,reported
+Hungary,2013,24.0,reported,24.0,reported,84.0,reported
+Hungary,2014,24.0,reported,24.0,reported,84.0,reported
+Hungary,2015,24.0,reported,24.0,reported,84.0,reported
+Hungary,2016,24.0,reported,24.0,reported,84.0,reported
+Hungary,2017,24.0,reported,24.0,reported,84.0,reported
+Hungary,2018,24.0,reported,24.0,reported,84.0,reported
+Hungary,2019,24.0,reported,24.0,reported,84.0,reported
+Hungary,2020,24.0,reported,24.0,reported,84.0,reported
+Hungary,2021,24.0,reported,24.0,reported,84.0,reported
+Hungary,2022,24.0,reported,24.0,reported,84.0,reported
+Hungary,2023,24.0,reported,24.0,reported,84.0,reported
+Hungary,2024,24.0,reported,24.0,reported,84.0,reported
+Hungary,2025,24.0,reported,24.0,reported,84.0,reported
+Hungary,2026,24.0,reported,24.0,reported,84.0,reported
+Iceland,1996,8.666666666666668,reported,8.666666666666666,reported,17.333333333333332,reported
+Iceland,1997,8.666666666666668,reported,8.666666666666666,reported,17.333333333333332,reported
+Iceland,1998,8.666666666666668,reported,8.666666666666666,reported,17.333333333333332,reported
+Iceland,1999,8.666666666666668,reported,8.666666666666666,reported,17.333333333333332,reported
+Iceland,2000,8.666666666666668,reported,8.666666666666666,reported,17.3,reported
+Iceland,2001,13.0,reported,13.0,reported,26.0,reported
+Iceland,2002,13.0,reported,13.0,reported,26.0,reported
+Iceland,2003,13.0,reported,13.0,reported,26.0,reported
+Iceland,2004,13.0,reported,13.0,reported,26.0,reported
+Iceland,2005,13.0,reported,13.0,reported,26.0,reported
+Iceland,2006,13.0,reported,13.0,reported,26.0,reported
+Iceland,2007,13.0,reported,13.0,reported,26.0,reported
+Iceland,2008,13.0,reported,13.0,reported,26.0,reported
+Iceland,2009,13.0,reported,13.0,reported,26.0,reported
+Iceland,2010,13.0,reported,13.0,reported,26.0,reported
+Iceland,2011,13.0,reported,13.0,reported,26.0,reported
+Iceland,2012,13.0,reported,13.0,reported,26.0,reported
+Iceland,2013,13.0,reported,13.0,reported,26.0,reported
+Iceland,2014,13.0,reported,13.0,reported,30.3,reported
+Iceland,2015,13.0,reported,13.0,reported,30.3,reported
+Iceland,2016,13.0,reported,13.0,reported,30.3,reported
+Iceland,2017,13.0,reported,13.0,reported,30.3,reported
+Iceland,2018,13.0,reported,13.0,reported,30.3,reported
+Iceland,2019,13.0,reported,13.0,reported,30.3333,reported
+Iceland,2020,17.33,reported,17.33,reported,26.003300000000003,reported
+Iceland,2021,26.0,reported,26.0,reported,23.3333,reported
+Iceland,2022,26.0,reported,26.0,reported,23.33,reported
+Iceland,2023,26.0,reported,26.0,reported,23.33,reported
+Iceland,2024,26.0,reported,26.0,reported,23.33,reported
+Iceland,2025,26.0,reported,26.0,reported,23.33,reported
+Iceland,2026,26.0,reported,26.0,reported,23.33,reported
+Ireland,1996,14.0,reported,18.0,reported,0.0,reported
+Ireland,1997,14.0,reported,18.0,reported,0.0,reported
+Ireland,1998,14.0,reported,18.0,reported,0.0,reported
+Ireland,1999,14.0,reported,18.0,reported,14.0,reported
+Ireland,2000,14.0,reported,18.0,reported,14.0,reported
+Ireland,2001,18.0,reported,26.0,reported,14.0,reported
+Ireland,2002,18.0,reported,26.0,reported,14.0,reported
+Ireland,2003,18.0,reported,26.0,reported,14.0,reported
+Ireland,2004,18.0,reported,26.0,reported,14.0,reported
+Ireland,2005,18.0,reported,26.0,reported,14.0,reported
+Ireland,2006,22.0,reported,34.0,reported,14.0,reported
+Ireland,2007,26.0,reported,42.0,reported,14.0,reported
+Ireland,2008,26.0,reported,42.0,reported,14.0,reported
+Ireland,2009,26.0,reported,42.0,reported,14.0,reported
+Ireland,2010,26.0,reported,42.0,reported,14.0,reported
+Ireland,2011,26.0,reported,42.0,reported,14.0,reported
+Ireland,2012,26.0,reported,42.0,reported,14.0,reported
+Ireland,2013,26.0,reported,42.0,reported,18.0,reported
+Ireland,2014,26.0,reported,42.0,reported,18.0,reported
+Ireland,2015,26.0,reported,42.0,reported,18.0,reported
+Ireland,2016,26.0,reported,42.0,reported,18.0,reported
+Ireland,2017,26.0,reported,42.0,reported,18.0,reported
+Ireland,2018,26.0,reported,42.0,reported,18.0,reported
+Ireland,2019,26.0,reported,42.0,reported,18.0,reported
+Ireland,2020,26.0,reported,42.0,reported,22.0,reported
+Ireland,2021,26.0,reported,42.0,reported,31.0,reported
+Ireland,2022,26.0,reported,42.0,reported,31.0,reported
+Ireland,2023,26.0,reported,42.0,reported,33.0,reported
+Ireland,2024,26.0,reported,42.0,reported,33.0,reported
+Ireland,2025,26.0,reported,42.0,reported,35.0,reported
+Ireland,2026,26.0,reported,42.0,reported,35.0,reported
+Israel,1996,12.0,reported,12.0,reported,52.0,reported
+Israel,1997,12.0,reported,12.0,reported,52.0,reported
+Israel,1998,12.0,reported,12.0,reported,52.0,reported
+Israel,1999,12.0,reported,12.0,reported,52.0,reported
+Israel,2000,12.0,reported,12.0,reported,52.0,reported
+Israel,2001,12.0,reported,12.0,reported,52.0,reported
+Israel,2002,12.0,reported,12.0,reported,52.0,reported
+Israel,2003,12.0,reported,12.0,reported,52.0,reported
+Israel,2004,12.0,reported,12.0,reported,52.0,reported
+Israel,2005,12.0,reported,12.0,reported,52.0,reported
+Israel,2006,12.0,reported,12.0,reported,52.0,reported
+Israel,2007,12.0,reported,12.0,reported,52.0,reported
+Israel,2008,12.0,reported,12.0,reported,52.0,reported
+Israel,2009,14.0,reported,14.0,reported,52.0,reported
+Israel,2010,14.0,reported,26.0,reported,32.0,reported
+Israel,2011,14.0,reported,26.0,reported,32.0,reported
+Israel,2012,14.0,reported,26.0,reported,32.0,reported
+Israel,2013,14.0,reported,26.0,reported,32.0,reported
+Israel,2014,14.0,reported,26.0,reported,32.0,reported
+Israel,2015,14.0,reported,26.0,reported,32.0,reported
+Israel,2016,14.0,reported,26.0,reported,32.0,reported
+Israel,2017,15.0,reported,26.0,reported,32.0,reported
+Israel,2018,15.0,reported,26.0,reported,32.0,reported
+Israel,2019,15.0,reported,26.0,reported,32.0,reported
+Israel,2020,15.0,reported,26.0,reported,32.0,reported
+Israel,2021,15.0,reported,26.0,reported,32.0,reported
+Israel,2022,15.0,reported,26.0,reported,32.0,reported
+Israel,2023,15.0,reported,26.0,reported,32.0,reported
+Israel,2024,15.0,reported,26.0,reported,32.0,reported
+Israel,2025,15.0,reported,26.0,reported,32.0,reported
+Israel,2026,15.0,reported,26.0,reported,32.0,reported
+Italy,1996,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,1997,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,1998,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,1999,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2000,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2001,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2002,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2003,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2004,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2005,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2006,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2007,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2008,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2009,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2010,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2011,21.66666666666667,reported,21.666666666666668,reported,26.0,reported
+Italy,2012,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2013,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2014,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2015,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2016,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2017,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2018,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2019,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2020,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2021,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2022,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2023,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2024,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2025,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Italy,2026,21.6666666666667,reported,21.6666666666667,reported,26.0,reported
+Japan,1996,14.0,reported,14.0,reported,44.0,reported
+Japan,1997,14.0,reported,14.0,reported,44.0,reported
+Japan,1998,14.0,reported,14.0,reported,44.0,reported
+Japan,1999,14.0,reported,14.0,reported,44.0,reported
+Japan,2000,14.0,reported,14.0,reported,44.0,reported
+Japan,2001,14.0,reported,14.0,reported,44.0,reported
+Japan,2002,14.0,reported,14.0,reported,44.0,reported
+Japan,2003,14.0,reported,14.0,reported,44.0,reported
+Japan,2004,14.0,reported,14.0,reported,44.0,reported
+Japan,2005,14.0,reported,14.0,reported,44.0,reported
+Japan,2006,14.0,reported,14.0,reported,44.0,reported
+Japan,2007,14.0,reported,14.0,reported,44.0,reported
+Japan,2008,14.0,reported,14.0,reported,44.0,reported
+Japan,2009,14.0,reported,14.0,reported,44.0,reported
+Japan,2010,14.0,reported,14.0,reported,44.0,reported
+Japan,2011,14.0,reported,14.0,reported,44.0,reported
+Japan,2012,14.0,reported,14.0,reported,44.0,reported
+Japan,2013,14.0,reported,14.0,reported,44.0,reported
+Japan,2014,14.0,reported,14.0,reported,44.0,reported
+Japan,2015,14.0,reported,14.0,reported,44.0,reported
+Japan,2016,14.0,reported,14.0,reported,44.0,reported
+Japan,2017,14.0,reported,14.0,reported,44.0,reported
+Japan,2018,14.0,reported,14.0,reported,44.0,reported
+Japan,2019,14.0,reported,14.0,reported,44.0,reported
+Japan,2020,14.0,reported,14.0,reported,44.0,reported
+Japan,2021,14.0,reported,14.0,reported,44.0,reported
+Japan,2022,14.0,reported,14.0,reported,44.0,reported
+Japan,2023,14.0,reported,14.0,reported,44.0,reported
+Japan,2024,14.0,reported,14.0,reported,44.0,reported
+Japan,2025,14.0,reported,14.0,reported,44.0,reported
+Japan,2026,14.0,reported,14.0,reported,44.0,reported
+Korea,1996,8.547945205479452,reported,8.547945205479452,reported,47.75,reported
+Korea,1997,8.547945205479452,reported,8.547945205479452,reported,47.75,reported
+Korea,1998,8.547945205479452,reported,8.547945205479452,reported,47.75,reported
+Korea,1999,8.547945205479452,reported,8.547945205479452,reported,47.75,reported
+Korea,2000,8.547945205479452,reported,8.547945205479452,reported,47.75,reported
+Korea,2001,8.547945205479452,reported,8.547945205479452,reported,47.75,reported
+Korea,2002,12.857142857142861,reported,12.857142857142858,reported,45.57142857142857,reported
+Korea,2003,12.857142857142861,reported,12.857142857142858,reported,45.57142857142857,reported
+Korea,2004,12.857142857142861,reported,12.857142857142858,reported,45.57142857142857,reported
+Korea,2005,12.857142857142861,reported,12.857142857142858,reported,45.57142857142857,reported
+Korea,2006,12.857142857142861,reported,12.857142857142858,reported,45.57142857142857,reported
+Korea,2007,12.857142857142861,reported,12.857142857142858,reported,45.57142857142857,reported
+Korea,2008,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2009,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2010,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2011,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2012,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2013,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2014,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2015,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2016,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2017,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2018,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2019,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2020,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2021,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2022,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2023,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2024,12.857142857142861,reported,12.857142857142858,reported,52.0,reported
+Korea,2025,12.857142857142861,reported,12.857142857142858,reported,78.0,reported
+Korea,2026,12.857142857142861,reported,12.857142857142858,reported,78.0,reported
+Latvia,1996,,source_marker,,source_marker,,source_marker
+Latvia,1997,,source_marker,,source_marker,,source_marker
+Latvia,1998,,source_marker,,source_marker,,source_marker
+Latvia,1999,,source_marker,,source_marker,,source_marker
+Latvia,2000,,source_marker,,source_marker,,source_marker
+Latvia,2001,,source_marker,,source_marker,,source_marker
+Latvia,2002,,source_marker,,source_marker,,source_marker
+Latvia,2003,,source_marker,,source_marker,,source_marker
+Latvia,2004,,source_marker,,source_marker,,source_marker
+Latvia,2005,,source_marker,,source_marker,,source_marker
+Latvia,2006,,source_marker,,source_marker,,source_marker
+Latvia,2007,,source_marker,,source_marker,,source_marker
+Latvia,2008,,source_marker,,source_marker,,source_marker
+Latvia,2009,,source_marker,,source_marker,,source_marker
+Latvia,2010,,source_marker,,source_marker,,source_marker
+Latvia,2011,,source_marker,,source_marker,,source_marker
+Latvia,2012,,source_marker,,source_marker,,source_marker
+Latvia,2013,,source_marker,,source_marker,,source_marker
+Latvia,2014,16.0,reported,16.0,reported,78.0,reported
+Latvia,2015,16.0,reported,16.0,reported,78.0,reported
+Latvia,2016,16.0,reported,16.0,reported,78.0,reported
+Latvia,2017,16.0,reported,16.0,reported,78.0,reported
+Latvia,2018,16.0,reported,16.0,reported,78.0,reported
+Latvia,2019,16.0,reported,16.0,reported,78.0,reported
+Latvia,2020,16.0,reported,16.0,reported,78.0,reported
+Latvia,2021,16.0,reported,16.0,reported,78.0,reported
+Latvia,2022,16.0,reported,16.0,reported,78.0,reported
+Latvia,2023,16.0,reported,16.0,reported,78.0,reported
+Latvia,2024,16.0,reported,16.0,reported,78.0,reported
+Latvia,2025,16.0,reported,16.0,reported,78.0,reported
+Latvia,2026,16.0,reported,16.0,reported,78.0,reported
+Lithuania,1996,,source_marker,,source_marker,,source_marker
+Lithuania,1997,,source_marker,,source_marker,,source_marker
+Lithuania,1998,,source_marker,,source_marker,,source_marker
+Lithuania,1999,,source_marker,,source_marker,,source_marker
+Lithuania,2000,,source_marker,,source_marker,,source_marker
+Lithuania,2001,,source_marker,,source_marker,,source_marker
+Lithuania,2002,,source_marker,,source_marker,,source_marker
+Lithuania,2003,,source_marker,,source_marker,,source_marker
+Lithuania,2004,,source_marker,,source_marker,,source_marker
+Lithuania,2005,,source_marker,,source_marker,,source_marker
+Lithuania,2006,,source_marker,,source_marker,,source_marker
+Lithuania,2007,,source_marker,,source_marker,,source_marker
+Lithuania,2008,,source_marker,,source_marker,,source_marker
+Lithuania,2009,,source_marker,,source_marker,,source_marker
+Lithuania,2010,,source_marker,,source_marker,,source_marker
+Lithuania,2011,,source_marker,,source_marker,,source_marker
+Lithuania,2012,,source_marker,,source_marker,,source_marker
+Lithuania,2013,,source_marker,,source_marker,,source_marker
+Lithuania,2014,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2015,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2016,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2017,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2018,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2019,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2020,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2021,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2022,18.0,reported,18.0,reported,148.0,reported
+Lithuania,2023,18.000000000000007,reported,18.0,reported,148.0,reported
+Lithuania,2024,18.000000000000007,reported,18.0,reported,148.0,reported
+Lithuania,2025,18.000000000000007,reported,18.0,reported,148.0,reported
+Lithuania,2026,18.000000000000007,reported,18.0,reported,148.0,reported
+Luxembourg,1996,16.0,reported,16.0,reported,0.0,reported
+Luxembourg,1997,16.0,reported,16.0,reported,0.0,reported
+Luxembourg,1998,16.0,reported,16.0,reported,0.0,reported
+Luxembourg,1999,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2000,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2001,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2002,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2003,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2004,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2005,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2006,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2007,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2008,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2009,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2010,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2011,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2012,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2013,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2014,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2015,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2016,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2017,16.0,reported,16.0,reported,26.0,reported
+Luxembourg,2018,20.0,reported,20.0,reported,26.0,reported
+Luxembourg,2019,20.0,reported,20.0,reported,26.0,reported
+Luxembourg,2020,20.0,reported,20.0,reported,26.0,reported
+Luxembourg,2021,20.0,reported,20.0,reported,26.0,reported
+Luxembourg,2022,20.0,reported,20.0,reported,26.0,reported
+Luxembourg,2023,20.0,reported,20.0,reported,26.0,reported
+Luxembourg,2024,20.0,reported,20.0,reported,26.0,reported
+Luxembourg,2025,20.0,reported,20.0,reported,26.0,reported
+Luxembourg,2026,20.0,reported,20.0,reported,26.0,reported
+Mexico,1996,12.0,reported,12.0,reported,0.0,reported
+Mexico,1997,12.0,reported,12.0,reported,0.0,reported
+Mexico,1998,12.0,reported,12.0,reported,0.0,reported
+Mexico,1999,12.0,reported,12.0,reported,0.0,reported
+Mexico,2000,12.0,reported,12.0,reported,0.0,reported
+Mexico,2001,12.0,reported,12.0,reported,0.0,reported
+Mexico,2002,12.0,reported,12.0,reported,0.0,reported
+Mexico,2003,12.0,reported,12.0,reported,0.0,reported
+Mexico,2004,12.0,reported,12.0,reported,0.0,reported
+Mexico,2005,12.0,reported,12.0,reported,0.0,reported
+Mexico,2006,12.0,reported,12.0,reported,0.0,reported
+Mexico,2007,12.0,reported,12.0,reported,0.0,reported
+Mexico,2008,12.0,reported,12.0,reported,0.0,reported
+Mexico,2009,12.0,reported,12.0,reported,0.0,reported
+Mexico,2010,12.0,reported,12.0,reported,0.0,reported
+Mexico,2011,12.0,reported,12.0,reported,0.0,reported
+Mexico,2012,12.0,reported,12.0,reported,0.0,reported
+Mexico,2013,12.0,reported,12.0,reported,0.0,reported
+Mexico,2014,12.0,reported,12.0,reported,0.0,reported
+Mexico,2015,12.0,reported,12.0,reported,0.0,reported
+Mexico,2016,12.0,reported,12.0,reported,0.0,reported
+Mexico,2017,12.0,reported,12.0,reported,0.0,reported
+Mexico,2018,12.0,reported,12.0,reported,0.0,reported
+Mexico,2019,12.0,reported,12.0,reported,0.0,reported
+Mexico,2020,12.0,reported,12.0,reported,0.0,reported
+Mexico,2021,12.0,reported,12.0,reported,0.0,reported
+Mexico,2022,12.0,reported,12.0,reported,0.0,reported
+Mexico,2023,12.0,reported,12.0,reported,0.0,reported
+Mexico,2024,12.0,reported,12.0,reported,0.0,reported
+Mexico,2025,12.0,reported,12.0,reported,0.0,reported
+Mexico,2026,12.0,reported,12.0,reported,0.0,reported
+Netherlands,1996,16.0,reported,16.0,reported,13.0,reported
+Netherlands,1997,16.0,reported,16.0,reported,13.0,reported
+Netherlands,1998,16.0,reported,16.0,reported,13.0,reported
+Netherlands,1999,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2000,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2001,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2002,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2003,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2004,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2005,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2006,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2007,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2008,16.0,reported,16.0,reported,13.0,reported
+Netherlands,2009,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2010,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2011,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2012,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2013,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2014,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2015,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2016,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2017,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2018,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2019,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2020,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2021,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2022,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2023,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2024,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2025,16.0,reported,16.0,reported,26.0,reported
+Netherlands,2026,16.0,reported,16.0,reported,26.0,reported
+New Zealand,1996,0.0,reported,26.0,reported,26.0,reported
+New Zealand,1997,0.0,reported,26.0,reported,26.0,reported
+New Zealand,1998,0.0,reported,26.0,reported,26.0,reported
+New Zealand,1999,0.0,reported,26.0,reported,26.0,reported
+New Zealand,2000,0.0,reported,26.0,reported,26.0,reported
+New Zealand,2001,0.0,reported,26.0,reported,26.0,reported
+New Zealand,2002,0.0,reported,26.0,reported,26.0,reported
+New Zealand,2003,12.0,reported,12.0,reported,40.0,reported
+New Zealand,2004,12.0,reported,12.0,reported,40.0,reported
+New Zealand,2005,13.0,reported,13.0,reported,39.0,reported
+New Zealand,2006,13.0,reported,13.0,reported,39.0,reported
+New Zealand,2007,14.0,reported,14.0,reported,38.0,reported
+New Zealand,2008,14.0,reported,14.0,reported,38.0,reported
+New Zealand,2009,14.0,reported,14.0,reported,38.0,reported
+New Zealand,2010,14.0,reported,14.0,reported,38.0,reported
+New Zealand,2011,14.0,reported,14.0,reported,38.0,reported
+New Zealand,2012,14.0,reported,14.0,reported,38.0,reported
+New Zealand,2013,14.0,reported,14.0,reported,38.0,reported
+New Zealand,2014,14.0,reported,14.0,reported,38.0,reported
+New Zealand,2015,16.0,reported,16.0,reported,36.0,reported
+New Zealand,2016,18.0,reported,18.0,reported,34.0,reported
+New Zealand,2017,18.0,reported,18.0,reported,34.0,reported
+New Zealand,2018,18.0,reported,18.0,reported,34.0,reported
+New Zealand,2019,22.0,reported,22.0,reported,30.0,reported
+New Zealand,2020,22.0,reported,22.0,reported,30.0,reported
+New Zealand,2021,26.0,reported,26.0,reported,26.0,reported
+New Zealand,2022,26.0,reported,26.0,reported,26.0,reported
+New Zealand,2023,26.0,reported,26.0,reported,26.0,reported
+New Zealand,2024,26.0,reported,26.0,reported,26.0,reported
+New Zealand,2025,26.0,reported,26.0,reported,26.0,reported
+New Zealand,2026,26.0,reported,26.0,reported,26.0,reported
+Norway,1996,9.0,reported,9.0,reported,29.0,reported
+Norway,1997,9.0,reported,9.0,reported,29.0,reported
+Norway,1998,9.0,reported,9.0,reported,29.0,reported
+Norway,1999,9.0,reported,9.0,reported,29.0,reported
+Norway,2000,9.0,reported,9.0,reported,29.0,reported
+Norway,2001,9.0,reported,9.0,reported,29.0,reported
+Norway,2002,9.0,reported,9.0,reported,29.0,reported
+Norway,2003,9.0,reported,9.0,reported,29.0,reported
+Norway,2004,9.0,reported,9.0,reported,29.0,reported
+Norway,2005,9.0,reported,9.0,reported,29.0,reported
+Norway,2006,9.000000000000014,reported,9.0,reported,29.0,reported
+Norway,2007,9.000000000000014,reported,9.0,reported,29.0,reported
+Norway,2008,9.000000000000014,reported,9.0,reported,29.0,reported
+Norway,2009,9.000000000000014,reported,9.0,reported,27.0,reported
+Norway,2010,9.000000000000014,reported,9.0,reported,27.0,reported
+Norway,2011,9.000000000000014,reported,9.0,reported,26.0,reported
+Norway,2012,9.000000000000014,reported,9.0,reported,26.0,reported
+Norway,2013,9.0,reported,9.0,reported,26.0,reported
+Norway,2014,17.0,reported,17.0,reported,18.0,reported
+Norway,2015,13.0,reported,13.0,reported,26.0,reported
+Norway,2016,13.0,reported,13.0,reported,26.0,reported
+Norway,2017,13.0,reported,13.0,reported,26.0,reported
+Norway,2018,13.0,reported,13.0,reported,26.0,reported
+Norway,2019,18.0,reported,18.0,reported,16.0,reported
+Norway,2020,18.0,reported,18.0,reported,16.0,reported
+Norway,2021,18.0,reported,18.0,reported,16.0,reported
+Norway,2022,18.0,reported,18.0,reported,16.0,reported
+Norway,2023,18.0,reported,18.0,reported,16.0,reported
+Norway,2024,18.0,reported,18.0,reported,16.0,reported
+Norway,2025,18.0,reported,18.0,reported,16.0,reported
+Norway,2026,18.0,reported,18.0,reported,16.0,reported
+Poland,1996,16.0,reported,16.0,reported,156.0,reported
+Poland,1997,16.0,reported,16.0,reported,156.0,reported
+Poland,1998,16.0,reported,16.0,reported,156.0,reported
+Poland,1999,16.0,reported,16.0,reported,156.0,reported
+Poland,2000,20.0,reported,20.0,reported,156.0,reported
+Poland,2001,26.0,reported,26.0,reported,156.0,reported
+Poland,2002,16.0,reported,16.0,reported,156.0,reported
+Poland,2003,16.0,reported,16.0,reported,156.0,reported
+Poland,2004,16.0,reported,16.0,reported,156.0,reported
+Poland,2005,16.0,reported,16.0,reported,156.0,reported
+Poland,2006,16.0,reported,16.0,reported,156.0,reported
+Poland,2007,18.0,reported,18.0,reported,156.0,reported
+Poland,2008,18.0,reported,18.0,reported,156.0,reported
+Poland,2009,20.0,reported,20.0,reported,156.0,reported
+Poland,2010,22.0,reported,22.0,reported,156.0,reported
+Poland,2011,22.0,reported,22.0,reported,156.0,reported
+Poland,2012,24.0,reported,24.0,reported,156.0,reported
+Poland,2013,26.0,reported,26.0,reported,182.0,reported
+Poland,2014,26.0,reported,26.0,reported,177.6667,reported
+Poland,2015,26.0,reported,26.0,reported,177.6667,reported
+Poland,2016,20.0,reported,20.0,reported,183.6667,reported
+Poland,2017,20.0,reported,20.0,reported,183.6667,reported
+Poland,2018,20.0,reported,20.0,reported,183.6667,reported
+Poland,2019,20.0,reported,20.0,reported,183.6667,reported
+Poland,2020,20.0,reported,20.0,reported,183.6667,reported
+Poland,2021,20.0,reported,20.0,reported,183.6667,reported
+Poland,2022,20.0,reported,20.0,reported,183.6667,reported
+Poland,2023,20.0,reported,20.0,reported,183.67,reported
+Poland,2024,20.0,reported,20.0,reported,183.67,reported
+Poland,2025,20.0,reported,20.0,reported,183.67,reported
+Poland,2026,20.0,reported,20.0,reported,183.67,reported
+Portugal,1996,14.0,reported,14.0,reported,0.0,reported
+Portugal,1997,14.0,reported,14.0,reported,0.0,reported
+Portugal,1998,14.0,reported,14.0,reported,0.0,reported
+Portugal,1999,15.714285714285714,reported,15.714285714285714,reported,0.0,reported
+Portugal,2000,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2001,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2002,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2003,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2004,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2005,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2006,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2007,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2008,17.142857142857142,reported,17.142857142857142,reported,13.0,reported
+Portugal,2009,6.428571428571431,reported,6.428571428571429,reported,23.715714285714284,reported
+Portugal,2010,6.428571428571431,reported,6.428571428571429,reported,23.715714285714284,reported
+Portugal,2011,6.428571428571431,reported,6.428571428571429,reported,23.715714285714284,reported
+Portugal,2012,6.428571428571431,reported,6.428571428571429,reported,23.715714285714284,reported
+Portugal,2013,6.428571428571431,reported,6.428571428571429,reported,23.715714285714284,reported
+Portugal,2014,6.428571428571431,reported,6.428571428571429,reported,23.715714285714284,reported
+Portugal,2015,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2016,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2017,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2018,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2019,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2020,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2021,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2022,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2023,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2024,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2025,6.0,reported,6.0,reported,24.142857142857142,reported
+Portugal,2026,6.0,reported,6.0,reported,24.142857142857142,reported
+Slovak Republic,1996,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,1997,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,1998,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,1999,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2000,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2001,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2002,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2003,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2004,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2005,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2006,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2007,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2008,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2009,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2010,28.0,reported,28.0,reported,136.0,reported
+Slovak Republic,2011,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2012,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2013,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2014,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2015,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2016,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2017,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2018,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2019,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2020,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2021,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2022,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2023,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2024,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2025,34.0,reported,34.0,reported,130.0,reported
+Slovak Republic,2026,34.0,reported,34.0,reported,130.0,reported
+Slovenia,1996,,source_marker,,source_marker,,source_marker
+Slovenia,1997,,source_marker,,source_marker,,source_marker
+Slovenia,1998,,source_marker,,source_marker,,source_marker
+Slovenia,1999,,source_marker,,source_marker,,source_marker
+Slovenia,2000,,source_marker,,source_marker,,source_marker
+Slovenia,2001,,source_marker,,source_marker,,source_marker
+Slovenia,2002,,source_marker,,source_marker,,source_marker
+Slovenia,2003,,source_marker,,source_marker,,source_marker
+Slovenia,2004,,source_marker,,source_marker,,source_marker
+Slovenia,2005,,source_marker,,source_marker,,source_marker
+Slovenia,2006,,source_marker,,source_marker,,source_marker
+Slovenia,2007,,source_marker,,source_marker,,source_marker
+Slovenia,2008,,source_marker,,source_marker,,source_marker
+Slovenia,2009,,source_marker,,source_marker,,source_marker
+Slovenia,2010,,source_marker,,source_marker,,source_marker
+Slovenia,2011,,source_marker,,source_marker,,source_marker
+Slovenia,2012,,source_marker,,source_marker,,source_marker
+Slovenia,2013,,source_marker,,source_marker,,source_marker
+Slovenia,2014,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2015,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2016,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2017,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2018,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2019,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2020,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2021,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2022,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2023,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2024,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2025,15.0,reported,15.0,reported,37.142857142857146,reported
+Slovenia,2026,15.0,reported,15.0,reported,37.142857142857146,reported
+Spain,1996,16.0,reported,16.0,reported,150.0,reported
+Spain,1997,16.0,reported,16.0,reported,150.0,reported
+Spain,1998,16.0,reported,16.0,reported,150.0,reported
+Spain,1999,16.0,reported,16.0,reported,150.0,reported
+Spain,2000,16.0,reported,16.0,reported,150.0,reported
+Spain,2001,16.0,reported,16.0,reported,150.0,reported
+Spain,2002,16.0,reported,16.0,reported,150.0,reported
+Spain,2003,16.0,reported,16.0,reported,150.0,reported
+Spain,2004,16.0,reported,16.0,reported,150.0,reported
+Spain,2005,16.0,reported,16.0,reported,150.0,reported
+Spain,2006,16.0,reported,16.0,reported,150.0,reported
+Spain,2007,16.0,reported,16.0,reported,150.0,reported
+Spain,2008,16.0,reported,16.0,reported,150.0,reported
+Spain,2009,16.0,reported,16.0,reported,150.0,reported
+Spain,2010,16.0,reported,16.0,reported,150.0,reported
+Spain,2011,16.0,reported,16.0,reported,150.0,reported
+Spain,2012,16.0,reported,16.0,reported,150.0,reported
+Spain,2013,16.0,reported,16.0,reported,150.0,reported
+Spain,2014,16.0,reported,16.0,reported,150.0,reported
+Spain,2015,16.0,reported,16.0,reported,150.0,reported
+Spain,2016,16.0,reported,16.0,reported,150.0,reported
+Spain,2017,16.0,reported,16.0,reported,150.0,reported
+Spain,2018,16.0,reported,16.0,reported,150.0,reported
+Spain,2019,16.0,reported,16.0,reported,150.0,reported
+Spain,2020,16.0,reported,16.0,reported,150.0,reported
+Spain,2021,16.0,reported,16.0,reported,144.0,reported
+Spain,2022,16.0,reported,16.0,reported,144.0,reported
+Spain,2023,16.0,reported,16.0,reported,144.0,reported
+Spain,2024,16.0,reported,16.0,reported,152.0,reported
+Spain,2025,16.0,reported,16.0,reported,152.0,reported
+Spain,2026,19.0,reported,19.0,reported,152.0,reported
+Sweden,1996,4.285714285714285,reported,4.285714285714286,reported,73.71428571428571,reported
+Sweden,1997,4.285714285714285,reported,4.285714285714286,reported,73.71428571428571,reported
+Sweden,1998,4.285714285714285,reported,4.285714285714286,reported,73.71428571428571,reported
+Sweden,1999,4.285714285714285,reported,4.285714285714286,reported,73.71428571428571,reported
+Sweden,2000,4.285714285714285,reported,6.285714285714286,reported,73.71428571428571,reported
+Sweden,2001,4.285714285714285,reported,6.285714285714286,reported,73.71428571428571,reported
+Sweden,2002,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2003,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2004,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2005,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2006,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2007,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2008,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2009,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2010,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2011,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2012,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2013,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2014,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2015,8.57142857142857,reported,10.571428571428571,reported,69.42857142857143,reported
+Sweden,2016,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2017,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2018,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2019,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2020,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2021,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2022,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2023,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2024,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2025,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Sweden,2026,12.857142857142861,reported,14.857142857142858,reported,65.14285714285714,reported
+Switzerland,1996,0.0,reported,8.0,reported,0.0,reported
+Switzerland,1997,0.0,reported,8.0,reported,0.0,reported
+Switzerland,1998,0.0,reported,8.0,reported,0.0,reported
+Switzerland,1999,0.0,reported,8.0,reported,0.0,reported
+Switzerland,2000,0.0,reported,8.0,reported,0.0,reported
+Switzerland,2001,0.0,reported,8.0,reported,0.0,reported
+Switzerland,2002,0.0,reported,8.0,reported,0.0,reported
+Switzerland,2003,0.0,reported,8.0,reported,0.0,reported
+Switzerland,2004,0.0,reported,8.0,reported,0.0,reported
+Switzerland,2005,8.0,reported,8.0,reported,0.0,reported
+Switzerland,2006,14.0,reported,14.0,reported,0.0,reported
+Switzerland,2007,14.0,reported,14.0,reported,0.0,reported
+Switzerland,2008,14.0,reported,14.0,reported,0.0,reported
+Switzerland,2009,14.0,reported,14.0,reported,0.0,reported
+Switzerland,2010,14.0,reported,14.0,reported,0.0,reported
+Switzerland,2011,14.0,reported,14.0,reported,0.0,reported
+Switzerland,2012,14.0,reported,14.0,reported,0.0,reported
+Switzerland,2013,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2014,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2015,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2016,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2017,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2018,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2019,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2020,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2021,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2022,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2023,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2024,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2025,14.0,reported,16.0,reported,0.0,reported
+Switzerland,2026,14.0,reported,16.0,reported,0.0,reported
+Türkiye,1996,12.0,reported,12.0,reported,26.0,reported
+Türkiye,1997,12.0,reported,12.0,reported,26.0,reported
+Türkiye,1998,12.0,reported,12.0,reported,26.0,reported
+Türkiye,1999,12.0,reported,12.0,reported,26.0,reported
+Türkiye,2000,12.0,reported,12.0,reported,26.0,reported
+Türkiye,2001,12.0,reported,12.0,reported,26.0,reported
+Türkiye,2002,12.0,reported,12.0,reported,26.0,reported
+Türkiye,2003,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2004,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2005,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2006,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2007,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2008,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2009,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2010,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2011,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2012,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2013,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2014,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2015,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2016,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2017,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2018,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2019,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2020,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2021,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2022,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2023,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2024,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2025,16.0,reported,16.0,reported,26.0,reported
+Türkiye,2026,16.0,reported,16.0,reported,26.0,reported
+United Kingdom,1996,18.0,reported,40.0,reported,0.0,reported
+United Kingdom,1997,18.0,reported,40.0,reported,0.0,reported
+United Kingdom,1998,18.0,reported,40.0,reported,0.0,reported
+United Kingdom,1999,18.0,reported,40.0,reported,0.0,reported
+United Kingdom,2000,18.0,reported,40.0,reported,13.0,reported
+United Kingdom,2001,18.0,reported,40.0,reported,13.0,reported
+United Kingdom,2002,18.0,reported,40.0,reported,13.0,reported
+United Kingdom,2003,26.0,reported,52.0,reported,13.0,reported
+United Kingdom,2004,26.0,reported,52.0,reported,13.0,reported
+United Kingdom,2005,26.0,reported,52.0,reported,13.0,reported
+United Kingdom,2006,26.0,reported,52.0,reported,13.0,reported
+United Kingdom,2007,39.0,reported,52.0,reported,13.0,reported
+United Kingdom,2008,39.0,reported,52.0,reported,13.0,reported
+United Kingdom,2009,39.0,reported,52.0,reported,13.0,reported
+United Kingdom,2010,39.0,reported,52.0,reported,13.0,reported
+United Kingdom,2011,39.0,reported,52.0,reported,13.0,reported
+United Kingdom,2012,39.0,reported,52.0,reported,13.0,reported
+United Kingdom,2013,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2014,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2015,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2016,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2017,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2018,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2019,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2020,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2021,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2022,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2023,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2024,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2025,39.0,reported,52.0,reported,18.0,reported
+United Kingdom,2026,39.0,reported,52.0,reported,18.0,reported
+United States,1996,0.0,reported,0.0,reported,12.0,reported
+United States,1997,0.0,reported,0.0,reported,12.0,reported
+United States,1998,0.0,reported,0.0,reported,12.0,reported
+United States,1999,0.0,reported,0.0,reported,12.0,reported
+United States,2000,0.0,reported,0.0,reported,12.0,reported
+United States,2001,0.0,reported,0.0,reported,12.0,reported
+United States,2002,0.0,reported,0.0,reported,12.0,reported
+United States,2003,0.0,reported,0.0,reported,12.0,reported
+United States,2004,0.0,reported,0.0,reported,12.0,reported
+United States,2005,0.0,reported,0.0,reported,12.0,reported
+United States,2006,0.0,reported,0.0,reported,12.0,reported
+United States,2007,0.0,reported,0.0,reported,12.0,reported
+United States,2008,0.0,reported,0.0,reported,12.0,reported
+United States,2009,0.0,reported,0.0,reported,12.0,reported
+United States,2010,0.0,reported,0.0,reported,12.0,reported
+United States,2011,0.0,reported,0.0,reported,12.0,reported
+United States,2012,0.0,reported,0.0,reported,12.0,reported
+United States,2013,0.0,reported,0.0,reported,12.0,reported
+United States,2014,0.0,reported,0.0,reported,12.0,reported
+United States,2015,0.0,reported,0.0,reported,12.0,reported
+United States,2016,0.0,reported,0.0,reported,12.0,reported
+United States,2017,0.0,reported,0.0,reported,12.0,reported
+United States,2018,0.0,reported,0.0,reported,12.0,reported
+United States,2019,0.0,reported,0.0,reported,12.0,reported
+United States,2020,0.0,reported,0.0,reported,12.0,reported
+United States,2021,0.0,reported,0.0,reported,12.0,reported
+United States,2022,0.0,reported,0.0,reported,12.0,reported
+United States,2023,0.0,reported,0.0,reported,12.0,reported
+United States,2024,0.0,reported,0.0,reported,12.0,reported
+United States,2025,0.0,reported,0.0,reported,12.0,reported
+United States,2026,0.0,reported,0.0,reported,12.0,reported
