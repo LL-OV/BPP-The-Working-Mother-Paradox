@@ -4,7 +4,8 @@ Rules for any AI tool (Claude, Copilot, Codex, Cursor, Gemini...) working in thi
 
 ## Project structure
 
-- `data/raw/` — untouched downloads, one folder per source (`klowf/`, `oecd/`). Never edit them in place.
+- `data/raw/` — untouched downloads, one folder per source (`klowf/`, `oecd/` for SDMX API files, `worldbank/`, `family_database/` for OECD Family Database Excel and chart exports). Never edit them in place. Files are named `<number>_<variable>_<source>.<ext>` (lowercase, no spaces), numbered as in the dataset list; `data/README.md` is the catalogue.
+- `data/external/` — hand-made reference tables (e.g. `09_welfare_regimes_manual.csv`), not downloads.
 - `data/interim/` — intermediate files (e.g. column subsets of the KLoWF `.sav`). Git-ignored.
 - `data/processed/` — clean tables ready for analysis (`oecd/`, `klowf/`; `klowf/` is git-ignored).
 - `src/wmp/` — reusable Python code (loading, cleaning, merging, plots). Paths live in `src/wmp/paths.py`.
