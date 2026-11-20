@@ -1,1141 +1,1141 @@
-country,country_name,year,below_upper_secondary,upper_secondary,tertiary,below_upper_secondary_status,upper_secondary_status,tertiary_status
-AUS,Australia,1996,,,,no_row,no_row,no_row
-AUS,Australia,1997,53.592716,21.61014,24.797144,break,break,break
-AUS,Australia,1998,51.260647,22.324818,26.414537,break,break,break
-AUS,Australia,1999,49.715454,22.573496,27.711052,break,break,break
-AUS,Australia,2000,48.123203,23.038479,28.838318,break,break,break
-AUS,Australia,2001,47.927361,21.283302,30.789335,break,break,break
-AUS,Australia,2002,45.470871,22.467733,32.061394,break,break,break
-AUS,Australia,2003,43.452805,23.864265,32.682934,break,break,break
-AUS,Australia,2004,41.372375,26.065086,32.562542,break,break,break
-AUS,Australia,2005,39.713943,27.157965,33.12809,break,break,break
-AUS,Australia,2006,37.443726,27.211617,35.344658,break,break,break
-AUS,Australia,2007,35.822079,28.12381,36.054111,break,break,break
-AUS,Australia,2008,33.279007,27.488646,39.232346,break,break,break
-AUS,Australia,2009,31.657793,28.55728,39.784927,break,break,break
-AUS,Australia,2010,29.154509,30.073294,40.772198,break,break,break
-AUS,Australia,2011,27.350586,30.60544,42.043972,break,break,break
-AUS,Australia,2012,25.030863,29.992727,44.97641,break,break,break
-AUS,Australia,2013,25.22385,30.863087,43.913063,break,break,break
-AUS,Australia,2014,24.32987,30.329605,45.340527,normal,normal,normal
-AUS,Australia,2015,22.293562,30.466787,47.239651,normal,normal,normal
-AUS,Australia,2016,20.711563,31.658438,47.630001,normal,normal,normal
-AUS,Australia,2017,19.2499478907791,30.2666388750822,50.4834132341388,normal,normal,normal
-AUS,Australia,2018,18.4219949247272,30.6711503432815,50.9068547319913,normal,normal,normal
-AUS,Australia,2019,17.0978274519653,31.1283435890996,51.7738289589351,normal,normal,normal
-AUS,Australia,2020,15.9508166523394,29.5100085963404,54.5391747513202,normal,normal,normal
-AUS,Australia,2021,15.3669917755286,29.7419499891374,54.891058235334,normal,normal,normal
-AUS,Australia,2022,,,,confidential,confidential,confidential
-AUS,Australia,2023,,,,confidential,confidential,confidential
-AUS,Australia,2024,12.6990213394165,29.22956657409668,58.0714111328125,normal,normal,normal
-AUS,Australia,2025,11.4168095049737,28.6013565976648,59.9818338973615,normal,normal,normal
-AUT,Austria,1996,,,,no_row,no_row,no_row
-AUT,Austria,1997,,,,missing,missing,missing
-AUT,Austria,1998,,,,missing,missing,missing
-AUT,Austria,1999,,,,missing,missing,missing
-AUT,Austria,2000,,,,missing,missing,missing
-AUT,Austria,2001,,,,missing,missing,missing
-AUT,Austria,2002,,,,missing,missing,missing
-AUT,Austria,2003,,,,no_row,no_row,no_row
-AUT,Austria,2004,30.073944,48.966152,20.959906,normal,normal,normal
-AUT,Austria,2005,29.782097,48.808769,21.409132,normal,normal,normal
-AUT,Austria,2006,26.03709,51.825451,22.137461,normal,normal,normal
-AUT,Austria,2007,26.233149,51.621788,22.145061,normal,normal,normal
-AUT,Austria,2008,24.712427,51.788177,23.499393,normal,normal,normal
-AUT,Austria,2009,23.893438,51.423588,24.682976,normal,normal,normal
-AUT,Austria,2010,22.681789,51.436245,25.881966,normal,normal,normal
-AUT,Austria,2011,22.435036,51.605766,25.959198,normal,normal,normal
-AUT,Austria,2012,21.837639,51.391518,26.770844,normal,normal,normal
-AUT,Austria,2013,21.404036,50.444016,28.151951,normal,normal,normal
-AUT,Austria,2014,20.247425,51.130924,28.621651,normal,normal,normal
-AUT,Austria,2015,19.342434,51.515179,29.142385,normal,normal,normal
-AUT,Austria,2016,19.168329,50.231434,30.600239,normal,normal,normal
-AUT,Austria,2017,18.347834,49.77932,31.872847,normal,normal,normal
-AUT,Austria,2018,18.054852,50.175697,31.769451,normal,normal,normal
-AUT,Austria,2019,17.282139,49.360409,33.357452,normal,normal,normal
-AUT,Austria,2020,16.9282,49.058273,34.013531,normal,normal,normal
-AUT,Austria,2021,16.420052,48.912525,34.667419,normal,normal,normal
-AUT,Austria,2022,16.181601,48.429939,35.388458,normal,normal,normal
-AUT,Austria,2023,16.15166473,46.9128685,36.93546677,normal,normal,normal
-AUT,Austria,2024,14.23102188110352,47.21671676635742,38.55226135253906,normal,normal,normal
-AUT,Austria,2025,14.5090364291369,46.8114621800068,38.6795013908564,normal,normal,normal
-BEL,Belgium,1996,,,,no_row,no_row,no_row
-BEL,Belgium,1997,,,,no_row,no_row,no_row
-BEL,Belgium,1998,,,,no_row,no_row,no_row
-BEL,Belgium,1999,,,,no_row,no_row,no_row
-BEL,Belgium,2000,41.662346,30.72747,27.610184,break,break,break
-BEL,Belgium,2001,41.097519,30.782875,28.119604,break,break,break
-BEL,Belgium,2002,39.355911,31.735352,28.908737,break,break,break
-BEL,Belgium,2003,37.934357,32.244953,29.820688,break,break,break
-BEL,Belgium,2004,36.083099,32.557869,31.359032,break,break,break
-BEL,Belgium,2005,34.063194,33.725727,32.211079,break,break,break
-BEL,Belgium,2006,32.996407,34.013424,32.99017,break,break,break
-BEL,Belgium,2007,32.192108,34.089268,33.718624,break,break,break
-BEL,Belgium,2008,30.377743,35.647694,33.974564,break,break,break
-BEL,Belgium,2009,29.270288,35.401447,35.328266,break,break,break
-BEL,Belgium,2010,28.970734,34.039673,36.989594,break,break,break
-BEL,Belgium,2011,28.107798,35.071022,36.821182,break,break,break
-BEL,Belgium,2012,27.447828,34.625221,37.926952,break,break,break
-BEL,Belgium,2013,26.193104,35.52166,38.285236,break,break,break
-BEL,Belgium,2014,25.317377,34.822571,39.860054,normal,normal,normal
-BEL,Belgium,2015,24.235176,35.67345,40.091373,normal,normal,normal
-BEL,Belgium,2016,24.123558,35.047768,40.828674,normal,normal,normal
-BEL,Belgium,2017,22.337084,34.005287,43.657627,normal,normal,normal
-BEL,Belgium,2018,20.909388,34.756508,44.334103,normal,normal,normal
-BEL,Belgium,2019,19.777996,35.415535,44.806469,normal,normal,normal
-BEL,Belgium,2020,18.701988,34.341011,46.957001,normal,normal,normal
-BEL,Belgium,2021,17.364265,33.229889,49.405846,normal,normal,normal
-BEL,Belgium,2022,16.606518,33.213398,50.180088,normal,normal,normal
-BEL,Belgium,2023,16.73187828,33.91353607,49.35458374,normal,normal,normal
-BEL,Belgium,2024,16.0788128611086,34.7448493642389,49.1763377746525,normal,normal,normal
-BEL,Belgium,2025,13.9764737815726,33.5433338283392,52.4801923900882,normal,normal,normal
-CAN,Canada,1996,22.987341,39.569622,37.443039,break,break,break
-CAN,Canada,1997,21.960981,38.71936,39.31966,break,break,break
-CAN,Canada,1998,21.020054,38.920525,40.059422,normal,normal,normal
-CAN,Canada,1999,19.921587,38.630238,41.448174,normal,normal,normal
-CAN,Canada,2000,18.75984,38.706551,42.533607,normal,normal,normal
-CAN,Canada,2001,17.53883,38.124252,44.336918,normal,normal,normal
-CAN,Canada,2002,16.662739,37.756306,45.580956,normal,normal,normal
-CAN,Canada,2003,15.562027,37.728596,46.709377,normal,normal,normal
-CAN,Canada,2004,14.92812,37.320297,47.751583,normal,normal,normal
-CAN,Canada,2005,13.91097,36.713604,49.375427,normal,normal,normal
-CAN,Canada,2006,13.727691,35.772816,50.499496,normal,normal,normal
-CAN,Canada,2007,12.468109,35.330006,52.201885,normal,normal,normal
-CAN,Canada,2008,11.735029,35.336697,52.928272,normal,normal,normal
-CAN,Canada,2009,11.259212,35.034676,53.706112,normal,normal,normal
-CAN,Canada,2010,10.445683,34.379688,55.174629,normal,normal,normal
-CAN,Canada,2011,10.17741394042969,33.81493759155273,56.00764846801758,normal,normal,normal
-CAN,Canada,2012,9.853514671325684,32.53240585327148,57.61407852172852,normal,normal,normal
-CAN,Canada,2013,9.198286056518555,32.27762222290039,58.52409362792969,normal,normal,normal
-CAN,Canada,2014,8.818342208862305,32.32700347900391,58.85465240478516,normal,normal,normal
-CAN,Canada,2015,8.553445816040039,30.65414810180664,60.79240798950195,normal,normal,normal
-CAN,Canada,2016,8.203604698181152,29.82384300231934,61.97255325317383,normal,normal,normal
-CAN,Canada,2017,7.54448413848877,29.89323806762695,62.56227874755859,normal,normal,normal
-CAN,Canada,2018,7.065107822418213,28.94577789306641,63.98911666870117,normal,normal,normal
-CAN,Canada,2019,6.906546592712402,27.96601676940918,65.12743377685547,normal,normal,normal
-CAN,Canada,2020,6.258058071136475,27.42239379882813,66.31954956054688,normal,normal,normal
-CAN,Canada,2021,5.842807769775391,25.78348922729492,68.37370300292969,normal,normal,normal
-CAN,Canada,2022,5.626899242401123,24.91912651062012,69.45397186279297,normal,normal,normal
-CAN,Canada,2023,5.454020977020264,24.42285537719727,70.12312316894531,normal,normal,normal
-CAN,Canada,2024,5.267597675323486,23.19804954528809,71.53435516357422,normal,normal,normal
-CAN,Canada,2025,5.3475935828877,23.3081320302416,71.3442743868707,normal,normal,normal
-CHE,Switzerland,1996,,,,no_row,no_row,no_row
-CHE,Switzerland,1997,22.295746,65.069504,12.634748,break,break,break
-CHE,Switzerland,1998,21.587261,65.583122,12.829616,break,break,break
-CHE,Switzerland,1999,20.661652,65.730148,13.608197,break,break,break
-CHE,Switzerland,2000,20.282717,65.279137,14.438147,break,break,break
-CHE,Switzerland,2001,19.807711,64.429909,15.762383,break,break,break
-CHE,Switzerland,2002,19.153248,64.286598,16.560152,break,break,break
-CHE,Switzerland,2003,19.845039,62.158169,17.996794,break,break,break
-CHE,Switzerland,2004,19.362877,61.663898,18.973225,break,break,break
-CHE,Switzerland,2005,19.008659,60.916492,20.074846,break,break,break
-CHE,Switzerland,2006,18.720781,60.074409,21.204809,break,break,break
-CHE,Switzerland,2007,17.675932,59.138882,23.185186,break,break,break
-CHE,Switzerland,2008,16.773579,57.511192,25.715227,break,break,break
-CHE,Switzerland,2009,16.641331,56.147861,27.210806,break,break,break
-CHE,Switzerland,2010,18.182928,54.270248,27.546822,break,break,break
-CHE,Switzerland,2011,18.189554,53.741398,28.06905,break,break,break
-CHE,Switzerland,2012,16.994555,53.689278,29.316168,break,break,break
-CHE,Switzerland,2013,15.778558,52.527752,31.693689,break,break,break
-CHE,Switzerland,2014,14.449942,52.373722,33.176338,normal,normal,normal
-CHE,Switzerland,2015,14.157091,50.563492,35.279415,normal,normal,normal
-CHE,Switzerland,2016,14.157832,49.38319,36.458977,normal,normal,normal
-CHE,Switzerland,2017,13.645494,48.455978,37.898529,normal,normal,normal
-CHE,Switzerland,2018,12.626605,47.630314,39.743084,normal,normal,normal
-CHE,Switzerland,2019,11.9107,47.407063,40.68224,normal,normal,normal
-CHE,Switzerland,2020,11.666037,46.167675,42.166286,normal,normal,normal
-CHE,Switzerland,2021,13.483813,44.29932,42.216866,normal,normal,normal
-CHE,Switzerland,2022,14.97152615,43.21926117,41.80921173,normal,normal,normal
-CHE,Switzerland,2023,14.62085915,41.76411057,43.6150322,normal,normal,normal
-CHE,Switzerland,2024,14.5665454864502,41.27199935913086,44.16145706176758,normal,normal,normal
-CHE,Switzerland,2025,14.4694066248067,41.2432267029969,44.2873666721965,normal,normal,normal
-CHL,Chile,1996,,,,no_row,no_row,no_row
-CHL,Chile,1997,,,,missing,missing,missing
-CHL,Chile,1998,,,,missing,missing,missing
-CHL,Chile,1999,,,,missing,missing,missing
-CHL,Chile,2000,,,,missing,missing,missing
-CHL,Chile,2001,,,,missing,missing,missing
-CHL,Chile,2002,,,,missing,missing,missing
-CHL,Chile,2003,,,,missing,missing,missing
-CHL,Chile,2004,,,,missing,missing,missing
-CHL,Chile,2005,,,,missing,missing,missing
-CHL,Chile,2006,,,,missing,missing,missing
-CHL,Chile,2007,,,,no_row,no_row,no_row
-CHL,Chile,2008,,,,no_row,no_row,no_row
-CHL,Chile,2009,44.317295,38.55164,17.131065,break,break,break
-CHL,Chile,2010,,,,no_row,no_row,no_row
-CHL,Chile,2011,42.830601,39.438148,17.731251,break,break,break
-CHL,Chile,2012,,,,no_row,no_row,no_row
-CHL,Chile,2013,38.821552,40.045582,21.132866,normal,normal,normal
-CHL,Chile,2014,,,,no_row,no_row,no_row
-CHL,Chile,2015,35.317966,42.188766,22.493267,normal,normal,normal
-CHL,Chile,2016,,,,no_row,no_row,no_row
-CHL,Chile,2017,32.45284271240234,41.91884231567383,25.62831497192383,normal,normal,normal
-CHL,Chile,2018,,,,no_row,no_row,no_row
-CHL,Chile,2019,,,,no_row,no_row,no_row
-CHL,Chile,2020,27.736097,40.37347,31.890432,normal,normal,normal
-CHL,Chile,2021,,,,no_row,no_row,no_row
-CHL,Chile,2022,24.21816825866699,41.6632194519043,34.11861038208008,normal,normal,normal
-CHL,Chile,2023,,,,no_row,no_row,no_row
-CHL,Chile,2024,20.6497707980896,41.010704135434,38.3395250664764,normal,normal,normal
-CHL,Chile,2025,,,,no_row,no_row,no_row
-COL,Colombia,1996,,,,no_row,no_row,no_row
-COL,Colombia,1997,,,,missing,missing,missing
-COL,Colombia,1998,,,,missing,missing,missing
-COL,Colombia,1999,,,,missing,missing,missing
-COL,Colombia,2000,,,,missing,missing,missing
-COL,Colombia,2001,,,,missing,missing,missing
-COL,Colombia,2002,,,,missing,missing,missing
-COL,Colombia,2003,,,,missing,missing,missing
-COL,Colombia,2004,,,,missing,missing,missing
-COL,Colombia,2005,,,,missing,missing,missing
-COL,Colombia,2006,,,,missing,missing,missing
-COL,Colombia,2007,,,,missing,missing,missing
-COL,Colombia,2008,,,,missing,missing,missing
-COL,Colombia,2009,,,,missing,missing,missing
-COL,Colombia,2010,56.34063,25.775238,17.884134,normal,normal,normal
-COL,Colombia,2011,55.003025,26.335463,18.661512,normal,normal,normal
-COL,Colombia,2012,53.715496,26.462547,19.821957,normal,normal,normal
-COL,Colombia,2013,51.386318,26.859606,21.754074,normal,normal,normal
-COL,Colombia,2014,49.906689,27.113993,22.979319,normal,normal,normal
-COL,Colombia,2015,48.64551926,28.19372559,23.16075325,normal,normal,normal
-COL,Colombia,2016,46.19527435,29.76624298,24.03848457,normal,normal,normal
-COL,Colombia,2017,44.80351257,31.03186798,24.16461945,normal,normal,normal
-COL,Colombia,2018,43.11459351,31.45177841,25.43362808,normal,normal,normal
-COL,Colombia,2019,41.26924896,32.66242218,26.06832886,normal,normal,normal
-COL,Colombia,2020,39.27685928,33.66822052,27.0549202,normal,normal,normal
-COL,Colombia,2021,37.4618187,33.69267273,28.84550667,normal,normal,normal
-COL,Colombia,2022,35.78656006,33.49802399,30.71541786,normal,normal,normal
-COL,Colombia,2023,34.71101761,33.82477188,31.46421242,normal,normal,normal
-COL,Colombia,2024,30.70311737060547,36.3077278137207,32.98915481567383,normal,normal,normal
-COL,Colombia,2025,32.4498671043738,35.5378824851686,32.0122504104576,normal,normal,normal
-CRI,Costa Rica,1996,70.704697,16.413544,12.881759,normal,normal,normal
-CRI,Costa Rica,1997,69.713943,16.24144,14.044616,normal,normal,normal
-CRI,Costa Rica,1998,68.750244,14.472871,16.776888,normal,normal,normal
-CRI,Costa Rica,1999,67.604172,16.011551,16.384277,normal,normal,normal
-CRI,Costa Rica,2000,68.750961,14.917838,16.3312,normal,normal,normal
-CRI,Costa Rica,2001,67.789856,14.601736,17.608408,normal,normal,normal
-CRI,Costa Rica,2002,66.27504,15.755439,17.969522,normal,normal,normal
-CRI,Costa Rica,2003,65.154793,16.111792,18.733418,normal,normal,normal
-CRI,Costa Rica,2004,65.263306,15.420306,19.316385,normal,normal,normal
-CRI,Costa Rica,2005,64.123932,15.299187,20.576881,normal,normal,normal
-CRI,Costa Rica,2006,62.785423,15.550348,21.664228,normal,normal,normal
-CRI,Costa Rica,2007,61.5979,16.391228,22.010872,normal,normal,normal
-CRI,Costa Rica,2008,60.063725,17.119276,22.817001,normal,normal,normal
-CRI,Costa Rica,2009,59.818336,16.050037,24.131628,normal,normal,normal
-CRI,Costa Rica,2010,61.018909,17.055805,21.925285,normal,normal,normal
-CRI,Costa Rica,2011,60.789207,17.000002,22.210791,normal,normal,normal
-CRI,Costa Rica,2012,60.042835,15.923619,24.033546,normal,normal,normal
-CRI,Costa Rica,2013,58.210049,16.995043,24.794907,normal,normal,normal
-CRI,Costa Rica,2014,58.394123,17.343304,24.262573,normal,normal,normal
-CRI,Costa Rica,2015,59.863289,16.040039,24.09667,normal,normal,normal
-CRI,Costa Rica,2016,58.46526,16.754868,24.779873,normal,normal,normal
-CRI,Costa Rica,2017,58.586235,17.224396,24.189367,normal,normal,normal
-CRI,Costa Rica,2018,59.504013,16.86739,23.628597,normal,normal,normal
-CRI,Costa Rica,2019,55.344719,18.403429,26.251854,normal,normal,normal
-CRI,Costa Rica,2020,55.552193,17.998053,26.449753,normal,normal,normal
-CRI,Costa Rica,2021,55.743488,18.3757,25.88081,normal,normal,normal
-CRI,Costa Rica,2022,53.023697,19.405497,27.570807,normal,normal,normal
-CRI,Costa Rica,2023,52.99443436,20.04200745,26.9635601,normal,normal,normal
-CRI,Costa Rica,2024,49.48495864868164,21.19625854492188,29.31878471374512,normal,normal,normal
-CRI,Costa Rica,2025,47.450423887972,22.9424826558686,29.6070934561594,normal,normal,normal
-CZE,Czechia,1996,,,,no_row,no_row,no_row
-CZE,Czechia,1997,20.9084,70.72052,8.3710794,break,break,break
-CZE,Czechia,1998,19.932404,71.587105,8.4804907,break,break,break
-CZE,Czechia,1999,18.964928,71.969849,9.0652227,break,break,break
-CZE,Czechia,2000,19.057751,71.658012,9.284236,break,break,break
-CZE,Czechia,2001,18.279633,72.326942,9.393425,break,break,break
-CZE,Czechia,2002,16.509859,73.364937,10.125204,break,break,break
-CZE,Czechia,2003,18.150543,71.394867,10.454591,break,break,break
-CZE,Czechia,2004,15.134939,74.096954,10.768107,break,break,break
-CZE,Czechia,2005,13.740148,74.61393,11.645926,break,break,break
-CZE,Czechia,2006,13.181343,74.537148,12.281507,break,break,break
-CZE,Czechia,2007,12.811905,74.557251,12.63084,break,break,break
-CZE,Czechia,2008,12.344801,73.914314,13.740888,break,break,break
-CZE,Czechia,2009,11.525178,73.572708,14.90211,break,break,break
-CZE,Czechia,2010,10.945982,72.786613,16.267406,break,break,break
-CZE,Czechia,2011,10.360929,71.573494,18.065575,break,break,break
-CZE,Czechia,2012,9.9730797,70.482307,19.544611,break,break,break
-CZE,Czechia,2013,9.2072906,69.824356,20.968353,break,break,break
-CZE,Czechia,2014,8.8221474,68.810608,22.367245,normal,normal,normal
-CZE,Czechia,2015,8.7224808,67.837448,23.440073,normal,normal,normal
-CZE,Czechia,2016,8.1789503,67.758606,24.062445,normal,normal,normal
-CZE,Czechia,2017,7.6048727,66.911522,25.483604,normal,normal,normal
-CZE,Czechia,2018,7.3706803,66.496178,26.133144,normal,normal,normal
-CZE,Czechia,2019,7.3447065,66.546837,26.108458,normal,normal,normal
-CZE,Czechia,2020,6.6855254,65.980049,27.334427,normal,normal,normal
-CZE,Czechia,2021,6.438849,64.034508,29.526644,normal,normal,normal
-CZE,Czechia,2022,6.2789221,63.948219,29.772858,normal,normal,normal
-CZE,Czechia,2023,6.406173706,62.83149338,30.76233292,normal,normal,normal
-CZE,Czechia,2024,6.093618392944336,62.80052185058594,31.10586166381836,normal,normal,normal
-CZE,Czechia,2025,5.96457935850308,61.5092956462464,32.5261249952505,normal,normal,normal
-DEU,Germany,1996,,,,no_row,no_row,no_row
-DEU,Germany,1997,22.162323,60.878197,16.959478,break,break,break
-DEU,Germany,1998,21.186062,61.389507,17.424431,break,break,break
-DEU,Germany,1999,23.779684,58.670483,17.549835,break,break,break
-DEU,Germany,2000,22.913401,58.761414,18.325188,break,break,break
-DEU,Germany,2001,21.746897,60.060459,18.192644,break,break,break
-DEU,Germany,2002,21.194084,60.19413,18.611786,break,break,break
-DEU,Germany,2003,20.538736,60.09087,19.370392,break,break,break
-DEU,Germany,2004,19.764454,59.634529,20.601019,break,break,break
-DEU,Germany,2005,20.324118,59.378479,20.297405,break,break,break
-DEU,Germany,2006,20.040241,59.812206,20.147552,break,break,break
-DEU,Germany,2007,18.618464,60.631874,20.749664,break,break,break
-DEU,Germany,2008,17.505869,60.663509,21.83062,break,break,break
-DEU,Germany,2009,17.171288,59.762356,23.066357,break,break,break
-DEU,Germany,2010,16.683901,59.943279,23.37282,break,break,break
-DEU,Germany,2011,16.087284,59.008881,24.903835,break,break,break
-DEU,Germany,2012,15.933292,58.323814,25.742893,break,break,break
-DEU,Germany,2013,15.718488,57.934292,26.347219,break,break,break
-DEU,Germany,2014,14.939327,61.396847,23.663828,normal,normal,normal
-DEU,Germany,2015,14.880652,60.682072,24.437277,normal,normal,normal
-DEU,Germany,2016,14.938756,59.832939,25.228304,normal,normal,normal
-DEU,Germany,2017,14.628911,59.638489,25.732599,normal,normal,normal
-DEU,Germany,2018,14.33326,59.226143,26.440598,normal,normal,normal
-DEU,Germany,2019,14.224874,58.459927,27.315199,normal,normal,normal
-DEU,Germany,2020,14.43553924560547,56.63710403442383,28.92735862731934,normal,normal,normal
-DEU,Germany,2021,15.79592227935791,54.27503204345703,29.92904663085938,normal,normal,normal
-DEU,Germany,2022,16.5561351776123,53.2068977355957,30.23696708679199,normal,normal,normal
-DEU,Germany,2023,16.7197093963623,52.08221054077148,31.19808197021484,normal,normal,normal
-DEU,Germany,2024,15.73505687713623,51.73284912109375,32.5320930480957,normal,normal,normal
-DEU,Germany,2025,13.8095028975375,52.258580892609,33.9319162098534,normal,normal,normal
-DNK,Denmark,1996,,,,no_row,no_row,no_row
-DNK,Denmark,1997,,,,no_row,no_row,no_row
-DNK,Denmark,1998,24.166777,49.326031,26.507191,break,break,break
-DNK,Denmark,1999,23.505632,49.407791,27.086575,break,break,break
-DNK,Denmark,2000,22.044994,50.778893,27.176115,break,break,break
-DNK,Denmark,2001,20.865631,48.151619,30.982752,break,break,break
-DNK,Denmark,2002,19.994623,48.296307,31.70907,break,break,break
-DNK,Denmark,2003,22.028566,44.522396,33.449036,break,break,break
-DNK,Denmark,2004,21.329813,43.747814,34.922371,break,break,break
-DNK,Denmark,2005,20.35738,43.46133,36.18129,break,break,break
-DNK,Denmark,2006,20.151941,42.832169,37.015888,break,break,break
-DNK,Denmark,2007,26.948431,39.515396,33.536175,break,break,break
-DNK,Denmark,2008,25.454651,40.901531,33.643822,normal,normal,normal
-DNK,Denmark,2009,24.67923,39.785648,35.535122,normal,normal,normal
-DNK,Denmark,2010,23.405273,40.098858,36.495869,normal,normal,normal
-DNK,Denmark,2011,21.749319,40.397877,37.852802,normal,normal,normal
-DNK,Denmark,2012,20.255709,39.806328,39.937965,normal,normal,normal
-DNK,Denmark,2013,19.610802,39.966743,40.422455,normal,normal,normal
-DNK,Denmark,2014,19.166321,40.141644,40.692032,normal,normal,normal
-DNK,Denmark,2015,18.924141,39.094833,41.981026,normal,normal,normal
-DNK,Denmark,2016,18.267565,39.210312,42.522121,normal,normal,normal
-DNK,Denmark,2017,17.179026,38.504265,44.316708,normal,normal,normal
-DNK,Denmark,2018,16.668785,38.164898,45.166317,normal,normal,normal
-DNK,Denmark,2019,16.536467,37.594078,45.869457,normal,normal,normal
-DNK,Denmark,2020,16.665188,38.782024,44.552788,normal,normal,normal
-DNK,Denmark,2021,15.898247,36.241413,47.86034,normal,normal,normal
-DNK,Denmark,2022,15.5525322,35.44609451,49.00137329,normal,normal,normal
-DNK,Denmark,2023,15.19673824,35.40143585,49.40182877,normal,normal,normal
-DNK,Denmark,2024,13.6326265335083,35.1199836730957,51.24739074707031,normal,normal,normal
-DNK,Denmark,2025,12.7319675573521,34.7266260696099,52.5414063730379,break,break,break
-ESP,Spain,1996,,,,no_row,no_row,no_row
-ESP,Spain,1997,68.584358,13.406527,18.009117,break,break,break
-ESP,Spain,1998,66.86187,13.942773,19.19536,break,break,break
-ESP,Spain,1999,64.959427,14.83008,20.210491,break,break,break
-ESP,Spain,2000,62.656815,15.481082,21.862101,break,break,break
-ESP,Spain,2001,60.699776,16.142826,23.1574,break,break,break
-ESP,Spain,2002,58.332298,16.992916,24.674786,break,break,break
-ESP,Spain,2003,56.723602,17.786108,25.490288,break,break,break
-ESP,Spain,2004,54.657261,18.36647,26.976271,break,break,break
-ESP,Spain,2005,51.069115,20.084293,28.846592,break,break,break
-ESP,Spain,2006,49.854599,20.785103,29.3603,break,break,break
-ESP,Spain,2007,48.977974,21.065844,29.956184,normal,normal,normal
-ESP,Spain,2008,48.296528,21.514883,30.188587,normal,normal,normal
-ESP,Spain,2009,47.353222,21.530878,31.115898,normal,normal,normal
-ESP,Spain,2010,45.910656,21.597589,32.491753,normal,normal,normal
-ESP,Spain,2011,44.468296,22.204897,33.326809,normal,normal,normal
-ESP,Spain,2012,43.603992,22.154747,34.241261,normal,normal,normal
-ESP,Spain,2013,42.500034,22.068859,35.431107,normal,normal,normal
-ESP,Spain,2014,41.599163,21.853004,36.547832,normal,normal,normal
-ESP,Spain,2015,40.448895,22.046331,37.504776,normal,normal,normal
-ESP,Spain,2016,39.12973,22.472944,38.397327,normal,normal,normal
-ESP,Spain,2017,38.340286,22.725344,38.934372,normal,normal,normal
-ESP,Spain,2018,37.025665,23.12767,39.846661,normal,normal,normal
-ESP,Spain,2019,35.708855,22.951399,41.339748,normal,normal,normal
-ESP,Spain,2020,34.067146,23.273985,42.658867,normal,normal,normal
-ESP,Spain,2021,33.19039917,23.16477013,43.64483261,normal,normal,normal
-ESP,Spain,2022,32.568668,22.711613,44.719719,normal,normal,normal
-ESP,Spain,2023,32.49423218,22.52768898,44.97808075,normal,normal,normal
-ESP,Spain,2024,31.50169372558594,22.94047737121582,45.55783081054688,normal,normal,normal
-ESP,Spain,2025,31.1144449932754,22.9510549945784,45.9345000121463,normal,normal,normal
-EST,Estonia,1996,,,,no_row,no_row,no_row
-EST,Estonia,1997,16.594234,48.258999,35.146767,break,break,break
-EST,Estonia,1998,15.368979,49.349716,35.281303,normal,normal,normal
-EST,Estonia,1999,14.679297,50.878857,34.441845,normal,normal,normal
-EST,Estonia,2000,12.403818,52.408531,35.187653,normal,normal,normal
-EST,Estonia,2001,11.949459,52.446922,35.603615,normal,normal,normal
-EST,Estonia,2002,11.335966,53.220188,35.443844,normal,normal,normal
-EST,Estonia,2003,10.477609,53.826576,35.695816,normal,normal,normal
-EST,Estonia,2004,9.9404135,52.865025,37.194561,normal,normal,normal
-EST,Estonia,2005,9.3764915,51.757652,38.865856,normal,normal,normal
-EST,Estonia,2006,9.3065472,51.932323,38.761127,normal,normal,normal
-EST,Estonia,2007,9.0773401,51.1488,39.773857,normal,normal,normal
-EST,Estonia,2008,9.9807587,48.456123,41.563114,normal,normal,normal
-EST,Estonia,2009,8.841732,46.195736,44.962532,normal,normal,normal
-EST,Estonia,2010,8.1093817,48.113487,43.77713,normal,normal,normal
-EST,Estonia,2011,8.4096651,46.438175,45.152157,normal,normal,normal
-EST,Estonia,2012,7.5723624,46.599342,45.828297,normal,normal,normal
-EST,Estonia,2013,6.7290268,47.311459,45.959515,normal,normal,normal
-EST,Estonia,2014,7.8692222,45.989273,46.141506,normal,normal,normal
-EST,Estonia,2015,8.3982143,44.239498,47.362286,normal,normal,normal
-EST,Estonia,2016,7.6245532,44.308128,48.067318,normal,normal,normal
-EST,Estonia,2017,7.7592874,43.01841,49.222305,normal,normal,normal
-EST,Estonia,2018,7.4170051,41.361931,51.221062,normal,normal,normal
-EST,Estonia,2019,7.0576324,41.175655,51.766712,normal,normal,normal
-EST,Estonia,2020,6.1481104,41.415203,52.436687,normal,normal,normal
-EST,Estonia,2021,7.3956256,40.600861,52.003513,normal,normal,normal
-EST,Estonia,2022,6.9811878,39.495785,53.523026,normal,normal,normal
-EST,Estonia,2023,6.840322495,40.37405014,52.78562546,normal,normal,normal
-EST,Estonia,2024,6.500734806060791,39.37607574462891,54.12318801879883,normal,normal,normal
-EST,Estonia,2025,6.89631959228938,39.6987839423862,53.4048964653245,normal,normal,normal
-FIN,Finland,1996,,,,no_row,no_row,no_row
-FIN,Finland,1997,,,,no_row,no_row,no_row
-FIN,Finland,1998,,,,no_row,no_row,no_row
-FIN,Finland,1999,,,,no_row,no_row,no_row
-FIN,Finland,2000,25.280655,38.846569,35.872776,normal,normal,normal
-FIN,Finland,2001,,,,no_row,no_row,no_row
-FIN,Finland,2002,,,,no_row,no_row,no_row
-FIN,Finland,2003,22.421001,40.621685,36.957314,normal,normal,normal
-FIN,Finland,2004,20.515736,41.021999,38.462265,normal,normal,normal
-FIN,Finland,2005,19.046911,41.551853,39.401237,normal,normal,normal
-FIN,Finland,2006,18.152107,41.485794,40.362099,normal,normal,normal
-FIN,Finland,2007,17.271042,41.067326,41.661633,normal,normal,normal
-FIN,Finland,2008,16.568264,41.194996,42.23674,normal,normal,normal
-FIN,Finland,2009,15.574986,41.145164,43.27985,normal,normal,normal
-FIN,Finland,2010,14.754109,41.276569,43.969322,normal,normal,normal
-FIN,Finland,2011,13.747577,40.527706,45.724716,normal,normal,normal
-FIN,Finland,2012,12.632768,41.210335,46.156898,normal,normal,normal
-FIN,Finland,2013,11.632454,41.292404,47.075142,normal,normal,normal
-FIN,Finland,2014,10.828724,40.701469,48.469807,normal,normal,normal
-FIN,Finland,2015,9.9424324,40.715591,49.341976,normal,normal,normal
-FIN,Finland,2016,9.492753983,39.71014404,50.79710007,break,break,break
-FIN,Finland,2017,8.7527351,39.095551,52.151714,normal,normal,normal
-FIN,Finland,2018,8.2602339,38.66959,53.070175,normal,normal,normal
-FIN,Finland,2019,7.3135409,39.174511,53.511948,normal,normal,normal
-FIN,Finland,2020,6.4586358,37.518143,56.023224,normal,normal,normal
-FIN,Finland,2021,8.632041,41.258228,50.10973,normal,normal,normal
-FIN,Finland,2022,8.467153549,41.67883301,49.85401535,normal,normal,normal
-FIN,Finland,2023,8.21818161,41.52727127,50.25454712,normal,normal,normal
-FIN,Finland,2024,8.495320320129395,41.25270080566406,50.25197982788086,normal,normal,normal
-FIN,Finland,2025,7.9971181556196,41.4265129682997,50.5763688760807,normal,normal,normal
-FRA,France,1996,,,,no_row,no_row,no_row
-FRA,France,1997,43.691235,35.991375,20.317392,break,break,break
-FRA,France,1998,42.223331,36.70792,21.06875,normal,normal,normal
-FRA,France,1999,41.021751,37.086197,21.89205,normal,normal,normal
-FRA,France,2000,40.581059,37.391422,22.027519,normal,normal,normal
-FRA,France,2001,38.694168,37.755722,23.550108,normal,normal,normal
-FRA,France,2002,37.489243,37.666527,24.844231,normal,normal,normal
-FRA,France,2003,36.933216,38.303444,24.76334,normal,normal,normal
-FRA,France,2004,36.121353,38.447258,25.431391,normal,normal,normal
-FRA,France,2005,35.123264,38.320889,26.555849,normal,normal,normal
-FRA,France,2006,34.247639,38.171764,27.580599,normal,normal,normal
-FRA,France,2007,33.146885,38.879845,27.973269,normal,normal,normal
-FRA,France,2008,31.53285,39.392376,29.074776,normal,normal,normal
-FRA,France,2009,30.745558,38.825706,30.428736,normal,normal,normal
-FRA,France,2010,30.433266,38.893467,30.673267,normal,normal,normal
-FRA,France,2011,29.399235,39.178383,31.422382,normal,normal,normal
-FRA,France,2012,28.249834,39.078506,32.671661,normal,normal,normal
-FRA,France,2013,26.080164,39.869949,34.049885,normal,normal,normal
-FRA,France,2014,23.696249,40.528553,35.7752,normal,normal,normal
-FRA,France,2015,23.1081714630127,40.35120391845703,36.54062271118164,normal,normal,normal
-FRA,France,2016,22.47497177124023,40.64895629882813,36.87606811523438,normal,normal,normal
-FRA,France,2017,22.22625923156738,40.23038482666016,37.54335784912109,normal,normal,normal
-FRA,France,2018,21.01158714294434,39.54580688476563,39.44260787963867,normal,normal,normal
-FRA,France,2019,19.45271492004395,39.9970588684082,40.55022811889648,normal,normal,normal
-FRA,France,2020,18.30824279785156,39.15601348876953,42.53574371337891,normal,normal,normal
-FRA,France,2021,17.76850891113281,38.71428298950195,43.51720809936523,normal,normal,normal
-FRA,France,2022,16.5915641784668,38.70003128051758,44.70840454101563,normal,normal,normal
-FRA,France,2023,15.98655700683594,38.37966918945313,45.63377380371094,normal,normal,normal
-FRA,France,2024,15.53278923034668,37.97382354736328,46.49338531494141,normal,normal,normal
-FRA,France,2025,15.0021611897057,37.0568100839943,47.9410287262999,normal,normal,normal
-GBR,United Kingdom,1996,,,,no_row,no_row,no_row
-GBR,United Kingdom,1997,49.430943,29.178541,21.390516,break,break,break
-GBR,United Kingdom,1998,47.757301,29.665239,22.577459,break,break,break
-GBR,United Kingdom,1999,45.859806,30.570824,23.56937,break,break,break
-GBR,United Kingdom,2000,44.619102,30.836182,24.544714,break,break,break
-GBR,United Kingdom,2001,43.40062,31.296932,25.302448,break,break,break
-GBR,United Kingdom,2002,41.422478,32.109142,26.46838,break,break,break
-GBR,United Kingdom,2003,40.318527,32.275608,27.405865,break,break,break
-GBR,United Kingdom,2004,38.542225,32.546181,28.911596,break,break,break
-GBR,United Kingdom,2005,36.936729,33.580318,29.482952,break,break,break
-GBR,United Kingdom,2006,32.897465,32.829632,34.272907,break,break,break
-GBR,United Kingdom,2007,30.705154,33.5839,35.710945,break,break,break
-GBR,United Kingdom,2008,31.753574,32.972931,35.273495,break,break,break
-GBR,United Kingdom,2009,29.555449,33.337765,37.106785,break,break,break
-GBR,United Kingdom,2010,27.898699,33.807289,38.29401,break,break,break
-GBR,United Kingdom,2011,25.610565,34.62582,39.763615,break,break,break
-GBR,United Kingdom,2012,23.534439,34.885033,41.580528,break,break,break
-GBR,United Kingdom,2013,22.276873,34.731964,42.991165,break,break,break
-GBR,United Kingdom,2014,21.947645,34.556164,43.496193,normal,normal,normal
-GBR,United Kingdom,2015,21.095249,33.995499,44.909252,normal,normal,normal
-GBR,United Kingdom,2016,19.513773,34.162834,46.323395,normal,normal,normal
-GBR,United Kingdom,2017,19.114626,34.007793,46.877583,normal,normal,normal
-GBR,United Kingdom,2018,20.00045,32.267807,47.731743,normal,normal,normal
-GBR,United Kingdom,2019,18.43381881713867,31.92613983154297,49.64004135131836,normal,normal,normal
-GBR,United Kingdom,2020,16.74142074584961,30.96963882446289,52.2889404296875,normal,normal,normal
-GBR,United Kingdom,2021,16.41833305358887,31.02778816223145,52.55387878417969,normal,normal,normal
-GBR,United Kingdom,2022,17.14543724060059,29.45376014709473,53.40080261230469,normal,normal,normal
-GBR,United Kingdom,2023,16.53026390075684,28.71075820922852,54.75897598266602,normal,normal,normal
-GBR,United Kingdom,2024,15.96691989898682,27.94598007202148,56.08710098266602,normal,normal,normal
-GBR,United Kingdom,2025,15.4993923856608,27.4216229392043,57.0767765162286,normal,normal,normal
-GRC,Greece,1996,58.288288,28.880386,12.831325,break,break,break
-GRC,Greece,1997,56.729996,29.836248,13.433756,break,break,break
-GRC,Greece,1998,54.294796,30.651434,15.053772,break,break,break
-GRC,Greece,1999,52.636833,31.946512,15.416656,break,break,break
-GRC,Greece,2000,50.989609,33.295288,15.715105,break,break,break
-GRC,Greece,2001,49.760056,33.823517,16.416426,break,break,break
-GRC,Greece,2002,47.890194,34.76244,17.347368,break,break,break
-GRC,Greece,2003,46.045078,36.023159,17.931763,break,break,break
-GRC,Greece,2004,42.796188,37.484692,19.71912,break,break,break
-GRC,Greece,2005,41.360538,38.328201,20.311262,break,break,break
-GRC,Greece,2006,39.963753,38.730911,21.305334,break,break,break
-GRC,Greece,2007,38.859146,39.458729,21.682127,break,break,break
-GRC,Greece,2008,37.445549,39.722206,22.832247,break,break,break
-GRC,Greece,2009,36.991047,39.705212,23.30374,break,break,break
-GRC,Greece,2010,35.472473,39.979736,24.547791,break,break,break
-GRC,Greece,2011,33.702446,40.314236,25.98332,break,break,break
-GRC,Greece,2012,32.586784,40.680149,26.733065,break,break,break
-GRC,Greece,2013,31.323763,41.157101,27.519138,break,break,break
-GRC,Greece,2014,30.243805,41.245655,28.51054,normal,normal,normal
-GRC,Greece,2015,28.012457,41.909142,30.0784,normal,normal,normal
-GRC,Greece,2016,26.775047,41.314632,31.91032,normal,normal,normal
-GRC,Greece,2017,26.108173,41.17979,32.712036,normal,normal,normal
-GRC,Greece,2018,25.703587,41.193134,33.103279,normal,normal,normal
-GRC,Greece,2019,24.586903,41.848072,33.565025,normal,normal,normal
-GRC,Greece,2020,22.28746,43.204212,34.508327,normal,normal,normal
-GRC,Greece,2021,20.695595,43.229523,36.074879,normal,normal,normal
-GRC,Greece,2022,18.801727,44.062466,37.135807,normal,normal,normal
-GRC,Greece,2023,18.4168663,44.85585785,36.72727585,normal,normal,normal
-GRC,Greece,2024,17.3916187286377,44.73693084716797,37.8714485168457,normal,normal,normal
-GRC,Greece,2025,17.5384597393355,44.474166054349,37.9873742063155,normal,normal,normal
-HUN,Hungary,1996,,,,no_row,no_row,no_row
-HUN,Hungary,1997,42.326206,45.495228,12.178566,break,break,break
-HUN,Hungary,1998,41.532196,45.104393,13.363412,normal,normal,normal
-HUN,Hungary,1999,37.565609,48.626041,13.808351,normal,normal,normal
-HUN,Hungary,2000,35.278938,50.368622,14.352439,normal,normal,normal
-HUN,Hungary,2001,34.309166,51.261436,14.429396,normal,normal,normal
-HUN,Hungary,2002,33.011005,52.406593,14.5824,normal,normal,normal
-HUN,Hungary,2003,29.738861,54.318993,15.942147,normal,normal,normal
-HUN,Hungary,2004,28.448185,54.019844,17.531971,normal,normal,normal
-HUN,Hungary,2005,27.301311,54.46146,18.237226,normal,normal,normal
-HUN,Hungary,2006,25.363134,55.614426,19.022438,normal,normal,normal
-HUN,Hungary,2007,24.244894,56.194862,19.560244,normal,normal,normal
-HUN,Hungary,2008,23.565308,55.446201,20.988491,normal,normal,normal
-HUN,Hungary,2009,22.5121,55.363083,22.124817,normal,normal,normal
-HUN,Hungary,2010,21.597336,55.911804,22.49086,normal,normal,normal
-HUN,Hungary,2011,20.965315,55.564846,23.469839,normal,normal,normal
-HUN,Hungary,2012,20.340324,54.799419,24.860256,normal,normal,normal
-HUN,Hungary,2013,19.865381,54.63343,25.501186,normal,normal,normal
-HUN,Hungary,2014,18.872559,54.7896,26.337843,normal,normal,normal
-HUN,Hungary,2015,18.404682,54.276981,27.318335,normal,normal,normal
-HUN,Hungary,2016,18.414808,54.755527,26.829664,normal,normal,normal
-HUN,Hungary,2017,17.879171,55.122253,26.998577,normal,normal,normal
-HUN,Hungary,2018,16.664532,54.848988,28.486479,normal,normal,normal
-HUN,Hungary,2019,16.371016,53.362923,30.266064,normal,normal,normal
-HUN,Hungary,2020,15.752853,52.921982,31.325165,normal,normal,normal
-HUN,Hungary,2021,14.587786,51.636433,33.775784,normal,normal,normal
-HUN,Hungary,2022,13.70813084,52.35522461,33.93664551,normal,normal,normal
-HUN,Hungary,2023,13.11830521,52.17657471,34.70512009,normal,normal,normal
-HUN,Hungary,2024,12.21492767333984,51.25314712524414,36.53192520141602,normal,normal,normal
-HUN,Hungary,2025,12.1219446661494,50.8828259306785,36.9952294031721,normal,normal,normal
-IRL,Ireland,1996,,,,no_row,no_row,no_row
-IRL,Ireland,1997,,,,no_row,no_row,no_row
-IRL,Ireland,1998,,,,no_row,no_row,no_row
-IRL,Ireland,1999,,,,no_row,no_row,no_row
-IRL,Ireland,2000,40.358593,37.810265,21.831142,break,break,break
-IRL,Ireland,2001,42.769333,33.1222,24.108467,break,break,break
-IRL,Ireland,2002,37.586857,36.734119,25.679022,break,break,break
-IRL,Ireland,2003,35.535934,37.610016,26.85405,break,break,break
-IRL,Ireland,2004,34.10759,37.169434,28.722975,break,break,break
-IRL,Ireland,2005,32.491302,36.912651,30.596048,break,break,break
-IRL,Ireland,2006,30.443193,36.017651,33.539158,break,break,break
-IRL,Ireland,2007,29.018419,35.95192,35.029663,break,break,break
-IRL,Ireland,2008,27.143539,36.031609,36.824852,break,break,break
-IRL,Ireland,2009,25.700012,35.64711,38.652878,break,break,break
-IRL,Ireland,2010,24.308697,34.937729,40.753574,break,break,break
-IRL,Ireland,2011,23.429026,35.165924,41.405052,break,break,break
-IRL,Ireland,2012,22.596939,34.303467,43.099594,break,break,break
-IRL,Ireland,2013,20.496054,34.289505,45.214443,break,break,break
-IRL,Ireland,2014,18.197573,37.238861,44.563564,normal,normal,normal
-IRL,Ireland,2015,17.45558,35.997128,46.547295,normal,normal,normal
-IRL,Ireland,2016,15.435917,34.922569,49.641514,normal,normal,normal
-IRL,Ireland,2017,14.955482,36.072002,48.972515,normal,normal,normal
-IRL,Ireland,2018,13.926167,35.434101,50.639732,normal,normal,normal
-IRL,Ireland,2019,13.759938,35.270782,50.969276,normal,normal,normal
-IRL,Ireland,2020,11.982285,34.593945,53.423771,normal,normal,normal
-IRL,Ireland,2021,10.031221,32.233925,57.734856,normal,normal,normal
-IRL,Ireland,2022,10.05767154693604,32.75401306152344,57.18831634521484,normal,normal,normal
-IRL,Ireland,2023,9.449056625366211,32.39783477783203,58.15310668945313,normal,normal,normal
-IRL,Ireland,2024,8.309189796447754,30.01332855224609,61.67748260498047,normal,normal,normal
-IRL,Ireland,2025,7.39136828810436,29.8760348451949,62.7325968667007,normal,normal,normal
-ISL,Iceland,1996,,,,no_row,no_row,no_row
-ISL,Iceland,1997,,,,missing,missing,missing
-ISL,Iceland,1998,,,,missing,missing,missing
-ISL,Iceland,1999,,,,missing,missing,missing
-ISL,Iceland,2000,,,,missing,missing,missing
-ISL,Iceland,2001,,,,missing,missing,missing
-ISL,Iceland,2002,,,,missing,missing,missing
-ISL,Iceland,2003,40.595142,29.210251,30.194607,normal,normal,normal
-ISL,Iceland,2004,40.931034,29.326857,29.742111,normal,normal,normal
-ISL,Iceland,2005,37.852684,29.978704,32.168613,normal,normal,normal
-ISL,Iceland,2006,35.595898,30.102655,34.301445,normal,normal,normal
-ISL,Iceland,2007,34.899021,31.356173,33.744808,normal,normal,normal
-ISL,Iceland,2008,34.278172,30.968821,34.75301,normal,normal,normal
-ISL,Iceland,2009,32.242737,31.021173,36.736088,normal,normal,normal
-ISL,Iceland,2010,32.955692,30.572073,36.472233,normal,normal,normal
-ISL,Iceland,2011,33.009098,28.695332,38.29557,normal,normal,normal
-ISL,Iceland,2012,32.771286,27.566292,39.662426,normal,normal,normal
-ISL,Iceland,2013,31.853872,27.773439,40.372688,normal,normal,normal
-ISL,Iceland,2014,29.644611,28.739893,41.615498,normal,normal,normal
-ISL,Iceland,2015,26.685776,29.163904,44.150318,normal,normal,normal
-ISL,Iceland,2016,22.977928,31.232513,45.789558,normal,normal,normal
-ISL,Iceland,2017,24.993124,28.269289,46.737587,normal,normal,normal
-ISL,Iceland,2018,22.736359,28.194933,49.068707,normal,normal,normal
-ISL,Iceland,2019,21.933062,28.992723,49.074215,normal,normal,normal
-ISL,Iceland,2020,22.181812,30.26265,47.555538,normal,normal,normal
-ISL,Iceland,2021,18.309969,30.125093,51.564938,normal,normal,normal
-ISL,Iceland,2022,17.39543533,27.93709946,54.66746521,normal,normal,normal
-ISL,Iceland,2023,17.27028847,27.37529564,55.35441589,normal,normal,normal
-ISL,Iceland,2024,,,,no_row,no_row,no_row
-ISL,Iceland,2025,,,,no_row,no_row,no_row
-ISR,Israel,1996,,,,no_row,no_row,no_row
-ISR,Israel,1997,,,,missing,missing,missing
-ISR,Israel,1998,,,,missing,missing,missing
-ISR,Israel,1999,,,,missing,missing,missing
-ISR,Israel,2000,,,,missing,missing,missing
-ISR,Israel,2001,,,,missing,missing,missing
-ISR,Israel,2002,19.17635,36.548618,44.275032,break,break,break
-ISR,Israel,2003,17.585011,36.957161,45.457832,break,break,break
-ISR,Israel,2004,,,,no_row,no_row,no_row
-ISR,Israel,2005,19.544037,34.649605,45.806358,break,break,break
-ISR,Israel,2006,,,,no_row,no_row,no_row
-ISR,Israel,2007,18.258318,34.59528,47.1464,break,break,break
-ISR,Israel,2008,17.335896,35.52948,47.134624,break,break,break
-ISR,Israel,2009,16.478914,34.859909,48.661175,break,break,break
-ISR,Israel,2010,16.602232,34.017166,49.3806,break,break,break
-ISR,Israel,2011,15.768409,34.678032,49.553558,break,break,break
-ISR,Israel,2012,14.687439,34.512508,50.800053,break,break,break
-ISR,Israel,2013,14.055309,34.133713,51.810978,break,break,break
-ISR,Israel,2014,13.7171,33.240799,53.042099,normal,normal,normal
-ISR,Israel,2015,13.624761,33.39616,52.97908,normal,normal,normal
-ISR,Israel,2016,12.432308,33.105724,54.461967,normal,normal,normal
-ISR,Israel,2017,12.021179,32.646366,55.332455,normal,normal,normal
-ISR,Israel,2018,12.819417,32.433453,54.747131,normal,normal,normal
-ISR,Israel,2019,12.011636,32.622246,55.366119,normal,normal,normal
-ISR,Israel,2020,11.035258,33.885052,55.079689,normal,normal,normal
-ISR,Israel,2021,11.464433,33.938992,54.596577,normal,normal,normal
-ISR,Israel,2022,10.85827732,33.12508011,56.01663971,normal,normal,normal
-ISR,Israel,2023,11.30876637,33.15139389,55.5398407,normal,normal,normal
-ISR,Israel,2024,11.3326530456543,32.67024993896484,55.99709701538086,normal,normal,normal
-ISR,Israel,2025,12.0064507291589,31.2141186291922,56.7794306416489,normal,normal,normal
-ITA,Italy,1996,,,,no_row,no_row,no_row
-ITA,Italy,1997,,,,no_row,no_row,no_row
-ITA,Italy,1998,60.834293,31.137962,8.0277414,break,break,break
-ITA,Italy,1999,59.018307,32.094028,8.8876667,break,break,break
-ITA,Italy,2000,58.782646,32.152428,9.0649252,break,break,break
-ITA,Italy,2001,57.438786,32.679893,9.881321,break,break,break
-ITA,Italy,2002,56.339264,33.414097,10.246637,break,break,break
-ITA,Italy,2003,52.111935,37.425522,10.462543,break,break,break
-ITA,Italy,2004,51.435234,36.471115,12.093648,break,break,break
-ITA,Italy,2005,49.77562,37.39407,12.830312,break,break,break
-ITA,Italy,2006,48.338287,37.983643,13.678071,break,break,break
-ITA,Italy,2007,47.026562,38.296501,14.676938,break,break,break
-ITA,Italy,2008,45.743519,38.548084,15.708399,break,break,break
-ITA,Italy,2009,44.948437,39.062401,15.989163,break,break,break
-ITA,Italy,2010,43.991367,39.675659,16.332973,break,break,break
-ITA,Italy,2011,42.76849,40.781681,16.449827,break,break,break
-ITA,Italy,2012,41.226585,41.314072,17.459343,break,break,break
-ITA,Italy,2013,40.33062,41.552197,18.117186,break,break,break
-ITA,Italy,2014,39.021358,42.113319,18.865322,normal,normal,normal
-ITA,Italy,2015,38.231251,41.989841,19.778906,normal,normal,normal
-ITA,Italy,2016,37.838161,42.055065,20.106771,normal,normal,normal
-ITA,Italy,2017,36.97945,41.547642,21.47291,normal,normal,normal
-ITA,Italy,2018,36.110641,41.730125,22.159235,normal,normal,normal
-ITA,Italy,2019,35.433449,42.039909,22.526642,normal,normal,normal
-ITA,Italy,2020,35.034435,42.013382,22.952181,normal,normal,normal
-ITA,Italy,2021,34.703789,42.212124,23.084085,normal,normal,normal
-ITA,Italy,2022,34.264732,42.201275,23.533993,normal,normal,normal
-ITA,Italy,2023,31.95138741,43.19004822,24.85856247,normal,normal,normal
-ITA,Italy,2024,30.62881278991699,43.51048278808594,25.86070442199707,normal,normal,normal
-ITA,Italy,2025,30.3613978242965,43.7445273823477,25.8940747933558,normal,normal,normal
-JPN,Japan,1996,,,,no_row,no_row,no_row
-JPN,Japan,1997,,,26.944363,missing,missing,break
-JPN,Japan,1998,,,27.724775,missing,missing,break
-JPN,Japan,1999,,,28.801844,missing,missing,break
-JPN,Japan,2000,,,30.635012,missing,missing,break
-JPN,Japan,2001,,,31.749212,missing,missing,break
-JPN,Japan,2002,,,34.391228,missing,missing,break
-JPN,Japan,2003,,,35.481075,missing,missing,break
-JPN,Japan,2004,,,36.810345,missing,missing,break
-JPN,Japan,2005,,,38.443737,missing,missing,break
-JPN,Japan,2006,,,39.00938,missing,missing,break
-JPN,Japan,2007,,,39.739414,missing,missing,break
-JPN,Japan,2008,,,41.7906,missing,missing,break
-JPN,Japan,2009,,,42.810066,missing,missing,break
-JPN,Japan,2010,,,44.1203,missing,missing,break
-JPN,Japan,2011,,,45.922207,missing,missing,break
-JPN,Japan,2012,,,46.479298,missing,missing,break
-JPN,Japan,2013,,,47.100338,missing,missing,break
-JPN,Japan,2014,,,48.233822,missing,missing,other_category
-JPN,Japan,2015,,,49.524113,missing,missing,other_category
-JPN,Japan,2016,,,50.659801,missing,missing,other_category
-JPN,Japan,2017,,,52.151409,missing,missing,other_category
-JPN,Japan,2018,,,52.841282,missing,missing,other_category
-JPN,Japan,2019,,,53.901878,missing,missing,other_category
-JPN,Japan,2020,,,55.164398,missing,missing,other_category
-JPN,Japan,2021,,,57.033333,missing,missing,other_category
-JPN,Japan,2022,,,57.32715988,missing,missing,other_category
-JPN,Japan,2023,,,57.74975204,missing,missing,other_category
-JPN,Japan,2024,,,58.84896850585938,missing,missing,other_category
-JPN,Japan,2025,,40.4141616566466,59.5858383433534,missing,other_category,other_category
-KOR,Korea,1996,,,,no_row,no_row,no_row
-KOR,Korea,1997,46.861576,39.173302,13.965126,break,break,break
-KOR,Korea,1998,42.23727,41.662975,16.099754,break,break,break
-KOR,Korea,1999,40.789959,42.166306,17.043734,break,break,break
-KOR,Korea,2000,39.73143,42.427238,17.841333,break,break,break
-KOR,Korea,2001,38.082668,42.8806,19.03673,break,break,break
-KOR,Korea,2002,36.457504,43.319469,20.223024,break,break,break
-KOR,Korea,2003,33.280449,43.217739,23.50181,break,break,break
-KOR,Korea,2004,31.793749,43.565762,24.640488,break,break,break
-KOR,Korea,2005,30.146925,43.620491,26.232584,break,break,break
-KOR,Korea,2006,28.362244,43.611935,28.025822,break,break,break
-KOR,Korea,2007,26.695696,43.392387,29.911917,break,break,break
-KOR,Korea,2008,25.38792,42.670452,31.941628,break,break,break
-KOR,Korea,2009,23.958387,42.266373,33.775242,break,break,break
-KOR,Korea,2010,23.463112,41.722027,34.814861,break,break,break
-KOR,Korea,2011,22.829487,41.285046,35.885468,break,break,break
-KOR,Korea,2012,21.744848,40.755405,37.499748,normal,normal,normal
-KOR,Korea,2013,20.333736,40.704407,38.961857,normal,normal,normal
-KOR,Korea,2014,18.722092,40.71471,40.563198,normal,normal,normal
-KOR,Korea,2015,17.599569,40.831745,41.568684,normal,normal,normal
-KOR,Korea,2016,16.220409,40.778442,43.001148,normal,normal,normal
-KOR,Korea,2017,15.211206,40.374645,44.414146,normal,normal,normal
-KOR,Korea,2018,14.458288,39.378452,46.163258,normal,normal,normal
-KOR,Korea,2019,13.670773,38.693756,47.635471,normal,normal,normal
-KOR,Korea,2020,12.935356,38.540112,48.524532,normal,normal,normal
-KOR,Korea,2021,11.717136,38.612267,49.670597,normal,normal,normal
-KOR,Korea,2022,10.64744091,38.34685135,51.00570679,normal,normal,normal
-KOR,Korea,2023,8.983387947,38.18809509,52.82851791,normal,normal,normal
-KOR,Korea,2024,7.793323993682861,37.32609558105469,54.88058090209961,normal,normal,normal
-KOR,Korea,2025,6.49566488456379,35.9544262229431,57.5499088924931,normal,normal,normal
-LTU,Lithuania,1996,,,,no_row,no_row,no_row
-LTU,Lithuania,1997,,,,missing,missing,missing
-LTU,Lithuania,1998,,,,missing,missing,missing
-LTU,Lithuania,1999,,,,missing,missing,missing
-LTU,Lithuania,2000,15.652096,38.078094,46.26981,break,break,break
-LTU,Lithuania,2001,,,,missing,missing,missing
-LTU,Lithuania,2002,,,,missing,missing,missing
-LTU,Lithuania,2003,,,,missing,missing,missing
-LTU,Lithuania,2004,,,,missing,missing,missing
-LTU,Lithuania,2005,11.409374,58.510052,30.080574,break,break,break
-LTU,Lithuania,2006,10.201859,59.075645,30.722498,break,break,break
-LTU,Lithuania,2007,9.4943724,57.597637,32.90799,break,break,break
-LTU,Lithuania,2008,8.32125,56.63681,35.041939,break,break,break
-LTU,Lithuania,2009,7.7095327,56.329456,35.96101,break,break,break
-LTU,Lithuania,2010,7.1703024,54.58382,38.24588,break,break,break
-LTU,Lithuania,2011,6.3384447,54.353245,39.308311,break,break,break
-LTU,Lithuania,2012,5.5016079,54.30431,40.19408,break,break,break
-LTU,Lithuania,2013,5.3059788,53.233501,41.460518,break,break,break
-LTU,Lithuania,2014,6.2039571,51.225624,42.570419,normal,normal,normal
-LTU,Lithuania,2015,5.8981333,48.784344,45.31752,normal,normal,normal
-LTU,Lithuania,2016,4.9271159,48.02306,47.049824,normal,normal,normal
-LTU,Lithuania,2017,4.9454007,47.719982,47.334618,normal,normal,normal
-LTU,Lithuania,2018,4.9042697,46.257969,48.837761,normal,normal,normal
-LTU,Lithuania,2019,4.7284265,44.82122,50.450352,normal,normal,normal
-LTU,Lithuania,2020,4.2191095,44.68158,51.099312,normal,normal,normal
-LTU,Lithuania,2021,4.1029258,43.596916,52.300159,normal,normal,normal
-LTU,Lithuania,2022,4.4412756,41.474197,54.084526,normal,normal,normal
-LTU,Lithuania,2023,4.963824749,40.51234055,54.52383423,normal,normal,normal
-LTU,Lithuania,2024,5.206638336181641,38.62649917602539,56.16686248779297,normal,normal,normal
-LTU,Lithuania,2025,4.8012225355781,36.6415925420459,58.557184922376,normal,normal,normal
-LUX,Luxembourg,1996,,,,no_row,no_row,no_row
-LUX,Luxembourg,1997,,,,no_row,no_row,no_row
-LUX,Luxembourg,1998,,,,no_row,no_row,no_row
-LUX,Luxembourg,1999,,,,no_row,no_row,no_row
-LUX,Luxembourg,2000,43.507248,40.779026,15.713726,break,break,break
-LUX,Luxembourg,2001,,,,no_row,no_row,no_row
-LUX,Luxembourg,2002,,,,no_row,no_row,no_row
-LUX,Luxembourg,2003,,,,no_row,no_row,no_row
-LUX,Luxembourg,2004,,,,no_row,no_row,no_row
-LUX,Luxembourg,2005,38.345207,37.542976,24.111813,break,break,break
-LUX,Luxembourg,2006,37.85125,39.84531,22.30344,break,break,break
-LUX,Luxembourg,2007,37.626759,37.2318,25.141441,break,break,break
-LUX,Luxembourg,2008,35.744473,38.343952,25.911573,break,break,break
-LUX,Luxembourg,2009,25.725431,42.316128,31.958441,break,break,break
-LUX,Luxembourg,2010,25.390043,42.587482,32.022472,break,break,break
-LUX,Luxembourg,2011,24.800623,40.673607,34.525772,break,break,break
-LUX,Luxembourg,2012,23.665083,40.097633,36.237282,break,break,break
-LUX,Luxembourg,2013,20.682287,39.90572,39.411995,break,break,break
-LUX,Luxembourg,2014,20.181837,35.827461,43.9907,normal,normal,normal
-LUX,Luxembourg,2015,25.992588,34.009411,39.998001,normal,normal,normal
-LUX,Luxembourg,2016,22.052704,35.240349,42.706947,normal,normal,normal
-LUX,Luxembourg,2017,23.950424,34.612057,41.437519,normal,normal,normal
-LUX,Luxembourg,2018,23.306702,32.123833,44.569466,normal,normal,normal
-LUX,Luxembourg,2019,25.268312,21.357676,53.374012,normal,normal,normal
-LUX,Luxembourg,2020,26.12677,21.38092,52.49231,normal,normal,normal
-LUX,Luxembourg,2021,18.730503,29.359081,51.910416,normal,normal,normal
-LUX,Luxembourg,2022,18.465939,28.934069,52.599995,normal,normal,normal
-LUX,Luxembourg,2023,18.34346962,29.08454895,52.57198334,normal,normal,normal
-LUX,Luxembourg,2024,17.13873291015625,26.67207527160645,56.18919372558594,normal,normal,normal
-LUX,Luxembourg,2025,17.647496194268,26.5224755867196,55.8300282190124,normal,normal,normal
-LVA,Latvia,1996,18.515165,63.111546,18.373289,break,break,break
-LVA,Latvia,1997,17.892784,64.264244,17.842968,break,break,break
-LVA,Latvia,1998,15.531173,65.522926,18.945898,normal,normal,normal
-LVA,Latvia,1999,14.838241,65.726517,19.435244,normal,normal,normal
-LVA,Latvia,2000,15.181456,64.940361,19.878185,normal,normal,normal
-LVA,Latvia,2001,18.07737,61.673046,20.249584,normal,normal,normal
-LVA,Latvia,2002,14.991349,63.907536,21.101116,normal,normal,normal
-LVA,Latvia,2003,14.145312,65.213768,20.640921,normal,normal,normal
-LVA,Latvia,2004,13.373974,63.711132,22.914892,normal,normal,normal
-LVA,Latvia,2005,12.591686,63.487476,23.920837,normal,normal,normal
-LVA,Latvia,2006,12.124138,62.393303,25.482559,normal,normal,normal
-LVA,Latvia,2007,12.197377,61.287697,26.514925,normal,normal,normal
-LVA,Latvia,2008,11.104688,58.426247,30.469065,normal,normal,normal
-LVA,Latvia,2009,9.9441528,58.026802,32.029045,normal,normal,normal
-LVA,Latvia,2010,8.2785988,58.977253,32.744148,normal,normal,normal
-LVA,Latvia,2011,8.7746887,56.945705,34.279606,normal,normal,normal
-LVA,Latvia,2012,7.8155594,55.831779,36.352661,normal,normal,normal
-LVA,Latvia,2013,7.5407724,54.25769,38.201538,normal,normal,normal
-LVA,Latvia,2014,9.2925587,52.913544,37.793896,normal,normal,normal
-LVA,Latvia,2015,8.5262718,51.349144,40.124584,normal,normal,normal
-LVA,Latvia,2016,8.2004519,49.874989,41.924561,normal,normal,normal
-LVA,Latvia,2017,8.6052666,49.250313,42.144421,normal,normal,normal
-LVA,Latvia,2018,8.5625505,49.124287,42.31316,normal,normal,normal
-LVA,Latvia,2019,8.3564835,47.907063,43.736454,normal,normal,normal
-LVA,Latvia,2020,6.9480457,46.800278,46.251678,normal,normal,normal
-LVA,Latvia,2021,7.0831823,44.676182,48.240635,normal,normal,normal
-LVA,Latvia,2022,7.5235162,43.563438,48.913044,normal,normal,normal
-LVA,Latvia,2023,8.004719734,43.94734192,48.04793549,normal,normal,normal
-LVA,Latvia,2024,7.491738796234131,42.51829528808594,49.98996734619141,normal,normal,normal
-LVA,Latvia,2025,7.30117555163772,42.216720608833,50.4821038395293,normal,normal,normal
-MEX,Mexico,1996,,,,no_row,no_row,no_row
-MEX,Mexico,1997,73.795166,16.228241,9.9765892,break,break,break
-MEX,Mexico,1998,73.606941,16.179136,10.213921,break,break,break
-MEX,Mexico,1999,74.370758,15.314803,10.314436,break,break,break
-MEX,Mexico,2000,72.607132,15.605357,11.787515,break,break,break
-MEX,Mexico,2001,71.983208,15.823083,12.193707,break,break,break
-MEX,Mexico,2002,71.550972,15.736813,12.712215,break,break,break
-MEX,Mexico,2003,71.771431,15.342485,12.88608,break,break,break
-MEX,Mexico,2004,70.146606,15.843489,14.009907,break,break,break
-MEX,Mexico,2005,73.174141,16.169294,10.656567,normal,normal,normal
-MEX,Mexico,2006,72.202003,16.430241,11.367753,normal,normal,normal
-MEX,Mexico,2007,71.664909,16.69047,11.644622,normal,normal,normal
-MEX,Mexico,2008,71.185989,16.870163,11.943851,normal,normal,normal
-MEX,Mexico,2009,69.747009,17.58902,12.663967,normal,normal,normal
-MEX,Mexico,2010,68.743629,18.06399,13.19238,normal,normal,normal
-MEX,Mexico,2011,67.714149,18.63604,13.649809,normal,normal,normal
-MEX,Mexico,2012,66.722595,18.84193,14.435471,normal,normal,normal
-MEX,Mexico,2013,65.846924,18.896265,15.256807,normal,normal,normal
-MEX,Mexico,2014,65.544716,19.406786,15.048493,normal,normal,normal
-MEX,Mexico,2015,65.097572,19.647142,15.255282,normal,normal,normal
-MEX,Mexico,2016,64.098236,20.063717,15.838044,normal,normal,normal
-MEX,Mexico,2017,63.052689,20.545109,16.402203,normal,normal,normal
-MEX,Mexico,2018,61.435032,21.376276,17.18869,normal,normal,normal
-MEX,Mexico,2019,60.8491325378418,21.49337577819824,17.65749168395996,normal,normal,normal
-MEX,Mexico,2020,58.806255,22.228416,18.965326,normal,normal,normal
-MEX,Mexico,2021,57.784523,22.342749,19.872728,normal,normal,normal
-MEX,Mexico,2022,56.731106,23.125383,20.143509,normal,normal,normal
-MEX,Mexico,2023,56.19357681,23.6074543,20.19896698,normal,normal,normal
-MEX,Mexico,2024,54.83344268798828,23.62737083435059,21.53918647766113,normal,normal,normal
-MEX,Mexico,2025,53.6411684304961,24.4741641828424,21.8846673866615,normal,normal,normal
-NLD,Netherlands,1996,,,,no_row,no_row,no_row
-NLD,Netherlands,1997,,,,no_row,no_row,no_row
-NLD,Netherlands,1998,40.232559,38.697674,21.069767,break,break,break
-NLD,Netherlands,1999,,,,no_row,no_row,no_row
-NLD,Netherlands,2000,39.231136,40.187115,20.581749,break,break,break
-NLD,Netherlands,2001,38.606445,40.785294,20.608261,break,break,break
-NLD,Netherlands,2002,35.593418,41.840698,22.565882,break,break,break
-NLD,Netherlands,2003,34.172493,40.921169,24.90634,break,break,break
-NLD,Netherlands,2004,32.534943,40.505852,26.959208,break,break,break
-NLD,Netherlands,2005,31.644602,40.833977,27.521421,break,break,break
-NLD,Netherlands,2006,30.415911,41.453426,28.130663,break,break,break
-NLD,Netherlands,2007,29.394573,41.880322,28.725107,break,break,break
-NLD,Netherlands,2008,28.944885,40.929783,30.125334,break,break,break
-NLD,Netherlands,2009,28.488253,40.486897,31.024853,break,break,break
-NLD,Netherlands,2010,28.725315,40.731598,30.543089,break,break,break
-NLD,Netherlands,2011,29.078651,40.247192,30.674158,break,break,break
-NLD,Netherlands,2012,27.842417,38.885651,33.271935,break,break,break
-NLD,Netherlands,2013,24.015936,42.058052,33.92601,break,break,break
-NLD,Netherlands,2014,24.256796,40.50515,35.238052,normal,normal,normal
-NLD,Netherlands,2015,23.166876,40.352634,36.480492,normal,normal,normal
-NLD,Netherlands,2016,22.313824,40.143475,37.542702,normal,normal,normal
-NLD,Netherlands,2017,21.065409,39.800804,39.133789,normal,normal,normal
-NLD,Netherlands,2018,20.42614,38.712524,40.861336,normal,normal,normal
-NLD,Netherlands,2019,19.938173,38.648827,41.413002,normal,normal,normal
-NLD,Netherlands,2020,18.990736,38.09642,42.912846,normal,normal,normal
-NLD,Netherlands,2021,18.907545,37.28289,43.809566,normal,normal,normal
-NLD,Netherlands,2022,17.899845,36.393116,45.707039,normal,normal,normal
-NLD,Netherlands,2023,17.90741348,36.17984009,45.91274643,normal,normal,normal
-NLD,Netherlands,2024,17.15265083312988,35.78193283081055,47.06541442871094,normal,normal,normal
-NLD,Netherlands,2025,16.9427416199296,34.9071779487848,48.1500804312856,normal,normal,normal
-NOR,Norway,1996,,,,no_row,no_row,no_row
-NOR,Norway,1997,,,,no_row,no_row,no_row
-NOR,Norway,1998,,,,no_row,no_row,no_row
-NOR,Norway,1999,,,,no_row,no_row,no_row
-NOR,Norway,2000,,,,no_row,no_row,no_row
-NOR,Norway,2001,,,,no_row,no_row,no_row
-NOR,Norway,2002,,,,no_row,no_row,no_row
-NOR,Norway,2003,,,,no_row,no_row,no_row
-NOR,Norway,2004,,,,no_row,no_row,no_row
-NOR,Norway,2005,24.061922,40.467777,35.470303,normal,normal,normal
-NOR,Norway,2006,21.464478,42.443031,36.092495,normal,normal,normal
-NOR,Norway,2007,21.353991,41.17548,37.470528,normal,normal,normal
-NOR,Norway,2008,19.312038,40.704342,39.98362,normal,normal,normal
-NOR,Norway,2009,19.591837,39.363266,41.044899,normal,normal,normal
-NOR,Norway,2010,19.980364,38.84798,41.171658,normal,normal,normal
-NOR,Norway,2011,18.045591,39.598278,42.356129,normal,normal,normal
-NOR,Norway,2012,17.876574,38.784393,43.339031,normal,normal,normal
-NOR,Norway,2013,17.151655,37.829098,45.019245,normal,normal,normal
-NOR,Norway,2014,17.444679,36.420128,46.135193,normal,normal,normal
-NOR,Norway,2015,17.288948,35.507572,47.20348,normal,normal,normal
-NOR,Norway,2016,17.20446,34.929367,47.866173,normal,normal,normal
-NOR,Norway,2017,17.111668,34.960907,47.927422,normal,normal,normal
-NOR,Norway,2018,16.734932,34.963131,48.301937,normal,normal,normal
-NOR,Norway,2019,16.733767,33.772694,49.493538,normal,normal,normal
-NOR,Norway,2020,16.718754,32.054607,51.226639,normal,normal,normal
-NOR,Norway,2021,16.4113785557987,30.4886943836616,53.0999270605398,normal,normal,normal
-NOR,Norway,2022,16.037735,29.753265,54.209,normal,normal,normal
-NOR,Norway,2023,15.0889679715302,29.4661921708185,55.4448398576512,normal,normal,normal
-NOR,Norway,2024,14.5263157894737,28.7719298245614,56.7017543859649,normal,normal,normal
-NOR,Norway,2025,14.2956088100845,28.9098213048899,56.7945698850256,normal,normal,normal
-NZL,New Zealand,1996,,,,no_row,no_row,no_row
-NZL,New Zealand,1997,44.231792,,,break,missing,missing
-NZL,New Zealand,1998,43.114086,,,normal,missing,missing
-NZL,New Zealand,1999,41.714996,,,normal,missing,missing
-NZL,New Zealand,2000,40.567101,,,normal,missing,missing
-NZL,New Zealand,2001,38.856796,,,normal,missing,missing
-NZL,New Zealand,2002,37.38131,,,normal,missing,missing
-NZL,New Zealand,2003,36.037975,,,normal,missing,missing
-NZL,New Zealand,2004,35.802235,,,normal,missing,missing
-NZL,New Zealand,2005,34.041153,,,normal,missing,missing
-NZL,New Zealand,2006,33.05061,,,normal,missing,missing
-NZL,New Zealand,2007,30.265356,,,normal,missing,missing
-NZL,New Zealand,2008,29.071819,,,normal,missing,missing
-NZL,New Zealand,2009,29.344337,,,normal,missing,missing
-NZL,New Zealand,2010,28.276865,,,normal,missing,missing
-NZL,New Zealand,2011,26.613989,,,normal,missing,missing
-NZL,New Zealand,2012,26.471115,,,normal,missing,missing
-NZL,New Zealand,2013,29.925697,,,normal,missing,missing
-NZL,New Zealand,2014,26.97257,34.668133,38.359295,normal,normal,normal
-NZL,New Zealand,2015,26.4669163545568,36.1797752808989,37.3533083645443,normal,normal,normal
-NZL,New Zealand,2016,23.552664,37.544266,38.903072,normal,normal,normal
-NZL,New Zealand,2017,20.586576,39.013779,40.399647,normal,normal,normal
-NZL,New Zealand,2018,18.938736,38.957661,42.103603,normal,normal,normal
-NZL,New Zealand,2019,18.673851,39.503281,41.822868,normal,normal,normal
-NZL,New Zealand,2020,18.077648,38.650585,43.271767,normal,normal,normal
-NZL,New Zealand,2021,18.517405,37.80167,43.680927,normal,normal,normal
-NZL,New Zealand,2022,17.931139,38.597153,43.47171,normal,normal,normal
-NZL,New Zealand,2023,16.14306831359863,38.54719924926758,45.30973434448242,normal,normal,normal
-NZL,New Zealand,2024,15.60685253143311,36.38937377929688,48.00377655029297,normal,normal,normal
-NZL,New Zealand,2025,15.7618213660245,35.8727378867484,48.3654407472271,normal,normal,normal
-POL,Poland,1996,,,,no_row,no_row,no_row
-POL,Poland,1997,25.257061,64.404358,10.338581,break,break,break
-POL,Poland,1998,23.757242,64.86377,11.378987,break,break,break
-POL,Poland,1999,22.852592,65.26326,11.884145,break,break,break
-POL,Poland,2000,21.745577,65.81002,12.444401,break,break,break
-POL,Poland,2001,21.014166,65.854065,13.131769,break,break,break
-POL,Poland,2002,20.232721,65.799149,13.968127,break,break,break
-POL,Poland,2003,18.759235,65.662224,15.578544,break,break,break
-POL,Poland,2004,17.201548,65.485367,17.313082,break,break,break
-POL,Poland,2005,15.76064,65.238747,19.000616,break,break,break
-POL,Poland,2006,14.88077,65.075333,20.043896,break,break,break
-POL,Poland,2007,14.330461,64.392159,21.277384,break,break,break
-POL,Poland,2008,13.404937,64.179024,22.416042,break,break,break
-POL,Poland,2009,12.414829,63.156918,24.428253,break,break,break
-POL,Poland,2010,11.693579,62.361946,25.944473,break,break,break
-POL,Poland,2011,11.276945,61.671799,27.051256,break,break,break
-POL,Poland,2012,10.476872,60.992756,28.530373,break,break,break
-POL,Poland,2013,9.8930302,60.114979,29.991989,break,break,break
-POL,Poland,2014,9.4013052,59.188499,31.410196,normal,normal,normal
-POL,Poland,2015,9.0288315,58.374432,32.596737,normal,normal,normal
-POL,Poland,2016,8.4969206,57.563511,33.939568,normal,normal,normal
-POL,Poland,2017,7.7624683,56.937706,35.299824,normal,normal,normal
-POL,Poland,2018,7.2186213,56.207031,36.574348,normal,normal,normal
-POL,Poland,2019,6.9585071,55.310699,37.730793,normal,normal,normal
-POL,Poland,2020,6.4004798,54.763882,38.83564,normal,normal,normal
-POL,Poland,2021,6.186207294464111,53.96092987060547,39.85286331176758,normal,normal,normal
-POL,Poland,2022,6.1082988,53.52866,40.363041,normal,normal,normal
-POL,Poland,2023,5.164181709,50.22762299,44.60819626,normal,normal,normal
-POL,Poland,2024,4.54888916015625,49.32200622558594,46.12910461425781,normal,normal,normal
-POL,Poland,2025,4.25119976931474,48.6642911577516,47.0845090729336,normal,normal,normal
-PRT,Portugal,1996,,,,no_row,no_row,no_row
-PRT,Portugal,1997,,,,no_row,no_row,no_row
-PRT,Portugal,1998,81.264473,9.2072649,9.5282602,normal,normal,normal
-PRT,Portugal,1999,80.440292,9.8598137,9.699892,normal,normal,normal
-PRT,Portugal,2000,79.867813,10.090363,10.041828,normal,normal,normal
-PRT,Portugal,2001,78.753563,10.45851,10.787923,normal,normal,normal
-PRT,Portugal,2002,77.805222,10.758035,11.436745,normal,normal,normal
-PRT,Portugal,2003,75.398674,11.575251,13.026073,normal,normal,normal
-PRT,Portugal,2004,73.003548,12.278273,14.71818,normal,normal,normal
-PRT,Portugal,2005,71.41571,13.617675,14.966615,normal,normal,normal
-PRT,Portugal,2006,70.233032,14.157507,15.609464,normal,normal,normal
-PRT,Portugal,2007,70.005478,13.735521,16.259005,normal,normal,normal
-PRT,Portugal,2008,69.214081,13.756877,17.029045,normal,normal,normal
-PRT,Portugal,2009,67.585281,15.117272,17.297443,normal,normal,normal
-PRT,Portugal,2010,64.910202,16.551435,18.538366,normal,normal,normal
-PRT,Portugal,2011,62.079014,18.00733,19.913658,normal,normal,normal
-PRT,Portugal,2012,58.954449,19.62958,21.41597,normal,normal,normal
-PRT,Portugal,2013,55.961235,20.965033,23.073732,normal,normal,normal
-PRT,Portugal,2014,52.60229873657227,21.54729461669922,25.85040855407715,normal,normal,normal
-PRT,Portugal,2015,51.38361740112305,21.67889595031738,26.93748474121094,normal,normal,normal
-PRT,Portugal,2016,49.56315231323242,22.53278160095215,27.90406608581543,normal,normal,normal
-PRT,Portugal,2017,47.79580688476563,23.65386009216309,28.55033493041992,normal,normal,normal
-PRT,Portugal,2018,45.66376495361328,24.44370651245117,29.89252662658691,normal,normal,normal
-PRT,Portugal,2019,43.66345977783203,25.57200622558594,30.76453399658203,normal,normal,normal
-PRT,Portugal,2020,42.22442245483398,25.57662010192871,32.19895553588867,normal,normal,normal
-PRT,Portugal,2021,39.19071578979492,26.6761646270752,34.13312149047852,normal,normal,normal
-PRT,Portugal,2022,37.49137878417969,27.99150657653809,34.51711273193359,normal,normal,normal
-PRT,Portugal,2023,37.14113235473633,28.60741806030273,34.25144958496094,normal,normal,normal
-PRT,Portugal,2024,34.56358337402344,29.06382179260254,36.37259292602539,normal,normal,normal
-PRT,Portugal,2025,31.8279623805197,30.4084692058656,37.7635684136147,normal,normal,normal
-SVK,Slovak Republic,1996,,,,no_row,no_row,no_row
-SVK,Slovak Republic,1997,27.461405,63.151764,9.3868341,break,break,break
-SVK,Slovak Republic,1998,25.454807,65.347961,9.1972275,break,break,break
-SVK,Slovak Republic,1999,23.065943,67.813301,9.1207533,break,break,break
-SVK,Slovak Republic,2000,21.104536,69.089882,9.8055792,break,break,break
-SVK,Slovak Republic,2001,19.406202,69.997215,10.596579,break,break,break
-SVK,Slovak Republic,2002,18.157803,70.775116,11.067083,break,break,break
-SVK,Slovak Republic,2003,16.80195,71.43399,11.764061,break,break,break
-SVK,Slovak Republic,2004,16.562082,70.660858,12.777056,break,break,break
-SVK,Slovak Republic,2005,15.298555,71.290161,13.411284,break,break,break
-SVK,Slovak Republic,2006,14.241841,71.776314,13.981843,break,break,break
-SVK,Slovak Republic,2007,13.488642,71.775894,14.735466,break,break,break
-SVK,Slovak Republic,2008,12.770236,72.169426,15.060336,break,break,break
-SVK,Slovak Republic,2009,11.309135,72.06427,16.626591,break,break,break
-SVK,Slovak Republic,2010,10.89077,70.170113,18.939117,break,break,break
-SVK,Slovak Republic,2011,10.721795,68.879189,20.399017,break,break,break
-SVK,Slovak Republic,2012,10.028918,68.718964,21.252121,break,break,break
-SVK,Slovak Republic,2013,9.9873657,68.135063,21.877571,break,break,break
-SVK,Slovak Republic,2014,10.522547,66.946465,22.530985,normal,normal,normal
-SVK,Slovak Republic,2015,10.072745,66.028343,23.898914,normal,normal,normal
-SVK,Slovak Republic,2016,9.4791098,65.42128,25.099613,normal,normal,normal
-SVK,Slovak Republic,2017,9.9161215,63.631351,26.452528,normal,normal,normal
-SVK,Slovak Republic,2018,9.3365288,62.447418,28.216055,normal,normal,normal
-SVK,Slovak Republic,2019,9.5288296,60.556641,29.91453,normal,normal,normal
-SVK,Slovak Republic,2020,8.2292881,60.173664,31.597046,normal,normal,normal
-SVK,Slovak Republic,2021,7.6304355,59.014965,33.354599,normal,normal,normal
-SVK,Slovak Republic,2022,7.0765114,58.328693,34.594795,normal,normal,normal
-SVK,Slovak Republic,2023,6.793015957,59.97703934,33.22994232,normal,normal,normal
-SVK,Slovak Republic,2024,6.583585739135742,59.29392623901367,34.12248611450195,normal,normal,normal
-SVK,Slovak Republic,2025,6.4016443307523,58.4639043755433,35.1344512937044,normal,normal,normal
-SVN,Slovenia,1996,,,,no_row,no_row,no_row
-SVN,Slovenia,1997,,,,no_row,no_row,no_row
-SVN,Slovenia,1998,,,,no_row,no_row,no_row
-SVN,Slovenia,1999,,,,no_row,no_row,no_row
-SVN,Slovenia,2000,29.633478,53.024876,17.341646,break,break,break
-SVN,Slovenia,2001,,,,no_row,no_row,no_row
-SVN,Slovenia,2002,26.948879,55.913704,17.137419,break,break,break
-SVN,Slovenia,2003,25.639372,54.26038,20.10025,break,break,break
-SVN,Slovenia,2004,23.807093,54.486889,21.706018,break,break,break
-SVN,Slovenia,2005,22.585567,54.582447,22.831985,break,break,break
-SVN,Slovenia,2006,20.720682,54.819218,24.460098,break,break,break
-SVN,Slovenia,2007,20.478884,53.711231,25.809883,break,break,break
-SVN,Slovenia,2008,20.023542,53.529526,26.446932,break,break,break
-SVN,Slovenia,2009,18.751183,53.384491,27.864328,break,break,break
-SVN,Slovenia,2010,18.608492,53.245975,28.145533,break,break,break
-SVN,Slovenia,2011,17.474699,52.404423,30.120878,break,break,break
-SVN,Slovenia,2012,16.258308,51.74625,31.995443,break,break,break
-SVN,Slovenia,2013,15.342242,51.353859,33.303898,break,break,break
-SVN,Slovenia,2014,15.759458,50.168236,34.072308,normal,normal,normal
-SVN,Slovenia,2015,14.465296,48.84737,36.687336,normal,normal,normal
-SVN,Slovenia,2016,14.009937,48.438099,37.551964,normal,normal,normal
-SVN,Slovenia,2017,13.098907,47.523338,39.377754,normal,normal,normal
-SVN,Slovenia,2018,12.593659,48.547001,38.859341,normal,normal,normal
-SVN,Slovenia,2019,11.695958,48.078552,40.225487,normal,normal,normal
-SVN,Slovenia,2020,10.641265,46.343037,43.015697,normal,normal,normal
-SVN,Slovenia,2021,8.9460297,43.157013,47.896957,normal,normal,normal
-SVN,Slovenia,2022,9.229109764,42.49657822,48.27431107,normal,normal,normal
-SVN,Slovenia,2023,12.11009216,45.87155914,42.01834869,normal,normal,normal
-SVN,Slovenia,2024,11.25315952301025,45.29673385620117,43.45010757446289,normal,normal,normal
-SVN,Slovenia,2025,10.8410033646325,45.1957564953219,43.9632401400456,normal,normal,normal
-SWE,Sweden,1996,,,,no_row,no_row,no_row
-SWE,Sweden,1997,23.188229,47.935795,28.875975,break,break,break
-SWE,Sweden,1998,22.082062,48.36375,29.554188,break,break,break
-SWE,Sweden,1999,21.692207,47.854984,30.452808,break,break,break
-SWE,Sweden,2000,20.740532,47.060246,32.199219,break,break,break
-SWE,Sweden,2001,17.584221,48.856503,33.559277,break,break,break
-SWE,Sweden,2002,16.57683,48.571232,34.85194,break,break,break
-SWE,Sweden,2003,16.063761,48.035007,35.901234,break,break,break
-SWE,Sweden,2004,14.937393,47.55891,37.503696,break,break,break
-SWE,Sweden,2005,14.282413,51.364094,34.353493,break,break,break
-SWE,Sweden,2006,13.868389,50.961845,35.169765,break,break,break
-SWE,Sweden,2007,13.549183,50.470181,35.980637,break,break,break
-SWE,Sweden,2008,13.240485,49.853195,36.906319,break,break,break
-SWE,Sweden,2009,12.628153,49.254021,38.117825,break,break,break
-SWE,Sweden,2010,12.19414,48.890202,38.915661,break,break,break
-SWE,Sweden,2011,11.410287,47.624233,40.965481,break,break,break
-SWE,Sweden,2012,10.952504,47.572727,41.47477,break,break,break
-SWE,Sweden,2013,10.418138,46.518291,43.063572,break,break,break
-SWE,Sweden,2014,17.654819,37.29694,45.048241,normal,normal,normal
-SWE,Sweden,2015,16.914444,36.331245,46.754311,normal,normal,normal
-SWE,Sweden,2016,16.470684,35.487129,48.042187,normal,normal,normal
-SWE,Sweden,2017,16.252007,35.123444,48.62455,normal,normal,normal
-SWE,Sweden,2018,15.451813,34.244801,50.303387,normal,normal,normal
-SWE,Sweden,2019,14.767487,33.824646,51.407867,normal,normal,normal
-SWE,Sweden,2020,14.811231,33.007652,52.181118,normal,normal,normal
-SWE,Sweden,2021,14.11707878,31.74806213,54.13485718,normal,normal,normal
-SWE,Sweden,2022,12.76321411,31.03343773,56.20335007,normal,normal,normal
-SWE,Sweden,2023,12.41321564,30.808815,56.77796936,normal,normal,normal
-SWE,Sweden,2024,9.43881607055664,30.75429725646973,59.806884765625,normal,normal,normal
-SWE,Sweden,2025,11.6619119624296,29.56918189886,58.7689061387104,normal,normal,normal
-TUR,Türkiye,1996,,,,no_row,no_row,no_row
-TUR,Türkiye,1997,83.209839,10.892117,5.8980436,break,break,break
-TUR,Türkiye,1998,82.54126,11.784178,5.6745639,break,break,break
-TUR,Türkiye,1999,81.575249,12.018511,6.4062428,break,break,break
-TUR,Türkiye,2000,80.97345,12.285268,6.7412806,break,break,break
-TUR,Türkiye,2001,81.200165,12.018464,6.7813683,break,break,break
-TUR,Türkiye,2002,80.139923,12.505962,7.3541102,break,break,break
-TUR,Türkiye,2003,79.026642,13.283379,7.6899786,break,break,break
-TUR,Türkiye,2004,78.208771,14.230527,7.5607066,break,break,break
-TUR,Türkiye,2005,77.501518,14.225973,8.2725058,break,break,break
-TUR,Türkiye,2006,76.176712,14.809874,9.0134163,break,break,break
-TUR,Türkiye,2007,75.577652,15.043995,9.3783531,break,break,break
-TUR,Türkiye,2008,74.649841,15.171267,10.178893,break,break,break
-TUR,Türkiye,2009,73.710091,15.249899,11.04001,break,break,break
-TUR,Türkiye,2010,73.87352,14.907773,11.218709,break,break,break
-TUR,Türkiye,2011,72.811295,15.051348,12.137356,break,break,break
-TUR,Türkiye,2012,71.101692,15.443606,13.454704,break,break,break
-TUR,Türkiye,2013,70.001816,15.903454,14.094731,break,break,break
-TUR,Türkiye,2014,69.157143,15.911946,14.930908,normal,normal,normal
-TUR,Türkiye,2015,67.677361,15.93889,16.383751,normal,normal,normal
-TUR,Türkiye,2016,66.045799,16.125542,17.828663,normal,normal,normal
-TUR,Türkiye,2017,64.933189,16.349726,18.717081,normal,normal,normal
-TUR,Türkiye,2018,63.865227,16.450544,19.684227,normal,normal,normal
-TUR,Türkiye,2019,62.259041,16.987946,20.753014,normal,normal,normal
-TUR,Türkiye,2020,,,,no_row,no_row,no_row
-TUR,Türkiye,2021,58.687141,17.491228,23.82163,normal,normal,normal
-TUR,Türkiye,2022,56.646675,18.64068,24.712645,normal,normal,normal
-TUR,Türkiye,2023,54.64143372,19.59229279,25.7662735,normal,normal,normal
-TUR,Türkiye,2024,53.06855773925781,20.09773445129395,26.83370780944824,normal,normal,normal
-TUR,Türkiye,2025,51.325037993921,20.5404635258359,28.1344984802432,normal,normal,normal
-USA,United States,1996,13.872142,52.960209,33.167648,normal,normal,normal
-USA,United States,1997,13.382556,53.088627,33.52882,normal,normal,normal
-USA,United States,1998,12.892477,52.830551,34.27697,normal,normal,normal
-USA,United States,1999,12.534484,52.427933,35.037582,normal,normal,normal
-USA,United States,2000,12.232176,51.639755,36.128067,normal,normal,normal
-USA,United States,2001,12.069044,50.42971,37.501244,normal,normal,normal
-USA,United States,2002,11.870207,49.833706,38.296085,normal,normal,normal
-USA,United States,2003,11.480334,49.599659,38.920006,normal,normal,normal
-USA,United States,2004,11.19783,49.155849,39.64632,normal,normal,normal
-USA,United States,2005,11.415985,48.45961,40.124405,normal,normal,normal
-USA,United States,2006,11.262593,48.138744,40.598663,normal,normal,normal
-USA,United States,2007,10.924189,47.345131,41.730682,normal,normal,normal
-USA,United States,2008,10.170937,47.005756,42.823307,normal,normal,normal
-USA,United States,2009,10.34831,46.254631,43.397057,normal,normal,normal
-USA,United States,2010,10.051517,45.97514,43.973343,normal,normal,normal
-USA,United States,2011,9.8561325,45.557011,44.586857,normal,normal,normal
-USA,United States,2012,9.8808498,44.985603,45.133545,normal,normal,normal
-USA,United States,2013,9.4094868,44.230789,46.359722,normal,normal,normal
-USA,United States,2014,9.4336815,43.669308,46.897011,normal,normal,normal
-USA,United States,2015,9.6245804,42.963097,47.412323,normal,normal,normal
-USA,United States,2016,9.0722818,42.420189,48.507526,normal,normal,normal
-USA,United States,2017,8.5676317,41.886772,49.545597,normal,normal,normal
-USA,United States,2018,8.4497709,41.114902,50.435326,normal,normal,normal
-USA,United States,2019,8.3841333,40.081177,51.534691,normal,normal,normal
-USA,United States,2020,7.5381179,39.038227,53.423653,normal,normal,normal
-USA,United States,2021,7.4728723,38.202488,54.324642,normal,normal,normal
-USA,United States,2022,7.3603363,38.617558,54.022106,normal,normal,normal
-USA,United States,2023,7.213152409,38.129673,54.65717316,normal,normal,normal
-USA,United States,2024,,,,no_row,no_row,no_row
-USA,United States,2025,6.90334975105064,36.9397979100186,56.1568523389308,normal,normal,normal
+country_code,country,year,tertiary_25_34,tertiary_25_64,tertiary_25_34_status,tertiary_25_64_status
+AUS,Australia,1996,,,no_row,no_row
+AUS,Australia,1997,28.133078,24.797144,break,break
+AUS,Australia,1998,31.646688,26.414537,break,break
+AUS,Australia,1999,31.79073,27.711052,break,break
+AUS,Australia,2000,35.04039,28.838318,break,break
+AUS,Australia,2001,37.847187,30.789335,break,break
+AUS,Australia,2002,39.413074,32.061394,break,break
+AUS,Australia,2003,40.677322,32.682934,break,break
+AUS,Australia,2004,40.698879,32.562542,break,break
+AUS,Australia,2005,42.421539,33.12809,break,break
+AUS,Australia,2006,43.335335,35.344658,break,break
+AUS,Australia,2007,46.380085,36.054111,break,break
+AUS,Australia,2008,47.540054,39.232346,break,break
+AUS,Australia,2009,51.512695,39.784927,break,break
+AUS,Australia,2010,49.719944,40.772198,break,break
+AUS,Australia,2011,50.975502,42.043972,break,break
+AUS,Australia,2012,52.678516,44.97641,break,break
+AUS,Australia,2013,52.867374,43.913063,break,break
+AUS,Australia,2014,53.658829,45.340527,normal,normal
+AUS,Australia,2015,54.411419,47.239651,normal,normal
+AUS,Australia,2016,54.610218,47.630001,normal,normal
+AUS,Australia,2017,59.7535110346804,50.4834132341388,normal,normal
+AUS,Australia,2018,58.6246449639502,50.9068547319913,normal,normal
+AUS,Australia,2019,59.3946475268458,51.7738289589351,normal,normal
+AUS,Australia,2020,62.2025758567998,54.5391747513202,normal,normal
+AUS,Australia,2021,62.3949644511982,54.891058235334,normal,normal
+AUS,Australia,2022,,,confidential,confidential
+AUS,Australia,2023,,,confidential,confidential
+AUS,Australia,2024,65.27705383300781,58.0714111328125,normal,normal
+AUS,Australia,2025,65.8951419952148,59.9818338973615,normal,normal
+AUT,Austria,1996,,,no_row,no_row
+AUT,Austria,1997,,,missing,missing
+AUT,Austria,1998,,,missing,missing
+AUT,Austria,1999,,,missing,missing
+AUT,Austria,2000,,,missing,missing
+AUT,Austria,2001,,,missing,missing
+AUT,Austria,2002,,,missing,missing
+AUT,Austria,2003,,,no_row,no_row
+AUT,Austria,2004,30.157221,20.959906,normal,normal
+AUT,Austria,2005,30.954826,21.409132,normal,normal
+AUT,Austria,2006,32.232265,22.137461,normal,normal
+AUT,Austria,2007,32.186211,22.145061,normal,normal
+AUT,Austria,2008,34.30983,23.499393,normal,normal
+AUT,Austria,2009,35.684631,24.682976,normal,normal
+AUT,Austria,2010,36.56282,25.881966,normal,normal
+AUT,Austria,2011,37.213646,25.959198,normal,normal
+AUT,Austria,2012,38.607826,26.770844,normal,normal
+AUT,Austria,2013,41.851719,28.151951,normal,normal
+AUT,Austria,2014,41.05769,28.621651,normal,normal
+AUT,Austria,2015,41.465881,29.142385,normal,normal
+AUT,Austria,2016,43.239613,30.600239,normal,normal
+AUT,Austria,2017,44.354355,31.872847,normal,normal
+AUT,Austria,2018,44.901649,31.769451,normal,normal
+AUT,Austria,2019,45.92709,33.357452,normal,normal
+AUT,Austria,2020,45.669659,34.013531,normal,normal
+AUT,Austria,2021,46.843773,34.667419,normal,normal
+AUT,Austria,2022,47.624969,35.388458,normal,normal
+AUT,Austria,2023,48.05927277,36.93546677,normal,normal
+AUT,Austria,2024,50.51376724243164,38.55226135253906,normal,normal
+AUT,Austria,2025,49.679306826747,38.6795013908564,normal,normal
+BEL,Belgium,1996,,,no_row,no_row
+BEL,Belgium,1997,,,no_row,no_row
+BEL,Belgium,1998,,,no_row,no_row
+BEL,Belgium,1999,,,no_row,no_row
+BEL,Belgium,2000,38.994862,27.610184,break,break
+BEL,Belgium,2001,41.094727,28.119604,break,break
+BEL,Belgium,2002,42.563484,28.908737,break,break
+BEL,Belgium,2003,42.823868,29.820688,break,break
+BEL,Belgium,2004,45.285374,31.359032,break,break
+BEL,Belgium,2005,45.535717,32.211079,break,break
+BEL,Belgium,2006,47.320976,32.99017,break,break
+BEL,Belgium,2007,46.988575,33.718624,break,break
+BEL,Belgium,2008,48.469749,33.974564,break,break
+BEL,Belgium,2009,48.704151,35.328266,break,break
+BEL,Belgium,2010,49.378944,36.989594,break,break
+BEL,Belgium,2011,48.423794,36.821182,break,break
+BEL,Belgium,2012,50.121391,37.926952,break,break
+BEL,Belgium,2013,49.396145,38.285236,break,break
+BEL,Belgium,2014,51.388622,39.860054,normal,normal
+BEL,Belgium,2015,49.184116,40.091373,normal,normal
+BEL,Belgium,2016,50.81036,40.828674,normal,normal
+BEL,Belgium,2017,51.438137,43.657627,normal,normal
+BEL,Belgium,2018,54.211609,44.334103,normal,normal
+BEL,Belgium,2019,54.637844,44.806469,normal,normal
+BEL,Belgium,2020,56.184883,46.957001,normal,normal
+BEL,Belgium,2021,57.779503,49.405846,normal,normal
+BEL,Belgium,2022,58.641788,50.180088,normal,normal
+BEL,Belgium,2023,57.34210968,49.35458374,normal,normal
+BEL,Belgium,2024,56.8997437386454,49.1763377746525,normal,normal
+BEL,Belgium,2025,60.2968497253319,52.4801923900882,normal,normal
+CAN,Canada,1996,45.949478,37.443039,break,break
+CAN,Canada,1997,48.288128,39.31966,break,break
+CAN,Canada,1998,49.475124,40.059422,normal,normal
+CAN,Canada,1999,51.919476,41.448174,normal,normal
+CAN,Canada,2000,53.596951,42.533607,normal,normal
+CAN,Canada,2001,56.082375,44.336918,normal,normal
+CAN,Canada,2002,57.2318,45.580956,normal,normal
+CAN,Canada,2003,58.676895,46.709377,normal,normal
+CAN,Canada,2004,59.694366,47.751583,normal,normal
+CAN,Canada,2005,60.11396,49.375427,normal,normal
+CAN,Canada,2006,61.643837,50.499496,normal,normal
+CAN,Canada,2007,63.285248,52.201885,normal,normal
+CAN,Canada,2008,63.324177,52.928272,normal,normal
+CAN,Canada,2009,62.898159,53.706112,normal,normal
+CAN,Canada,2010,63.844799,55.174629,normal,normal
+CAN,Canada,2011,64.78260803222656,56.00764846801758,normal,normal
+CAN,Canada,2012,66.2940673828125,57.61407852172852,normal,normal
+CAN,Canada,2013,66.69509887695312,58.52409362792969,normal,normal
+CAN,Canada,2014,66.06009674072266,58.85465240478516,normal,normal
+CAN,Canada,2015,68.2834243774414,60.79240798950195,normal,normal
+CAN,Canada,2016,69.66527557373047,61.97255325317383,normal,normal
+CAN,Canada,2017,69.73575592041016,62.56227874755859,normal,normal
+CAN,Canada,2018,70.57154083251953,63.98911666870117,normal,normal
+CAN,Canada,2019,71.23506164550781,65.12743377685547,normal,normal
+CAN,Canada,2020,73.30988311767578,66.31954956054688,normal,normal
+CAN,Canada,2021,75.04850769042969,68.37370300292969,normal,normal
+CAN,Canada,2022,75.77143096923828,69.45397186279297,normal,normal
+CAN,Canada,2023,76.1123275756836,70.12312316894531,normal,normal
+CAN,Canada,2024,77.40034484863281,71.53435516357422,normal,normal
+CAN,Canada,2025,76.1969439728353,71.3442743868707,normal,normal
+CHE,Switzerland,1996,,,no_row,no_row
+CHE,Switzerland,1997,16.460894,12.634748,break,break
+CHE,Switzerland,1998,15.213,12.829616,break,break
+CHE,Switzerland,1999,16.046717,13.608197,break,break
+CHE,Switzerland,2000,17.283045,14.438147,break,break
+CHE,Switzerland,2001,17.069408,15.762383,break,break
+CHE,Switzerland,2002,19.713348,16.560152,break,break
+CHE,Switzerland,2003,21.77689,17.996794,break,break
+CHE,Switzerland,2004,23.241007,18.973225,break,break
+CHE,Switzerland,2005,25.047653,20.074846,break,break
+CHE,Switzerland,2006,26.583357,21.204809,break,break
+CHE,Switzerland,2007,31.005043,23.185186,break,break
+CHE,Switzerland,2008,35.096138,25.715227,break,break
+CHE,Switzerland,2009,37.353867,27.210806,break,break
+CHE,Switzerland,2010,35.836761,27.546822,break,break
+CHE,Switzerland,2011,37.608662,28.06905,break,break
+CHE,Switzerland,2012,38.608025,29.316168,break,break
+CHE,Switzerland,2013,41.570953,31.693689,break,break
+CHE,Switzerland,2014,44.231655,33.176338,normal,normal
+CHE,Switzerland,2015,48.339283,35.279415,normal,normal
+CHE,Switzerland,2016,48.935406,36.458977,normal,normal
+CHE,Switzerland,2017,51.008404,37.898529,normal,normal
+CHE,Switzerland,2018,53.683342,39.743084,normal,normal
+CHE,Switzerland,2019,54.734825,40.68224,normal,normal
+CHE,Switzerland,2020,55.344299,42.166286,normal,normal
+CHE,Switzerland,2021,54.374817,42.216866,normal,normal
+CHE,Switzerland,2022,52.84109879,41.80921173,normal,normal
+CHE,Switzerland,2023,53.99163818,43.6150322,normal,normal
+CHE,Switzerland,2024,53.39046859741211,44.16145706176758,normal,normal
+CHE,Switzerland,2025,53.5460067349419,44.2873666721965,normal,normal
+CHL,Chile,1996,,,no_row,no_row
+CHL,Chile,1997,,,missing,missing
+CHL,Chile,1998,,,missing,missing
+CHL,Chile,1999,,,missing,missing
+CHL,Chile,2000,,,missing,missing
+CHL,Chile,2001,,,missing,missing
+CHL,Chile,2002,,,missing,missing
+CHL,Chile,2003,,,missing,missing
+CHL,Chile,2004,,,missing,missing
+CHL,Chile,2005,,,missing,missing
+CHL,Chile,2006,,,missing,missing
+CHL,Chile,2007,,,no_row,no_row
+CHL,Chile,2008,,,no_row,no_row
+CHL,Chile,2009,22.818455,17.131065,break,break
+CHL,Chile,2010,,,no_row,no_row
+CHL,Chile,2011,23.384716,17.731251,break,break
+CHL,Chile,2012,,,no_row,no_row
+CHL,Chile,2013,28.059822,21.132866,normal,normal
+CHL,Chile,2014,,,no_row,no_row
+CHL,Chile,2015,31.385794,22.493267,normal,normal
+CHL,Chile,2016,,,no_row,no_row
+CHL,Chile,2017,36.94735336303711,25.62831497192383,normal,normal
+CHL,Chile,2018,,,no_row,no_row
+CHL,Chile,2019,,,no_row,no_row
+CHL,Chile,2020,43.582436,31.890432,normal,normal
+CHL,Chile,2021,,,no_row,no_row
+CHL,Chile,2022,44.88632583618164,34.11861038208008,normal,normal
+CHL,Chile,2023,,,no_row,no_row
+CHL,Chile,2024,48.3585886721195,38.3395250664764,normal,normal
+CHL,Chile,2025,,,no_row,no_row
+COL,Colombia,1996,,,no_row,no_row
+COL,Colombia,1997,,,missing,missing
+COL,Colombia,1998,,,missing,missing
+COL,Colombia,1999,,,missing,missing
+COL,Colombia,2000,,,missing,missing
+COL,Colombia,2001,,,missing,missing
+COL,Colombia,2002,,,missing,missing
+COL,Colombia,2003,,,missing,missing
+COL,Colombia,2004,,,missing,missing
+COL,Colombia,2005,,,missing,missing
+COL,Colombia,2006,,,missing,missing
+COL,Colombia,2007,,,missing,missing
+COL,Colombia,2008,,,missing,missing
+COL,Colombia,2009,,,missing,missing
+COL,Colombia,2010,23.583994,17.884134,normal,normal
+COL,Colombia,2011,24.670713,18.661512,normal,normal
+COL,Colombia,2012,26.966566,19.821957,normal,normal
+COL,Colombia,2013,29.160822,21.754074,normal,normal
+COL,Colombia,2014,31.255777,22.979319,normal,normal
+COL,Colombia,2015,31.58935738,23.16075325,normal,normal
+COL,Colombia,2016,31.98122978,24.03848457,normal,normal
+COL,Colombia,2017,32.19301224,24.16461945,normal,normal
+COL,Colombia,2018,33.62651443,25.43362808,normal,normal
+COL,Colombia,2019,34.53455353,26.06832886,normal,normal
+COL,Colombia,2020,34.98703766,27.0549202,normal,normal
+COL,Colombia,2021,36.28954315,28.84550667,normal,normal
+COL,Colombia,2022,39.22803879,30.71541786,normal,normal
+COL,Colombia,2023,39.53598785,31.46421242,normal,normal
+COL,Colombia,2024,41.14815139770508,32.98915481567383,normal,normal
+COL,Colombia,2025,39.8609426169495,32.0122504104576,normal,normal
+CRI,Costa Rica,1996,14.355226,12.881759,normal,normal
+CRI,Costa Rica,1997,14.843629,14.044616,normal,normal
+CRI,Costa Rica,1998,17.771576,16.776888,normal,normal
+CRI,Costa Rica,1999,19.074497,16.384277,normal,normal
+CRI,Costa Rica,2000,18.73019,16.3312,normal,normal
+CRI,Costa Rica,2001,19.656996,17.608408,normal,normal
+CRI,Costa Rica,2002,21.923504,17.969522,normal,normal
+CRI,Costa Rica,2003,21.920734,18.733418,normal,normal
+CRI,Costa Rica,2004,22.726084,19.316385,normal,normal
+CRI,Costa Rica,2005,25.768749,20.576881,normal,normal
+CRI,Costa Rica,2006,26.351675,21.664228,normal,normal
+CRI,Costa Rica,2007,27.77103,22.010872,normal,normal
+CRI,Costa Rica,2008,28.657476,22.817001,normal,normal
+CRI,Costa Rica,2009,30.914719,24.131628,normal,normal
+CRI,Costa Rica,2010,29.086449,21.925285,normal,normal
+CRI,Costa Rica,2011,27.5947,22.210791,normal,normal
+CRI,Costa Rica,2012,30.877728,24.033546,normal,normal
+CRI,Costa Rica,2013,32.116081,24.794907,normal,normal
+CRI,Costa Rica,2014,30.825865,24.262573,normal,normal
+CRI,Costa Rica,2015,30.952087,24.09667,normal,normal
+CRI,Costa Rica,2016,33.368996,24.779873,normal,normal
+CRI,Costa Rica,2017,31.982597,24.189367,normal,normal
+CRI,Costa Rica,2018,31.225775,23.628597,normal,normal
+CRI,Costa Rica,2019,34.933239,26.251854,normal,normal
+CRI,Costa Rica,2020,34.585098,26.449753,normal,normal
+CRI,Costa Rica,2021,32.898632,25.88081,normal,normal
+CRI,Costa Rica,2022,34.05188,27.570807,normal,normal
+CRI,Costa Rica,2023,33.86284256,26.9635601,normal,normal
+CRI,Costa Rica,2024,37.34381866455078,29.31878471374512,normal,normal
+CRI,Costa Rica,2025,36.88798564182,29.6070934561594,normal,normal
+CZE,Czechia,1996,,,no_row,no_row
+CZE,Czechia,1997,9.7720184,8.3710794,break,break
+CZE,Czechia,1998,9.7861156,8.4804907,break,break
+CZE,Czechia,1999,10.097098,9.0652227,break,break
+CZE,Czechia,2000,10.878304,9.284236,break,break
+CZE,Czechia,2001,10.918704,9.393425,break,break
+CZE,Czechia,2002,11.563342,10.125204,break,break
+CZE,Czechia,2003,11.310919,10.454591,break,break
+CZE,Czechia,2004,13.058113,10.768107,break,break
+CZE,Czechia,2005,14.627711,11.645926,break,break
+CZE,Czechia,2006,15.844305,12.281507,break,break
+CZE,Czechia,2007,17.021126,12.63084,break,break
+CZE,Czechia,2008,19.725143,13.740888,break,break
+CZE,Czechia,2009,22.48127,14.90211,break,break
+CZE,Czechia,2010,25.361296,16.267406,break,break
+CZE,Czechia,2011,28.481874,18.065575,break,break
+CZE,Czechia,2012,32.771992,19.544611,break,break
+CZE,Czechia,2013,34.166069,20.968353,break,break
+CZE,Czechia,2014,35.121445,22.367245,normal,normal
+CZE,Czechia,2015,38.136539,23.440073,normal,normal
+CZE,Czechia,2016,38.958477,24.062445,normal,normal
+CZE,Czechia,2017,40.491436,25.483604,normal,normal
+CZE,Czechia,2018,40.73127,26.133144,normal,normal
+CZE,Czechia,2019,39.497196,26.108458,normal,normal
+CZE,Czechia,2020,40.390137,27.334427,normal,normal
+CZE,Czechia,2021,43.347626,29.526644,normal,normal
+CZE,Czechia,2022,43.100124,29.772858,normal,normal
+CZE,Czechia,2023,41.13781357,30.76233292,normal,normal
+CZE,Czechia,2024,41.28389739990234,31.10586166381836,normal,normal
+CZE,Czechia,2025,43.4928054078405,32.5261249952505,normal,normal
+DEU,Germany,1996,,,no_row,no_row
+DEU,Germany,1997,18.624458,16.959478,break,break
+DEU,Germany,1998,19.591339,17.424431,break,break
+DEU,Germany,1999,19.670664,17.549835,break,break
+DEU,Germany,2000,20.417765,18.325188,break,break
+DEU,Germany,2001,20.190809,18.192644,break,break
+DEU,Germany,2002,20.435747,18.611786,break,break
+DEU,Germany,2003,20.856064,19.370392,break,break
+DEU,Germany,2004,22.530594,20.601019,break,break
+DEU,Germany,2005,22.118959,20.297405,break,break
+DEU,Germany,2006,22.332918,20.147552,break,break
+DEU,Germany,2007,23.373327,20.749664,break,break
+DEU,Germany,2008,24.794163,21.83062,break,break
+DEU,Germany,2009,26.916138,23.066357,break,break
+DEU,Germany,2010,27.485477,23.37282,break,break
+DEU,Germany,2011,29.712912,24.903835,break,break
+DEU,Germany,2012,31.215393,25.742893,break,break
+DEU,Germany,2013,32.141891,26.347219,break,break
+DEU,Germany,2014,28.918106,23.663828,normal,normal
+DEU,Germany,2015,30.55966,24.437277,normal,normal
+DEU,Germany,2016,31.502016,25.228304,normal,normal
+DEU,Germany,2017,32.487408,25.732599,normal,normal
+DEU,Germany,2018,33.552944,26.440598,normal,normal
+DEU,Germany,2019,34.443108,27.315199,normal,normal
+DEU,Germany,2020,36.33250045776367,28.92735862731934,normal,normal
+DEU,Germany,2021,38.64809799194336,29.92904663085938,normal,normal
+DEU,Germany,2022,39.26485061645508,30.23696708679199,normal,normal
+DEU,Germany,2023,40.24419784545898,31.19808197021484,normal,normal
+DEU,Germany,2024,42.3099365234375,32.5320930480957,normal,normal
+DEU,Germany,2025,43.949276639272,33.9319162098534,normal,normal
+DNK,Denmark,1996,,,no_row,no_row
+DNK,Denmark,1997,,,no_row,no_row
+DNK,Denmark,1998,27.171515,26.507191,break,break
+DNK,Denmark,1999,28.984465,27.086575,break,break
+DNK,Denmark,2000,31.557934,27.176115,break,break
+DNK,Denmark,2001,35.483128,30.982752,break,break
+DNK,Denmark,2002,36.269958,31.70907,break,break
+DNK,Denmark,2003,38.544155,33.449036,break,break
+DNK,Denmark,2004,40.925625,34.922371,break,break
+DNK,Denmark,2005,44.413097,36.18129,break,break
+DNK,Denmark,2006,45.482986,37.015888,break,break
+DNK,Denmark,2007,40.355995,33.536175,break,break
+DNK,Denmark,2008,39.905018,33.643822,normal,normal
+DNK,Denmark,2009,44.565746,35.535122,normal,normal
+DNK,Denmark,2010,44.984978,36.495869,normal,normal
+DNK,Denmark,2011,46.626175,37.852802,normal,normal
+DNK,Denmark,2012,49.69384,39.937965,normal,normal
+DNK,Denmark,2013,49.980717,40.422455,normal,normal
+DNK,Denmark,2014,50.229012,40.692032,normal,normal
+DNK,Denmark,2015,51.999001,41.981026,normal,normal
+DNK,Denmark,2016,51.532455,42.522121,normal,normal
+DNK,Denmark,2017,53.857094,44.316708,normal,normal
+DNK,Denmark,2018,54.284519,45.166317,normal,normal
+DNK,Denmark,2019,55.680595,45.869457,normal,normal
+DNK,Denmark,2020,50.891155,44.552788,normal,normal
+DNK,Denmark,2021,57.823917,47.86034,normal,normal
+DNK,Denmark,2022,58.31905746,49.00137329,normal,normal
+DNK,Denmark,2023,57.86427307,49.40182877,normal,normal
+DNK,Denmark,2024,59.11358642578125,51.24739074707031,normal,normal
+DNK,Denmark,2025,61.2899118755773,52.5414063730379,break,break
+ESP,Spain,1996,,,no_row,no_row
+ESP,Spain,1997,31.862183,18.009117,break,break
+ESP,Spain,1998,33.811687,19.19536,break,break
+ESP,Spain,1999,34.954624,20.210491,break,break
+ESP,Spain,2000,36.991177,21.862101,break,break
+ESP,Spain,2001,38.88287,23.1574,break,break
+ESP,Spain,2002,41.610779,24.674786,break,break
+ESP,Spain,2003,41.985886,25.490288,break,break
+ESP,Spain,2004,43.667137,26.976271,break,break
+ESP,Spain,2005,46.021484,28.846592,break,break
+ESP,Spain,2006,45.777584,29.3603,break,break
+ESP,Spain,2007,45.435551,29.956184,normal,normal
+ESP,Spain,2008,45.406418,30.188587,normal,normal
+ESP,Spain,2009,45.130268,31.115898,normal,normal
+ESP,Spain,2010,46.356071,32.491753,normal,normal
+ESP,Spain,2011,45.653278,33.326809,normal,normal
+ESP,Spain,2012,46.011257,34.241261,normal,normal
+ESP,Spain,2013,46.550159,35.431107,normal,normal
+ESP,Spain,2014,47.53038,36.547832,normal,normal
+ESP,Spain,2015,47.006115,37.504776,normal,normal
+ESP,Spain,2016,46.955589,38.397327,normal,normal
+ESP,Spain,2017,48.791534,38.934372,normal,normal
+ESP,Spain,2018,50.102829,39.846661,normal,normal
+ESP,Spain,2019,52.441006,41.339748,normal,normal
+ESP,Spain,2020,53.53796,42.658867,normal,normal
+ESP,Spain,2021,54.29024887,43.64483261,normal,normal
+ESP,Spain,2022,57.012581,44.719719,normal,normal
+ESP,Spain,2023,57.99827194,44.97808075,normal,normal
+ESP,Spain,2024,58.62161636352539,45.55783081054688,normal,normal
+ESP,Spain,2025,58.6544369349601,45.9345000121463,normal,normal
+EST,Estonia,1996,,,no_row,no_row
+EST,Estonia,1997,40.007729,35.146767,break,break
+EST,Estonia,1998,38.689724,35.281303,normal,normal
+EST,Estonia,1999,37.618896,34.441845,normal,normal
+EST,Estonia,2000,37.534748,35.187653,normal,normal
+EST,Estonia,2001,35.144493,35.603615,normal,normal
+EST,Estonia,2002,34.344624,35.443844,normal,normal
+EST,Estonia,2003,33.376419,35.695816,normal,normal
+EST,Estonia,2004,34.413857,37.194561,normal,normal
+EST,Estonia,2005,38.919834,38.865856,normal,normal
+EST,Estonia,2006,40.961395,38.761127,normal,normal
+EST,Estonia,2007,43.136356,39.773857,normal,normal
+EST,Estonia,2008,42.005997,41.563114,normal,normal
+EST,Estonia,2009,46.423466,44.962532,normal,normal
+EST,Estonia,2010,48.314392,43.77713,normal,normal
+EST,Estonia,2011,48.61282,45.152157,normal,normal
+EST,Estonia,2012,51.272339,45.828297,normal,normal
+EST,Estonia,2013,51.968636,45.959515,normal,normal
+EST,Estonia,2014,49.901245,46.141506,normal,normal
+EST,Estonia,2015,50.96386,47.362286,normal,normal
+EST,Estonia,2016,50.893799,48.067318,normal,normal
+EST,Estonia,2017,52.836788,49.222305,normal,normal
+EST,Estonia,2018,53.976891,51.221062,normal,normal
+EST,Estonia,2019,56.281982,51.766712,normal,normal
+EST,Estonia,2020,54.683777,52.436687,normal,normal
+EST,Estonia,2021,54.300056,52.003513,normal,normal
+EST,Estonia,2022,54.753094,53.523026,normal,normal
+EST,Estonia,2023,55.97253799,52.78562546,normal,normal
+EST,Estonia,2024,54.13295745849609,54.12318801879883,normal,normal
+EST,Estonia,2025,56.16884482655,53.4048964653245,normal,normal
+FIN,Finland,1996,,,no_row,no_row
+FIN,Finland,1997,,,no_row,no_row
+FIN,Finland,1998,,,no_row,no_row
+FIN,Finland,1999,,,no_row,no_row
+FIN,Finland,2000,46.898941,35.872776,normal,normal
+FIN,Finland,2001,,,no_row,no_row
+FIN,Finland,2002,,,no_row,no_row
+FIN,Finland,2003,46.228027,36.957314,normal,normal
+FIN,Finland,2004,47.433308,38.462265,normal,normal
+FIN,Finland,2005,47.101761,39.401237,normal,normal
+FIN,Finland,2006,47.382614,40.362099,normal,normal
+FIN,Finland,2007,47.89109,41.661633,normal,normal
+FIN,Finland,2008,48.244553,42.23674,normal,normal
+FIN,Finland,2009,48.972412,43.27985,normal,normal
+FIN,Finland,2010,47.772892,43.969322,normal,normal
+FIN,Finland,2011,48.407272,45.724716,normal,normal
+FIN,Finland,2012,49.153484,46.156898,normal,normal
+FIN,Finland,2013,48.855083,47.075142,normal,normal
+FIN,Finland,2014,48.553425,48.469807,normal,normal
+FIN,Finland,2015,48.932049,49.341976,normal,normal
+FIN,Finland,2016,49.5495491,50.79710007,break,break
+FIN,Finland,2017,49.7006,52.151714,normal,normal
+FIN,Finland,2018,49.549549,53.070175,normal,normal
+FIN,Finland,2019,49.853371,53.511948,normal,normal
+FIN,Finland,2020,52.923977,56.023224,normal,normal
+FIN,Finland,2021,46.783627,50.10973,normal,normal
+FIN,Finland,2022,46.93877411,49.85401535,normal,normal
+FIN,Finland,2023,45.6896553,50.25454712,normal,normal
+FIN,Finland,2024,46.70487213134766,50.25197982788086,normal,normal
+FIN,Finland,2025,46.5116279069767,50.5763688760807,normal,normal
+FRA,France,1996,,,no_row,no_row
+FRA,France,1997,29.991436,20.317392,break,break
+FRA,France,1998,31.958097,21.06875,normal,normal
+FRA,France,1999,33.252834,21.89205,normal,normal
+FRA,France,2000,33.770802,22.027519,normal,normal
+FRA,France,2001,36.627838,23.550108,normal,normal
+FRA,France,2002,38.965855,24.844231,normal,normal
+FRA,France,2003,41.32922,24.76334,normal,normal
+FRA,France,2004,41.535641,25.431391,normal,normal
+FRA,France,2005,43.767014,26.555849,normal,normal
+FRA,France,2006,46.217026,27.580599,normal,normal
+FRA,France,2007,45.968113,27.973269,normal,normal
+FRA,France,2008,45.294979,29.074776,normal,normal
+FRA,France,2009,47.500065,30.428736,normal,normal
+FRA,France,2010,47.274887,30.673267,normal,normal
+FRA,France,2011,,31.422382,confidential,normal
+FRA,France,2012,,32.671661,confidential,normal
+FRA,France,2013,48.568336,34.049885,normal,normal
+FRA,France,2014,48.824799,35.7752,normal,normal
+FRA,France,2015,48.7902717590332,36.54062271118164,normal,normal
+FRA,France,2016,48.59395599365234,36.87606811523438,normal,normal
+FRA,France,2017,49.07935333251953,37.54335784912109,normal,normal
+FRA,France,2018,50.95671463012695,39.44260787963867,normal,normal
+FRA,France,2019,52.27718734741211,40.55022811889648,normal,normal
+FRA,France,2020,52.82490921020508,42.53574371337891,normal,normal
+FRA,France,2021,54.25634002685547,43.51720809936523,normal,normal
+FRA,France,2022,54.0210075378418,44.70840454101563,normal,normal
+FRA,France,2023,55.80795669555664,45.63377380371094,normal,normal
+FRA,France,2024,56.50230026245117,46.49338531494141,normal,normal
+FRA,France,2025,59.149043940737,47.9410287262999,normal,normal
+GBR,United Kingdom,1996,,,no_row,no_row
+GBR,United Kingdom,1997,23.538748,21.390516,break,break
+GBR,United Kingdom,1998,24.862982,22.577459,break,break
+GBR,United Kingdom,1999,26.30687,23.56937,break,break
+GBR,United Kingdom,2000,27.470814,24.544714,break,break
+GBR,United Kingdom,2001,29.407583,25.302448,break,break
+GBR,United Kingdom,2002,31.723658,26.46838,break,break
+GBR,United Kingdom,2003,33.039017,27.405865,break,break
+GBR,United Kingdom,2004,34.943565,28.911596,break,break
+GBR,United Kingdom,2005,36.103371,29.482952,break,break
+GBR,United Kingdom,2006,42.565044,34.272907,break,break
+GBR,United Kingdom,2007,43.490788,35.710945,break,break
+GBR,United Kingdom,2008,44.463955,35.273495,break,break
+GBR,United Kingdom,2009,47.125469,37.106785,break,break
+GBR,United Kingdom,2010,48.085773,38.29401,break,break
+GBR,United Kingdom,2011,48.455597,39.763615,break,break
+GBR,United Kingdom,2012,49.81155,41.580528,break,break
+GBR,United Kingdom,2013,50.47176,42.991165,break,break
+GBR,United Kingdom,2014,51.438759,43.496193,normal,normal
+GBR,United Kingdom,2015,52.303894,44.909252,normal,normal
+GBR,United Kingdom,2016,53.084339,46.323395,normal,normal
+GBR,United Kingdom,2017,53.631168,46.877583,normal,normal
+GBR,United Kingdom,2018,53.887444,47.731743,normal,normal
+GBR,United Kingdom,2019,55.61718368530273,49.64004135131836,normal,normal
+GBR,United Kingdom,2020,59.95396041870117,52.2889404296875,normal,normal
+GBR,United Kingdom,2021,61.31643295288086,52.55387878417969,normal,normal
+GBR,United Kingdom,2022,61.00968551635742,53.40080261230469,normal,normal
+GBR,United Kingdom,2023,63.24943161010742,54.75897598266602,normal,normal
+GBR,United Kingdom,2024,63.53970718383789,56.08710098266602,normal,normal
+GBR,United Kingdom,2025,64.6935577294768,57.0767765162286,normal,normal
+GRC,Greece,1996,23.254971,12.831325,break,break
+GRC,Greece,1997,23.682072,13.433756,break,break
+GRC,Greece,1998,26.446159,15.053772,break,break
+GRC,Greece,1999,26.396187,15.416656,break,break
+GRC,Greece,2000,26.101124,15.715105,break,break
+GRC,Greece,2001,26.015196,16.416426,break,break
+GRC,Greece,2002,26.275711,17.347368,break,break
+GRC,Greece,2003,26.249989,17.931763,break,break
+GRC,Greece,2004,27.861176,19.71912,break,break
+GRC,Greece,2005,28.331692,20.311262,break,break
+GRC,Greece,2006,29.547268,21.305334,break,break
+GRC,Greece,2007,30.754259,21.682127,break,break
+GRC,Greece,2008,32.186954,22.832247,break,break
+GRC,Greece,2009,34.012581,23.30374,break,break
+GRC,Greece,2010,36.108517,24.547791,break,break
+GRC,Greece,2011,37.816544,25.98332,break,break
+GRC,Greece,2012,40.064606,26.733065,break,break
+GRC,Greece,2013,42.574879,27.519138,break,break
+GRC,Greece,2014,44.463161,28.51054,normal,normal
+GRC,Greece,2015,46.339493,30.0784,normal,normal
+GRC,Greece,2016,48.219296,31.91032,normal,normal
+GRC,Greece,2017,50.0835,32.712036,normal,normal
+GRC,Greece,2018,50.959026,33.103279,normal,normal
+GRC,Greece,2019,50.009804,33.565025,normal,normal
+GRC,Greece,2020,51.030708,34.508327,normal,normal
+GRC,Greece,2021,51.067677,36.074879,normal,normal
+GRC,Greece,2022,51.771141,37.135807,normal,normal
+GRC,Greece,2023,53.31967545,36.72727585,normal,normal
+GRC,Greece,2024,53.15409851074219,37.8714485168457,normal,normal
+GRC,Greece,2025,50.9146795982989,37.9873742063155,normal,normal
+HUN,Hungary,1996,,,no_row,no_row
+HUN,Hungary,1997,14.185427,12.178566,break,break
+HUN,Hungary,1998,15.918048,13.363412,normal,normal
+HUN,Hungary,1999,16.113602,13.808351,normal,normal
+HUN,Hungary,2000,16.978117,14.352439,normal,normal
+HUN,Hungary,2001,16.340542,14.429396,normal,normal
+HUN,Hungary,2002,17.069187,14.5824,normal,normal
+HUN,Hungary,2003,19.239162,15.942147,normal,normal
+HUN,Hungary,2004,21.956268,17.531971,normal,normal
+HUN,Hungary,2005,22.685266,18.237226,normal,normal
+HUN,Hungary,2006,24.519823,19.022438,normal,normal
+HUN,Hungary,2007,26.236301,19.560244,normal,normal
+HUN,Hungary,2008,28.337156,20.988491,normal,normal
+HUN,Hungary,2009,29.816584,22.124817,normal,normal
+HUN,Hungary,2010,31.196796,22.49086,normal,normal
+HUN,Hungary,2011,34.011314,23.469839,normal,normal
+HUN,Hungary,2012,36.488808,24.860256,normal,normal
+HUN,Hungary,2013,37.129593,25.501186,normal,normal
+HUN,Hungary,2014,38.265312,26.337843,normal,normal
+HUN,Hungary,2015,38.376514,27.318335,normal,normal
+HUN,Hungary,2016,36.605305,26.829664,normal,normal
+HUN,Hungary,2017,35.815434,26.998577,normal,normal
+HUN,Hungary,2018,36.569099,28.486479,normal,normal
+HUN,Hungary,2019,36.607864,30.266064,normal,normal
+HUN,Hungary,2020,36.397991,31.325165,normal,normal
+HUN,Hungary,2021,39.211075,33.775784,normal,normal
+HUN,Hungary,2022,37.3724556,33.93664551,normal,normal
+HUN,Hungary,2023,35.98494339,34.70512009,normal,normal
+HUN,Hungary,2024,38.53570556640625,36.53192520141602,normal,normal
+HUN,Hungary,2025,37.6241442305918,36.9952294031721,normal,normal
+IRL,Ireland,1996,,,no_row,no_row
+IRL,Ireland,1997,,,no_row,no_row
+IRL,Ireland,1998,,,no_row,no_row
+IRL,Ireland,1999,,,no_row,no_row
+IRL,Ireland,2000,31.253885,21.831142,break,break
+IRL,Ireland,2001,35.614807,24.108467,break,break
+IRL,Ireland,2002,37.99369,25.679022,break,break
+IRL,Ireland,2003,39.729836,26.85405,break,break
+IRL,Ireland,2004,43.178108,28.722975,break,break
+IRL,Ireland,2005,45.337997,30.596048,break,break
+IRL,Ireland,2006,48.857296,33.539158,break,break
+IRL,Ireland,2007,50.586205,35.029663,break,break
+IRL,Ireland,2008,52.156231,36.824852,break,break
+IRL,Ireland,2009,53.807766,38.652878,break,break
+IRL,Ireland,2010,54.722343,40.753574,break,break
+IRL,Ireland,2011,54.052441,41.405052,break,break
+IRL,Ireland,2012,55.440578,43.099594,break,break
+IRL,Ireland,2013,57.110844,45.214443,break,break
+IRL,Ireland,2014,57.007294,44.563564,normal,normal
+IRL,Ireland,2015,57.657177,46.547295,normal,normal
+IRL,Ireland,2016,60.684891,49.641514,normal,normal
+IRL,Ireland,2017,58.153481,48.972515,normal,normal
+IRL,Ireland,2018,60.037949,50.639732,normal,normal
+IRL,Ireland,2019,59.252213,50.969276,normal,normal
+IRL,Ireland,2020,62.183315,53.423771,normal,normal
+IRL,Ireland,2021,67.206909,57.734856,normal,normal
+IRL,Ireland,2022,65.3291015625,57.18831634521484,normal,normal
+IRL,Ireland,2023,66.30387878417969,58.15310668945313,normal,normal
+IRL,Ireland,2024,70.48735809326172,61.67748260498047,normal,normal
+IRL,Ireland,2025,70.2747520233676,62.7325968667007,normal,normal
+ISL,Iceland,1996,,,no_row,no_row
+ISL,Iceland,1997,,,missing,missing
+ISL,Iceland,1998,,,missing,missing
+ISL,Iceland,1999,,,missing,missing
+ISL,Iceland,2000,,,missing,missing
+ISL,Iceland,2001,,,missing,missing
+ISL,Iceland,2002,,,missing,missing
+ISL,Iceland,2003,32.631496,30.194607,normal,normal
+ISL,Iceland,2004,37.514069,29.742111,normal,normal
+ISL,Iceland,2005,40.488186,32.168613,normal,normal
+ISL,Iceland,2006,39.204197,34.301445,normal,normal
+ISL,Iceland,2007,37.47876,33.744808,normal,normal
+ISL,Iceland,2008,38.956768,34.75301,normal,normal
+ISL,Iceland,2009,41.818089,36.736088,normal,normal
+ISL,Iceland,2010,42.295246,36.472233,normal,normal
+ISL,Iceland,2011,46.567436,38.29557,normal,normal
+ISL,Iceland,2012,44.650101,39.662426,normal,normal
+ISL,Iceland,2013,45.762402,40.372688,normal,normal
+ISL,Iceland,2014,44.53389,41.615498,normal,normal
+ISL,Iceland,2015,45.674927,44.150318,normal,normal
+ISL,Iceland,2016,48.699287,45.789558,normal,normal
+ISL,Iceland,2017,51.901531,46.737587,normal,normal
+ISL,Iceland,2018,51.303856,49.068707,normal,normal
+ISL,Iceland,2019,51.673473,49.074215,normal,normal
+ISL,Iceland,2020,46.817055,47.555538,normal,normal
+ISL,Iceland,2021,50.844402,51.564938,normal,normal
+ISL,Iceland,2022,55.00666809,54.66746521,normal,normal
+ISL,Iceland,2023,57.5463829,55.35441589,normal,normal
+ISL,Iceland,2024,,,no_row,no_row
+ISL,Iceland,2025,,,no_row,no_row
+ISR,Israel,1996,,,no_row,no_row
+ISR,Israel,1997,,,missing,missing
+ISR,Israel,1998,,,missing,missing
+ISR,Israel,1999,,,missing,missing
+ISR,Israel,2000,,,missing,missing
+ISR,Israel,2001,,,missing,missing
+ISR,Israel,2002,44.901798,44.275032,break,break
+ISR,Israel,2003,47.043716,45.457832,break,break
+ISR,Israel,2004,,,no_row,no_row
+ISR,Israel,2005,48.413651,45.806358,break,break
+ISR,Israel,2006,,,no_row,no_row
+ISR,Israel,2007,48.443363,47.1464,break,break
+ISR,Israel,2008,48.803371,47.134624,break,break
+ISR,Israel,2009,50.580833,48.661175,break,break
+ISR,Israel,2010,52.627411,49.3806,break,break
+ISR,Israel,2011,52.407871,49.553558,break,break
+ISR,Israel,2012,53.357605,50.800053,break,break
+ISR,Israel,2013,53.978733,51.810978,break,break
+ISR,Israel,2014,55.802853,53.042099,normal,normal
+ISR,Israel,2015,55.562275,52.97908,normal,normal
+ISR,Israel,2016,56.627678,54.461967,normal,normal
+ISR,Israel,2017,57.830025,55.332455,normal,normal
+ISR,Israel,2018,57.268929,54.747131,normal,normal
+ISR,Israel,2019,57.316269,55.366119,normal,normal
+ISR,Israel,2020,57.800251,55.079689,normal,normal
+ISR,Israel,2021,56.93021,54.596577,normal,normal
+ISR,Israel,2022,56.90943909,56.01663971,normal,normal
+ISR,Israel,2023,56.0161171,55.5398407,normal,normal
+ISR,Israel,2024,57.54837417602539,55.99709701538086,normal,normal
+ISR,Israel,2025,56.7825785227757,56.7794306416489,normal,normal
+ITA,Italy,1996,,,no_row,no_row
+ITA,Italy,1997,,,no_row,no_row
+ITA,Italy,1998,9.8707428,8.0277414,break,break
+ITA,Italy,1999,10.869777,8.8876667,break,break
+ITA,Italy,2000,11.570875,9.0649252,break,break
+ITA,Italy,2001,13.277872,9.881321,break,break
+ITA,Italy,2002,14.071235,10.246637,break,break
+ITA,Italy,2003,14.469979,10.462543,break,break
+ITA,Italy,2004,17.444016,12.093648,break,break
+ITA,Italy,2005,19.179256,12.830312,break,break
+ITA,Italy,2006,20.839613,13.678071,break,break
+ITA,Italy,2007,22.949305,14.676938,break,break
+ITA,Italy,2008,24.410515,15.708399,break,break
+ITA,Italy,2009,24.573191,15.989163,break,break
+ITA,Italy,2010,25.085306,16.332973,break,break
+ITA,Italy,2011,25.569227,16.449827,break,break
+ITA,Italy,2012,27.167122,17.459343,break,break
+ITA,Italy,2013,27.867929,18.117186,break,break
+ITA,Italy,2014,29.750639,18.865322,normal,normal
+ITA,Italy,2015,30.990885,19.778906,normal,normal
+ITA,Italy,2016,31.704411,20.106771,normal,normal
+ITA,Italy,2017,33.454437,21.47291,normal,normal
+ITA,Italy,2018,34.19585,22.159235,normal,normal
+ITA,Italy,2019,34.112247,22.526642,normal,normal
+ITA,Italy,2020,34.797924,22.952181,normal,normal
+ITA,Italy,2021,34.435913,23.084085,normal,normal
+ITA,Italy,2022,35.49939,23.533993,normal,normal
+ITA,Italy,2023,37.13336182,24.85856247,normal,normal
+ITA,Italy,2024,38.49624633789063,25.86070442199707,normal,normal
+ITA,Italy,2025,37.7827557201618,25.8940747933558,normal,normal
+JPN,Japan,1996,,,no_row,no_row
+JPN,Japan,1997,45.369286,26.944363,break,break
+JPN,Japan,1998,46.590908,27.724775,break,break
+JPN,Japan,1999,46.341465,28.801844,break,break
+JPN,Japan,2000,49.400219,30.635012,break,break
+JPN,Japan,2001,49.945713,31.749212,break,break
+JPN,Japan,2002,52.979416,34.391228,break,break
+JPN,Japan,2003,53.97171,35.481075,break,break
+JPN,Japan,2004,55.445545,36.810345,break,break
+JPN,Japan,2005,56.565655,38.443737,break,break
+JPN,Japan,2006,56.862743,39.00938,break,break
+JPN,Japan,2007,57.793766,39.739414,break,break
+JPN,Japan,2008,58.714462,41.7906,break,break
+JPN,Japan,2009,59.15493,42.810066,break,break
+JPN,Japan,2010,59.86755,44.1203,break,break
+JPN,Japan,2011,62.517681,45.922207,break,break
+JPN,Japan,2012,61.464088,46.479298,break,break
+JPN,Japan,2013,61.166431,47.100338,break,break
+JPN,Japan,2014,61.143696,48.233822,other_category,other_category
+JPN,Japan,2015,61.019489,49.524113,other_category,other_category
+JPN,Japan,2016,62.17458,50.659801,other_category,other_category
+JPN,Japan,2017,62.229103,52.151409,other_category,other_category
+JPN,Japan,2018,63.866879,52.841282,other_category,other_category
+JPN,Japan,2019,64.412239,53.901878,other_category,other_category
+JPN,Japan,2020,66.339867,55.164398,other_category,other_category
+JPN,Japan,2021,68.151817,57.033333,other_category,other_category
+JPN,Japan,2022,69.16802979,57.32715988,other_category,other_category
+JPN,Japan,2023,69.10569,57.74975204,other_category,other_category
+JPN,Japan,2024,69.59349822998047,58.84896850585938,other_category,other_category
+JPN,Japan,2025,71.0823909531502,59.5858383433534,other_category,other_category
+KOR,Korea,1996,,,no_row,no_row
+KOR,Korea,1997,26.508234,13.965126,break,break
+KOR,Korea,1998,30.04315,16.099754,break,break
+KOR,Korea,1999,31.189022,17.043734,break,break
+KOR,Korea,2000,33.307064,17.841333,break,break
+KOR,Korea,2001,36.154621,19.03673,break,break
+KOR,Korea,2002,38.981041,20.223024,break,break
+KOR,Korea,2003,44.763817,23.50181,break,break
+KOR,Korea,2004,47.842262,24.640488,break,break
+KOR,Korea,2005,50.935249,26.232584,break,break
+KOR,Korea,2006,54.517345,28.025822,break,break
+KOR,Korea,2007,57.689651,29.911917,break,break
+KOR,Korea,2008,60.225742,31.941628,break,break
+KOR,Korea,2009,63.37188,33.775242,break,break
+KOR,Korea,2010,65.770943,34.814861,break,break
+KOR,Korea,2011,67.165443,35.885468,break,break
+KOR,Korea,2012,69.269928,37.499748,normal,normal
+KOR,Korea,2013,70.636932,38.961857,normal,normal
+KOR,Korea,2014,71.604477,40.563198,normal,normal
+KOR,Korea,2015,73.38208,41.568684,normal,normal
+KOR,Korea,2016,74.491585,43.001148,normal,normal
+KOR,Korea,2017,74.851837,44.414146,normal,normal
+KOR,Korea,2018,75.711029,46.163258,normal,normal
+KOR,Korea,2019,76.486931,47.635471,normal,normal
+KOR,Korea,2020,76.336922,48.524532,normal,normal
+KOR,Korea,2021,75.88546,49.670597,normal,normal
+KOR,Korea,2022,76.58738708,51.00570679,normal,normal
+KOR,Korea,2023,76.71083069,52.82851791,normal,normal
+KOR,Korea,2024,78.21511840820312,54.88058090209961,normal,normal
+KOR,Korea,2025,79.7401887880535,57.5499088924931,normal,normal
+LTU,Lithuania,1996,,,no_row,no_row
+LTU,Lithuania,1997,,,missing,missing
+LTU,Lithuania,1998,,,missing,missing
+LTU,Lithuania,1999,,,missing,missing
+LTU,Lithuania,2000,45.458542,46.26981,break,break
+LTU,Lithuania,2001,,,missing,missing
+LTU,Lithuania,2002,,,missing,missing
+LTU,Lithuania,2003,,,missing,missing
+LTU,Lithuania,2004,,,missing,missing
+LTU,Lithuania,2005,42.605038,30.080574,break,break
+LTU,Lithuania,2006,45.63163,30.722498,break,break
+LTU,Lithuania,2007,45.283314,32.90799,break,break
+LTU,Lithuania,2008,49.557205,35.041939,break,break
+LTU,Lithuania,2009,51.45435,35.96101,break,break
+LTU,Lithuania,2010,54.825233,38.24588,break,break
+LTU,Lithuania,2011,56.79425,39.308311,break,break
+LTU,Lithuania,2012,57.568024,40.19408,break,break
+LTU,Lithuania,2013,58.928204,41.460518,break,break
+LTU,Lithuania,2014,61.100227,42.570419,normal,normal
+LTU,Lithuania,2015,64.908134,45.31752,normal,normal
+LTU,Lithuania,2016,66.132767,47.049824,normal,normal
+LTU,Lithuania,2017,65.60405,47.334618,normal,normal
+LTU,Lithuania,2018,65.24353,48.837761,normal,normal
+LTU,Lithuania,2019,66.098816,50.450352,normal,normal
+LTU,Lithuania,2020,68.110855,51.099312,normal,normal
+LTU,Lithuania,2021,67.836143,52.300159,normal,normal
+LTU,Lithuania,2022,67.136238,54.084526,normal,normal
+LTU,Lithuania,2023,68.10105133,54.52383423,normal,normal
+LTU,Lithuania,2024,68.0930404663086,56.16686248779297,normal,normal
+LTU,Lithuania,2025,69.8968216691891,58.557184922376,normal,normal
+LUX,Luxembourg,1996,,,no_row,no_row
+LUX,Luxembourg,1997,,,no_row,no_row
+LUX,Luxembourg,1998,,,no_row,no_row
+LUX,Luxembourg,1999,,,no_row,no_row
+LUX,Luxembourg,2000,22.042608,15.713726,break,break
+LUX,Luxembourg,2001,,,no_row,no_row
+LUX,Luxembourg,2002,,,no_row,no_row
+LUX,Luxembourg,2003,,,no_row,no_row
+LUX,Luxembourg,2004,,,no_row,no_row
+LUX,Luxembourg,2005,38.714516,24.111813,break,break
+LUX,Luxembourg,2006,35.395775,22.30344,break,break
+LUX,Luxembourg,2007,39.840908,25.141441,break,break
+LUX,Luxembourg,2008,42.661312,25.911573,break,break
+LUX,Luxembourg,2009,46.710968,31.958441,break,break
+LUX,Luxembourg,2010,45.964172,32.022472,break,break
+LUX,Luxembourg,2011,48.731537,34.525772,break,break
+LUX,Luxembourg,2012,51.957344,36.237282,break,break
+LUX,Luxembourg,2013,53.974148,39.411995,break,break
+LUX,Luxembourg,2014,57.797668,43.9907,normal,normal
+LUX,Luxembourg,2015,55.120457,39.998001,normal,normal
+LUX,Luxembourg,2016,54.404785,42.706947,normal,normal
+LUX,Luxembourg,2017,55.344994,41.437519,normal,normal
+LUX,Luxembourg,2018,57.033089,44.569466,normal,normal
+LUX,Luxembourg,2019,60.834087,53.374012,normal,normal
+LUX,Luxembourg,2020,63.56163,52.49231,normal,normal
+LUX,Luxembourg,2021,67.595299,51.910416,normal,normal
+LUX,Luxembourg,2022,63.342545,52.599995,normal,normal
+LUX,Luxembourg,2023,64.59391022,52.57198334,normal,normal
+LUX,Luxembourg,2024,70.28340911865234,56.18919372558594,normal,normal
+LUX,Luxembourg,2025,65.3239006908245,55.8300282190124,normal,normal
+LVA,Latvia,1996,19.303391,18.373289,break,break
+LVA,Latvia,1997,18.853943,17.842968,break,break
+LVA,Latvia,1998,20.56209,18.945898,normal,normal
+LVA,Latvia,1999,19.511526,19.435244,normal,normal
+LVA,Latvia,2000,21.196421,19.878185,normal,normal
+LVA,Latvia,2001,20.776669,20.249584,normal,normal
+LVA,Latvia,2002,21.37365,21.101116,normal,normal
+LVA,Latvia,2003,23.425154,20.640921,normal,normal
+LVA,Latvia,2004,24.222731,22.914892,normal,normal
+LVA,Latvia,2005,27.517593,23.920837,normal,normal
+LVA,Latvia,2006,29.020067,25.482559,normal,normal
+LVA,Latvia,2007,31.96245,26.514925,normal,normal
+LVA,Latvia,2008,36.796883,30.469065,normal,normal
+LVA,Latvia,2009,41.138657,32.029045,normal,normal
+LVA,Latvia,2010,45.580929,32.744148,normal,normal
+LVA,Latvia,2011,46.364086,34.279606,normal,normal
+LVA,Latvia,2012,51.21904,36.352661,normal,normal
+LVA,Latvia,2013,53.127201,38.201538,normal,normal
+LVA,Latvia,2014,51.440731,37.793896,normal,normal
+LVA,Latvia,2015,54.350147,40.124584,normal,normal
+LVA,Latvia,2016,54.583336,41.924561,normal,normal
+LVA,Latvia,2017,53.908867,42.144421,normal,normal
+LVA,Latvia,2018,53.783482,42.31316,normal,normal
+LVA,Latvia,2019,54.614563,43.736454,normal,normal
+LVA,Latvia,2020,55.256664,46.251678,normal,normal
+LVA,Latvia,2021,55.382034,48.240635,normal,normal
+LVA,Latvia,2022,57.055111,48.913044,normal,normal
+LVA,Latvia,2023,57.31254196,48.04793549,normal,normal
+LVA,Latvia,2024,57.23252487182617,49.98996734619141,normal,normal
+LVA,Latvia,2025,54.730560589046,50.4821038395293,normal,normal
+MEX,Mexico,1996,,,no_row,no_row
+MEX,Mexico,1997,15.082449,9.9765892,break,break
+MEX,Mexico,1998,14.43009,10.213921,break,break
+MEX,Mexico,1999,14.304641,10.314436,break,break
+MEX,Mexico,2000,16.091528,11.787515,break,break
+MEX,Mexico,2001,16.639475,12.193707,break,break
+MEX,Mexico,2002,17.354757,12.712215,break,break
+MEX,Mexico,2003,17.423672,12.88608,break,break
+MEX,Mexico,2004,18.492134,14.009907,break,break
+MEX,Mexico,2005,14.222117,10.656567,normal,normal
+MEX,Mexico,2006,15.117543,11.367753,normal,normal
+MEX,Mexico,2007,15.935397,11.644622,normal,normal
+MEX,Mexico,2008,16.101574,11.943851,normal,normal
+MEX,Mexico,2009,17.192484,12.663967,normal,normal
+MEX,Mexico,2010,18.127821,13.19238,normal,normal
+MEX,Mexico,2011,19.156605,13.649809,normal,normal
+MEX,Mexico,2012,20.555668,14.435471,normal,normal
+MEX,Mexico,2013,21.587858,15.256807,normal,normal
+MEX,Mexico,2014,21.107141,15.048493,normal,normal
+MEX,Mexico,2015,21.372725,15.255282,normal,normal
+MEX,Mexico,2016,21.681087,15.838044,normal,normal
+MEX,Mexico,2017,22.546261,16.402203,normal,normal
+MEX,Mexico,2018,23.776047,17.18869,normal,normal
+MEX,Mexico,2019,24.16521835327148,17.65749168395996,normal,normal
+MEX,Mexico,2020,25.707153,18.965326,normal,normal
+MEX,Mexico,2021,27.578564,19.872728,normal,normal
+MEX,Mexico,2022,27.723663,20.143509,normal,normal
+MEX,Mexico,2023,28.16161537,20.19896698,normal,normal
+MEX,Mexico,2024,29.71586418151855,21.53918647766113,normal,normal
+MEX,Mexico,2025,29.8114922147894,21.8846673866615,normal,normal
+NLD,Netherlands,1996,,,no_row,no_row
+NLD,Netherlands,1997,,,no_row,no_row
+NLD,Netherlands,1998,27.2293,21.069767,break,break
+NLD,Netherlands,1999,,,no_row,no_row
+NLD,Netherlands,2000,26.180906,20.581749,break,break
+NLD,Netherlands,2001,27.387997,20.608261,break,break
+NLD,Netherlands,2002,29.905293,22.565882,break,break
+NLD,Netherlands,2003,33.908825,24.90634,break,break
+NLD,Netherlands,2004,36.04604,26.959208,break,break
+NLD,Netherlands,2005,36.556004,27.521421,break,break
+NLD,Netherlands,2006,38.183784,28.130663,break,break
+NLD,Netherlands,2007,39.249577,28.725107,break,break
+NLD,Netherlands,2008,42.438454,30.125334,break,break
+NLD,Netherlands,2009,43.178123,31.024853,break,break
+NLD,Netherlands,2010,44.07827,30.543089,break,break
+NLD,Netherlands,2011,43.832825,30.674158,break,break
+NLD,Netherlands,2012,46.84058,33.271935,break,break
+NLD,Netherlands,2013,48.635262,33.92601,break,break
+NLD,Netherlands,2014,50.124416,35.238052,normal,normal
+NLD,Netherlands,2015,51.093086,36.480492,normal,normal
+NLD,Netherlands,2016,51.818451,37.542702,normal,normal
+NLD,Netherlands,2017,53.25,39.133789,normal,normal
+NLD,Netherlands,2018,54.230877,40.861336,normal,normal
+NLD,Netherlands,2019,54.268688,41.413002,normal,normal
+NLD,Netherlands,2020,56.932617,42.912846,normal,normal
+NLD,Netherlands,2021,60.486073,43.809566,normal,normal
+NLD,Netherlands,2022,60.631748,45.707039,normal,normal
+NLD,Netherlands,2023,58.7612648,45.91274643,normal,normal
+NLD,Netherlands,2024,60.37965774536133,47.06541442871094,normal,normal
+NLD,Netherlands,2025,60.7636207636208,48.1500804312856,normal,normal
+NOR,Norway,1996,,,no_row,no_row
+NOR,Norway,1997,,,no_row,no_row
+NOR,Norway,1998,,,no_row,no_row
+NOR,Norway,1999,,,no_row,no_row
+NOR,Norway,2000,,,no_row,no_row
+NOR,Norway,2001,,,no_row,no_row
+NOR,Norway,2002,,,no_row,no_row
+NOR,Norway,2003,,,no_row,no_row
+NOR,Norway,2004,,,no_row,no_row
+NOR,Norway,2005,48.418156,35.470303,normal,normal
+NOR,Norway,2006,48.620689,36.092495,normal,normal
+NOR,Norway,2007,50.991501,37.470528,normal,normal
+NOR,Norway,2008,55.017544,39.98362,normal,normal
+NOR,Norway,2009,56.412052,41.044899,normal,normal
+NOR,Norway,2010,55.792465,41.171658,normal,normal
+NOR,Norway,2011,54.545456,42.356129,normal,normal
+NOR,Norway,2012,53.753181,43.339031,normal,normal
+NOR,Norway,2013,56.68515,45.019245,normal,normal
+NOR,Norway,2014,57.822723,46.135193,normal,normal
+NOR,Norway,2015,57.034443,47.20348,normal,normal
+NOR,Norway,2016,57.339451,47.866173,normal,normal
+NOR,Norway,2017,55.340908,47.927422,normal,normal
+NOR,Norway,2018,56.066051,48.301937,normal,normal
+NOR,Norway,2019,57.797932,49.493538,normal,normal
+NOR,Norway,2020,60.358891,51.226639,normal,normal
+NOR,Norway,2021,64.6408839779006,53.0999270605398,normal,normal
+NOR,Norway,2022,66.022102,54.209,normal,normal
+NOR,Norway,2023,67.479674796748,55.4448398576512,normal,normal
+NOR,Norway,2024,68.1198910081744,56.7017543859649,normal,normal
+NOR,Norway,2025,65.7374830852503,56.7945698850256,normal,normal
+NZL,New Zealand,1996,,,no_row,no_row
+NZL,New Zealand,1997,,,missing,missing
+NZL,New Zealand,1998,,,missing,missing
+NZL,New Zealand,1999,,,missing,missing
+NZL,New Zealand,2000,,,missing,missing
+NZL,New Zealand,2001,,,missing,missing
+NZL,New Zealand,2002,,,missing,missing
+NZL,New Zealand,2003,,,missing,missing
+NZL,New Zealand,2004,,,missing,missing
+NZL,New Zealand,2005,,,missing,missing
+NZL,New Zealand,2006,,,missing,missing
+NZL,New Zealand,2007,,,missing,missing
+NZL,New Zealand,2008,,,missing,missing
+NZL,New Zealand,2009,,,missing,missing
+NZL,New Zealand,2010,,,missing,missing
+NZL,New Zealand,2011,,,missing,missing
+NZL,New Zealand,2012,,,missing,missing
+NZL,New Zealand,2013,,,missing,missing
+NZL,New Zealand,2014,44.994804,38.359295,normal,normal
+NZL,New Zealand,2015,44.3196829590489,37.3533083645443,normal,normal
+NZL,New Zealand,2016,46.584438,38.903072,normal,normal
+NZL,New Zealand,2017,48.143711,40.399647,normal,normal
+NZL,New Zealand,2018,51.172768,42.103603,normal,normal
+NZL,New Zealand,2019,48.49268,41.822868,normal,normal
+NZL,New Zealand,2020,49.013248,43.271767,normal,normal
+NZL,New Zealand,2021,49.823513,43.680927,normal,normal
+NZL,New Zealand,2022,49.074841,43.47171,normal,normal
+NZL,New Zealand,2023,51.81695938110352,45.30973434448242,normal,normal
+NZL,New Zealand,2024,54.03676986694336,48.00377655029297,normal,normal
+NZL,New Zealand,2025,53.2112599070784,48.3654407472271,normal,normal
+POL,Poland,1996,,,no_row,no_row
+POL,Poland,1997,11.762899,10.338581,break,break
+POL,Poland,1998,14.050928,11.378987,break,break
+POL,Poland,1999,14.786768,11.884145,break,break
+POL,Poland,2000,17.191753,12.444401,break,break
+POL,Poland,2001,18.306385,13.131769,break,break
+POL,Poland,2002,20.428993,13.968127,break,break
+POL,Poland,2003,24.442228,15.578544,break,break
+POL,Poland,2004,27.651611,17.313082,break,break
+POL,Poland,2005,30.929577,19.000616,break,break
+POL,Poland,2006,33.369434,20.043896,break,break
+POL,Poland,2007,35.920528,21.277384,break,break
+POL,Poland,2008,38.665131,22.416042,break,break
+POL,Poland,2009,42.696255,24.428253,break,break
+POL,Poland,2010,44.654022,25.944473,break,break
+POL,Poland,2011,47.27808,27.051256,break,break
+POL,Poland,2012,49.891232,28.530373,break,break
+POL,Poland,2013,51.106953,29.991989,break,break
+POL,Poland,2014,51.702675,31.410196,normal,normal
+POL,Poland,2015,52.783966,32.596737,normal,normal
+POL,Poland,2016,53.551296,33.939568,normal,normal
+POL,Poland,2017,53.719326,35.299824,normal,normal
+POL,Poland,2018,53.663368,36.574348,normal,normal
+POL,Poland,2019,53.505535,37.730793,normal,normal
+POL,Poland,2020,52.606716,38.83564,normal,normal
+POL,Poland,2021,51.37419891357422,39.85286331176758,normal,normal
+POL,Poland,2022,50.135979,40.363041,normal,normal
+POL,Poland,2023,55.97352982,44.60819626,normal,normal
+POL,Poland,2024,54.81752395629883,46.12910461425781,normal,normal
+POL,Poland,2025,54.5366608628361,47.0845090729336,normal,normal
+PRT,Portugal,1996,,,no_row,no_row
+PRT,Portugal,1997,,,no_row,no_row
+PRT,Portugal,1998,14.671744,9.5282602,normal,normal
+PRT,Portugal,1999,15.08767,9.699892,normal,normal
+PRT,Portugal,2000,15.868938,10.041828,normal,normal
+PRT,Portugal,2001,18.215876,10.787923,normal,normal
+PRT,Portugal,2002,20.321527,11.436745,normal,normal
+PRT,Portugal,2003,21.622305,13.026073,normal,normal
+PRT,Portugal,2004,23.528074,14.71818,normal,normal
+PRT,Portugal,2005,24.177427,14.966615,normal,normal
+PRT,Portugal,2006,25.269505,15.609464,normal,normal
+PRT,Portugal,2007,27.762903,16.259005,normal,normal
+PRT,Portugal,2008,29.705925,17.029045,normal,normal
+PRT,Portugal,2009,28.961697,17.297443,normal,normal
+PRT,Portugal,2010,31.464914,18.538366,normal,normal
+PRT,Portugal,2011,32.434296,19.913658,normal,normal
+PRT,Portugal,2012,33.361946,21.41597,normal,normal
+PRT,Portugal,2013,36.655521,23.073732,normal,normal
+PRT,Portugal,2014,39.07104110717773,25.85040855407715,normal,normal
+PRT,Portugal,2015,40.68039321899414,26.93748474121094,normal,normal
+PRT,Portugal,2016,42.6601448059082,27.90406608581543,normal,normal
+PRT,Portugal,2017,42.44335556030273,28.55033493041992,normal,normal
+PRT,Portugal,2018,44.41355895996094,29.89252662658691,normal,normal
+PRT,Portugal,2019,45.4876594543457,30.76453399658203,normal,normal
+PRT,Portugal,2020,48.66338348388672,32.19895553588867,normal,normal
+PRT,Portugal,2021,54.70242691040039,34.13312149047852,normal,normal
+PRT,Portugal,2022,50.48395538330078,34.51711273193359,normal,normal
+PRT,Portugal,2023,48.094970703125,34.25144958496094,normal,normal
+PRT,Portugal,2024,51.53805923461914,36.37259292602539,normal,normal
+PRT,Portugal,2025,50.7457815549055,37.7635684136147,normal,normal
+SVK,Slovak Republic,1996,,,no_row,no_row
+SVK,Slovak Republic,1997,10.980497,9.3868341,break,break
+SVK,Slovak Republic,1998,11.155168,9.1972275,break,break
+SVK,Slovak Republic,1999,10.899112,9.1207533,break,break
+SVK,Slovak Republic,2000,11.59383,9.8055792,break,break
+SVK,Slovak Republic,2001,12.402319,10.596579,break,break
+SVK,Slovak Republic,2002,13.788757,11.067083,break,break
+SVK,Slovak Republic,2003,14.437884,11.764061,break,break
+SVK,Slovak Republic,2004,15.318989,12.777056,break,break
+SVK,Slovak Republic,2005,16.860321,13.411284,break,break
+SVK,Slovak Republic,2006,18.191057,13.981843,break,break
+SVK,Slovak Republic,2007,19.9098,14.735466,break,break
+SVK,Slovak Republic,2008,21.109148,15.060336,break,break
+SVK,Slovak Republic,2009,23.810411,16.626591,break,break
+SVK,Slovak Republic,2010,29.79064,18.939117,break,break
+SVK,Slovak Republic,2011,30.658743,20.399017,break,break
+SVK,Slovak Republic,2012,32.774063,21.252121,break,break
+SVK,Slovak Republic,2013,35.390091,21.877571,break,break
+SVK,Slovak Republic,2014,36.496784,22.530985,normal,normal
+SVK,Slovak Republic,2015,39.54351,23.898914,normal,normal
+SVK,Slovak Republic,2016,41.422634,25.099613,normal,normal
+SVK,Slovak Republic,2017,43.26701,26.452528,normal,normal
+SVK,Slovak Republic,2018,44.776665,28.216055,normal,normal
+SVK,Slovak Republic,2019,47.714916,29.91453,normal,normal
+SVK,Slovak Republic,2020,49.247353,31.597046,normal,normal
+SVK,Slovak Republic,2021,51.1861,33.354599,normal,normal
+SVK,Slovak Republic,2022,50.705608,34.594795,normal,normal
+SVK,Slovak Republic,2023,48.66244125,33.22994232,normal,normal
+SVK,Slovak Republic,2024,46.91205215454102,34.12248611450195,normal,normal
+SVK,Slovak Republic,2025,45.2996190857556,35.1344512937044,normal,normal
+SVN,Slovenia,1996,,,no_row,no_row
+SVN,Slovenia,1997,,,no_row,no_row
+SVN,Slovenia,1998,,,no_row,no_row
+SVN,Slovenia,1999,,,no_row,no_row
+SVN,Slovenia,2000,25.249002,17.341646,break,break
+SVN,Slovenia,2001,,,no_row,no_row
+SVN,Slovenia,2002,26.849167,17.137419,break,break
+SVN,Slovenia,2003,32.53323,20.10025,break,break
+SVN,Slovenia,2004,33.12344,21.706018,break,break
+SVN,Slovenia,2005,31.884464,22.831985,break,break
+SVN,Slovenia,2006,35.225311,24.460098,break,break
+SVN,Slovenia,2007,40.268444,25.809883,break,break
+SVN,Slovenia,2008,38.426453,26.446932,break,break
+SVN,Slovenia,2009,39.507404,27.864328,break,break
+SVN,Slovenia,2010,40.336384,28.145533,break,break
+SVN,Slovenia,2011,44.363823,30.120878,break,break
+SVN,Slovenia,2012,45.583797,31.995443,break,break
+SVN,Slovenia,2013,46.959827,33.303898,break,break
+SVN,Slovenia,2014,49.181763,34.072308,normal,normal
+SVN,Slovenia,2015,52.673042,36.687336,normal,normal
+SVN,Slovenia,2016,54.93259,37.551964,normal,normal
+SVN,Slovenia,2017,56.348812,39.377754,normal,normal
+SVN,Slovenia,2018,53.045414,38.859341,normal,normal
+SVN,Slovenia,2019,55.115536,40.225487,normal,normal
+SVN,Slovenia,2020,56.698463,43.015697,normal,normal
+SVN,Slovenia,2021,60.800285,47.896957,normal,normal
+SVN,Slovenia,2022,60.24343491,48.27431107,normal,normal
+SVN,Slovenia,2023,53.39805984,42.01834869,normal,normal
+SVN,Slovenia,2024,55.69007110595703,43.45010757446289,normal,normal
+SVN,Slovenia,2025,55.3882980826166,43.9632401400456,normal,normal
+SWE,Sweden,1996,,,no_row,no_row
+SWE,Sweden,1997,29.75325,28.875975,break,break
+SWE,Sweden,1998,31.896976,29.554188,break,break
+SWE,Sweden,1999,34.075066,30.452808,break,break
+SWE,Sweden,2000,36.338013,32.199219,break,break
+SWE,Sweden,2001,39.477028,33.559277,break,break
+SWE,Sweden,2002,42.129902,34.85194,break,break
+SWE,Sweden,2003,43.935196,35.901234,break,break
+SWE,Sweden,2004,47.085545,37.503696,break,break
+SWE,Sweden,2005,42.362732,34.353493,break,break
+SWE,Sweden,2006,44.738968,35.169765,break,break
+SWE,Sweden,2007,45.768242,35.980637,break,break
+SWE,Sweden,2008,46.443443,36.906319,break,break
+SWE,Sweden,2009,48.349945,38.117825,break,break
+SWE,Sweden,2010,48.874786,38.915661,break,break
+SWE,Sweden,2011,50.609138,40.965481,break,break
+SWE,Sweden,2012,50.064224,41.47477,break,break
+SWE,Sweden,2013,51.651142,43.063572,break,break
+SWE,Sweden,2014,53.548492,45.048241,normal,normal
+SWE,Sweden,2015,54.387379,46.754311,normal,normal
+SWE,Sweden,2016,55.361866,48.042187,normal,normal
+SWE,Sweden,2017,54.770424,48.62455,normal,normal
+SWE,Sweden,2018,55.076572,50.303387,normal,normal
+SWE,Sweden,2019,56.182491,51.407867,normal,normal
+SWE,Sweden,2020,58.251904,52.181118,normal,normal
+SWE,Sweden,2021,58.11369705,54.13485718,normal,normal
+SWE,Sweden,2022,60.87037277,56.20335007,normal,normal
+SWE,Sweden,2023,61.88727188,56.77796936,normal,normal
+SWE,Sweden,2024,64.30145263671875,59.806884765625,normal,normal
+SWE,Sweden,2025,61.2198032965207,58.7689061387104,normal,normal
+TUR,Türkiye,1996,,,no_row,no_row
+TUR,Türkiye,1997,6.0685725,5.8980436,break,break
+TUR,Türkiye,1998,6.6758213,5.6745639,break,break
+TUR,Türkiye,1999,7.3544331,6.4062428,break,break
+TUR,Türkiye,2000,7.9132476,6.7412806,break,break
+TUR,Türkiye,2001,7.9855156,6.7813683,break,break
+TUR,Türkiye,2002,9.2392302,7.3541102,break,break
+TUR,Türkiye,2003,9.8844442,7.6899786,break,break
+TUR,Türkiye,2004,10.248324,7.5607066,break,break
+TUR,Türkiye,2005,11.160115,8.2725058,break,break
+TUR,Türkiye,2006,11.938334,9.0134163,break,break
+TUR,Türkiye,2007,12.78237,9.3783531,break,break
+TUR,Türkiye,2008,14.265052,10.178893,break,break
+TUR,Türkiye,2009,15.882039,11.04001,break,break
+TUR,Türkiye,2010,16.288408,11.218709,break,break
+TUR,Türkiye,2011,17.807034,12.137356,break,break
+TUR,Türkiye,2012,19.822435,13.454704,break,break
+TUR,Türkiye,2013,21.558002,14.094731,break,break
+TUR,Türkiye,2014,24.130878,14.930908,normal,normal
+TUR,Türkiye,2015,27.218328,16.383751,normal,normal
+TUR,Türkiye,2016,30.310303,17.828663,normal,normal
+TUR,Türkiye,2017,31.791609,18.717081,normal,normal
+TUR,Türkiye,2018,33.876781,19.684227,normal,normal
+TUR,Türkiye,2019,36.113972,20.753014,normal,normal
+TUR,Türkiye,2020,,,no_row,no_row
+TUR,Türkiye,2021,41.704643,23.82163,normal,normal
+TUR,Türkiye,2022,44.024841,24.712645,normal,normal
+TUR,Türkiye,2023,45.94416046,25.7662735,normal,normal
+TUR,Türkiye,2024,47.8681526184082,26.83370780944824,normal,normal
+TUR,Türkiye,2025,49.7311389929933,28.1344984802432,normal,normal
+USA,United States,1996,36.661129,33.167648,normal,normal
+USA,United States,1997,37.395657,33.52882,normal,normal
+USA,United States,1998,38.056042,34.27697,normal,normal
+USA,United States,1999,38.756622,35.037582,normal,normal
+USA,United States,2000,39.981556,36.128067,normal,normal
+USA,United States,2001,41.637276,37.501244,normal,normal
+USA,United States,2002,42.137524,38.296085,normal,normal
+USA,United States,2003,41.646862,38.920006,normal,normal
+USA,United States,2004,41.854,39.64632,normal,normal
+USA,United States,2005,42.945969,40.124405,normal,normal
+USA,United States,2006,42.859627,40.598663,normal,normal
+USA,United States,2007,44.540768,41.730682,normal,normal
+USA,United States,2008,46.09914,42.823307,normal,normal
+USA,United States,2009,46.090111,43.397057,normal,normal
+USA,United States,2010,47.602955,43.973343,normal,normal
+USA,United States,2011,48.108967,44.586857,normal,normal
+USA,United States,2012,48.287292,45.133545,normal,normal
+USA,United States,2013,49.250099,46.359722,normal,normal
+USA,United States,2014,50.530956,46.897011,normal,normal
+USA,United States,2015,50.666832,47.412323,normal,normal
+USA,United States,2016,51.542049,48.507526,normal,normal
+USA,United States,2017,52.228119,49.545597,normal,normal
+USA,United States,2018,54.077866,50.435326,normal,normal
+USA,United States,2019,54.848701,51.534691,normal,normal
+USA,United States,2020,56.879128,53.423653,normal,normal
+USA,United States,2021,56.854488,54.324642,normal,normal
+USA,United States,2022,56.289776,54.022106,normal,normal
+USA,United States,2023,57.22052002,54.65717316,normal,normal
+USA,United States,2024,,,no_row,no_row
+USA,United States,2025,57.3177991861362,56.1568523389308,normal,normal
