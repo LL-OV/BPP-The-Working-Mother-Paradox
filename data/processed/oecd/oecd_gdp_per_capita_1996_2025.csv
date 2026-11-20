@@ -1,0 +1,1141 @@
+country_code,country,year,gdp_per_capita_usd_ppp,status_code,status_label
+AUS,Australia,1996,23293.030235,A,Normal value
+AUS,Australia,1997,24499.978975,A,Normal value
+AUS,Australia,1998,25735.845598,A,Normal value
+AUS,Australia,1999,27208.279601,A,Normal value
+AUS,Australia,2000,28383.758256,A,Normal value
+AUS,Australia,2001,29598.855133,A,Normal value
+AUS,Australia,2002,30874.6635,A,Normal value
+AUS,Australia,2003,32455.802496,A,Normal value
+AUS,Australia,2004,34073.725779,A,Normal value
+AUS,Australia,2005,35744.901831,A,Normal value
+AUS,Australia,2006,38017.435478,A,Normal value
+AUS,Australia,2007,39775.93811,A,Normal value
+AUS,Australia,2008,40265.695798,A,Normal value
+AUS,Australia,2009,41809.667046,A,Normal value
+AUS,Australia,2010,42957.875627,A,Normal value
+AUS,Australia,2011,44606.453212,A,Normal value
+AUS,Australia,2012,44090.917262,A,Normal value
+AUS,Australia,2013,47993.815498,A,Normal value
+AUS,Australia,2014,47826.208476,A,Normal value
+AUS,Australia,2015,47423.450756,A,Normal value
+AUS,Australia,2016,50303.970339,A,Normal value
+AUS,Australia,2017,50883.026163,A,Normal value
+AUS,Australia,2018,53266.016756,A,Normal value
+AUS,Australia,2019,53800.656575,A,Normal value
+AUS,Australia,2020,56963.307721,A,Normal value
+AUS,Australia,2021,65186.007703,A,Normal value
+AUS,Australia,2022,72895.13163,A,Normal value
+AUS,Australia,2023,75161.720824,A,Normal value
+AUS,Australia,2024,74778.445173,A,Normal value
+AUS,Australia,2025,75825.480864,E,Estimated value
+AUT,Austria,1996,24426.757507,A,Normal value
+AUT,Austria,1997,25300.646323,A,Normal value
+AUT,Austria,1998,26530.941179,A,Normal value
+AUT,Austria,1999,27500.086216,A,Normal value
+AUT,Austria,2000,29220.983881,A,Normal value
+AUT,Austria,2001,29553.244532,A,Normal value
+AUT,Austria,2002,30951.59869,A,Normal value
+AUT,Austria,2003,31971.249619,A,Normal value
+AUT,Austria,2004,33528.78191,A,Normal value
+AUT,Austria,2005,34787.456837,A,Normal value
+AUT,Austria,2006,37391.103461,A,Normal value
+AUT,Austria,2007,39193.789618,A,Normal value
+AUT,Austria,2008,41046.495054,A,Normal value
+AUT,Austria,2009,40695.706319,A,Normal value
+AUT,Austria,2010,41747.191275,A,Normal value
+AUT,Austria,2011,44187.866099,A,Normal value
+AUT,Austria,2012,46176.644612,A,Normal value
+AUT,Austria,2013,47534.19572,A,Normal value
+AUT,Austria,2014,48368.953154,A,Normal value
+AUT,Austria,2015,49625.117401,A,Normal value
+AUT,Austria,2016,52379.02475,A,Normal value
+AUT,Austria,2017,53884.923911,A,Normal value
+AUT,Austria,2018,56654.552532,A,Normal value
+AUT,Austria,2019,60370.464416,A,Normal value
+AUT,Austria,2020,58522.842298,A,Normal value
+AUT,Austria,2021,62998.849713,A,Normal value
+AUT,Austria,2022,72199.084284,A,Normal value
+AUT,Austria,2023,74591.391701,A,Normal value
+AUT,Austria,2024,76674.086851,A,Normal value
+AUT,Austria,2025,77614.723218,A,Normal value
+BEL,Belgium,1996,22745.30392,A,Normal value
+BEL,Belgium,1997,23734.715282,A,Normal value
+BEL,Belgium,1998,24371.811822,A,Normal value
+BEL,Belgium,1999,25440.896241,A,Normal value
+BEL,Belgium,2000,27794.178511,A,Normal value
+BEL,Belgium,2001,28793.44226,A,Normal value
+BEL,Belgium,2002,30282.254116,A,Normal value
+BEL,Belgium,2003,30930.733412,A,Normal value
+BEL,Belgium,2004,32059.811471,A,Normal value
+BEL,Belgium,2005,33177.947339,A,Normal value
+BEL,Belgium,2006,35251.307931,A,Normal value
+BEL,Belgium,2007,36798.208635,A,Normal value
+BEL,Belgium,2008,37883.233422,A,Normal value
+BEL,Belgium,2009,37905.636814,B,Time series break
+BEL,Belgium,2010,39839.926324,A,Normal value
+BEL,Belgium,2011,41244.706461,A,Normal value
+BEL,Belgium,2012,42483.621887,A,Normal value
+BEL,Belgium,2013,43864.147826,A,Normal value
+BEL,Belgium,2014,45147.489111,A,Normal value
+BEL,Belgium,2015,46071.876832,A,Normal value
+BEL,Belgium,2016,48414.638613,A,Normal value
+BEL,Belgium,2017,50255.854035,A,Normal value
+BEL,Belgium,2018,52466.553021,A,Normal value
+BEL,Belgium,2019,56712.355972,A,Normal value
+BEL,Belgium,2020,56119.616238,A,Normal value
+BEL,Belgium,2021,60668.644835,A,Normal value
+BEL,Belgium,2022,68880.454398,A,Normal value
+BEL,Belgium,2023,72783.140765,A,Normal value
+BEL,Belgium,2024,74211.126167,A,Normal value
+BEL,Belgium,2025,74786.325657,P,Provisional value
+CAN,Canada,1996,24054.909784,A,Normal value
+CAN,Canada,1997,25264.739189,A,Normal value
+CAN,Canada,1998,26323.888803,A,Normal value
+CAN,Canada,1999,27841.629576,A,Normal value
+CAN,Canada,2000,29348.004024,A,Normal value
+CAN,Canada,2001,30241.254292,A,Normal value
+CAN,Canada,2002,30964.090895,A,Normal value
+CAN,Canada,2003,32350.022187,A,Normal value
+CAN,Canada,2004,33929.459134,A,Normal value
+CAN,Canada,2005,36328.812413,A,Normal value
+CAN,Canada,2006,38123.399534,A,Normal value
+CAN,Canada,2007,39572.940444,A,Normal value
+CAN,Canada,2008,40376.111571,A,Normal value
+CAN,Canada,2009,38863.259385,A,Normal value
+CAN,Canada,2010,40103.172318,A,Normal value
+CAN,Canada,2011,41666.848683,A,Normal value
+CAN,Canada,2012,42291.886605,A,Normal value
+CAN,Canada,2013,44300.991977,A,Normal value
+CAN,Canada,2014,45758.133114,A,Normal value
+CAN,Canada,2015,44668.065118,A,Normal value
+CAN,Canada,2016,46470.675161,A,Normal value
+CAN,Canada,2017,48317.404026,A,Normal value
+CAN,Canada,2018,49982.649045,A,Normal value
+CAN,Canada,2019,50498.963113,A,Normal value
+CAN,Canada,2020,48590.716417,A,Normal value
+CAN,Canada,2021,56995.206995,A,Normal value
+CAN,Canada,2022,64217.184872,A,Normal value
+CAN,Canada,2023,64962.191146,A,Normal value
+CAN,Canada,2024,65482.971712,A,Normal value
+CAN,Canada,2025,66782.722578,A,Normal value
+CHE,Switzerland,1996,31715.596853,A,Normal value
+CHE,Switzerland,1997,32883.802553,A,Normal value
+CHE,Switzerland,1998,33923.833429,A,Normal value
+CHE,Switzerland,1999,34868.119653,A,Normal value
+CHE,Switzerland,2000,36754.412742,A,Normal value
+CHE,Switzerland,2001,37986.996002,A,Normal value
+CHE,Switzerland,2002,38985.523549,A,Normal value
+CHE,Switzerland,2003,38925.572654,A,Normal value
+CHE,Switzerland,2004,40389.426569,A,Normal value
+CHE,Switzerland,2005,41858.571444,A,Normal value
+CHE,Switzerland,2006,46666.205331,A,Normal value
+CHE,Switzerland,2007,51440.467063,A,Normal value
+CHE,Switzerland,2008,54199.305778,A,Normal value
+CHE,Switzerland,2009,53629.434642,A,Normal value
+CHE,Switzerland,2010,55345.278404,A,Normal value
+CHE,Switzerland,2011,58426.596007,A,Normal value
+CHE,Switzerland,2012,60440.858403,A,Normal value
+CHE,Switzerland,2013,62750.41153,A,Normal value
+CHE,Switzerland,2014,64694.919108,A,Normal value
+CHE,Switzerland,2015,66359.720834,A,Normal value
+CHE,Switzerland,2016,68350.738713,A,Normal value
+CHE,Switzerland,2017,69271.922067,A,Normal value
+CHE,Switzerland,2018,72135.594132,A,Normal value
+CHE,Switzerland,2019,75229.392615,A,Normal value
+CHE,Switzerland,2020,74331.495449,A,Normal value
+CHE,Switzerland,2021,83489.774787,A,Normal value
+CHE,Switzerland,2022,94573.219486,A,Normal value
+CHE,Switzerland,2023,93660.927898,A,Normal value
+CHE,Switzerland,2024,97357.187908,A,Normal value
+CHE,Switzerland,2025,102489.131124,A,Normal value
+CHL,Chile,1996,7970.140308,A,Normal value
+CHL,Chile,1997,8588.84427,A,Normal value
+CHL,Chile,1998,8927.478747,A,Normal value
+CHL,Chile,1999,8909.876215,A,Normal value
+CHL,Chile,2000,9440.112246,A,Normal value
+CHL,Chile,2001,9845.92769,A,Normal value
+CHL,Chile,2002,10205.207319,A,Normal value
+CHL,Chile,2003,10779.177226,A,Normal value
+CHL,Chile,2004,11682.636318,A,Normal value
+CHL,Chile,2005,12600.905817,A,Normal value
+CHL,Chile,2006,15589.157511,A,Normal value
+CHL,Chile,2007,16771.182748,A,Normal value
+CHL,Chile,2008,16449.614266,A,Normal value
+CHL,Chile,2009,16028.549544,A,Normal value
+CHL,Chile,2010,18041.314313,A,Normal value
+CHL,Chile,2011,20235.570348,A,Normal value
+CHL,Chile,2012,21458.812331,A,Normal value
+CHL,Chile,2013,22295.740023,A,Normal value
+CHL,Chile,2014,22650.712393,A,Normal value
+CHL,Chile,2015,22563.582179,A,Normal value
+CHL,Chile,2016,23384.612377,A,Normal value
+CHL,Chile,2017,24479.458727,A,Normal value
+CHL,Chile,2018,25496.431052,A,Normal value
+CHL,Chile,2019,25735.265608,A,Normal value
+CHL,Chile,2020,25242.738086,A,Normal value
+CHL,Chile,2021,28778.228395,A,Normal value
+CHL,Chile,2022,30489.2931,A,Normal value
+CHL,Chile,2023,32671.536333,A,Normal value
+CHL,Chile,2024,35493.356435,A,Normal value
+CHL,Chile,2025,37125.35983,A,Normal value
+COL,Colombia,1996,6767.940573,E,Estimated value
+COL,Colombia,1997,7000.196798,E,Estimated value
+COL,Colombia,1998,7022.024884,E,Estimated value
+COL,Colombia,1999,6658.492888,E,Estimated value
+COL,Colombia,2000,6886.405819,E,Estimated value
+COL,Colombia,2001,7068.835584,E,Estimated value
+COL,Colombia,2002,7265.177903,E,Estimated value
+COL,Colombia,2003,7604.164565,E,Estimated value
+COL,Colombia,2004,8127.579576,E,Estimated value
+COL,Colombia,2005,8676.107355,A,Normal value
+COL,Colombia,2006,9433.241822,A,Normal value
+COL,Colombia,2007,10228.188007,A,Normal value
+COL,Colombia,2008,10651.506633,A,Normal value
+COL,Colombia,2009,10720.914286,A,Normal value
+COL,Colombia,2010,11206.221832,A,Normal value
+COL,Colombia,2011,12108.234854,A,Normal value
+COL,Colombia,2012,12530.807654,A,Normal value
+COL,Colombia,2013,13266.002148,A,Normal value
+COL,Colombia,2014,13777.24196,A,Normal value
+COL,Colombia,2015,13762.750912,A,Normal value
+COL,Colombia,2016,14514.224389,A,Normal value
+COL,Colombia,2017,14930.865719,A,Normal value
+COL,Colombia,2018,15814.696386,A,Normal value
+COL,Colombia,2019,16712.410595,A,Normal value
+COL,Colombia,2020,15950.508981,A,Normal value
+COL,Colombia,2021,17817.063493,A,Normal value
+COL,Colombia,2022,21367.252316,A,Normal value
+COL,Colombia,2023,21821.122952,P,Provisional value
+COL,Colombia,2024,23020.662394,P,Provisional value
+COL,Colombia,2025,23216.622569,E,Estimated value
+CRI,Costa Rica,1996,6951.482043,A,Normal value
+CRI,Costa Rica,1997,7268.555279,A,Normal value
+CRI,Costa Rica,1998,7689.86427,A,Normal value
+CRI,Costa Rica,1999,7934.314138,A,Normal value
+CRI,Costa Rica,2000,8247.745652,A,Normal value
+CRI,Costa Rica,2001,8544.268172,A,Normal value
+CRI,Costa Rica,2002,8816.949795,A,Normal value
+CRI,Costa Rica,2003,9244.799762,A,Normal value
+CRI,Costa Rica,2004,9755.749861,A,Normal value
+CRI,Costa Rica,2005,10296.531679,A,Normal value
+CRI,Costa Rica,2006,11214.354808,A,Normal value
+CRI,Costa Rica,2007,12292.272774,A,Normal value
+CRI,Costa Rica,2008,12936.433198,A,Normal value
+CRI,Costa Rica,2009,12711.165118,A,Normal value
+CRI,Costa Rica,2010,13325.311122,A,Normal value
+CRI,Costa Rica,2011,14068.154868,A,Normal value
+CRI,Costa Rica,2012,14852.929898,A,Normal value
+CRI,Costa Rica,2013,15542.368395,A,Normal value
+CRI,Costa Rica,2014,16615.974075,A,Normal value
+CRI,Costa Rica,2015,17649.314854,A,Normal value
+CRI,Costa Rica,2016,19119.336147,A,Normal value
+CRI,Costa Rica,2017,20368.230268,A,Normal value
+CRI,Costa Rica,2018,21312.71338,A,Normal value
+CRI,Costa Rica,2019,23082.516179,A,Normal value
+CRI,Costa Rica,2020,21778.791619,A,Normal value
+CRI,Costa Rica,2021,23385.84506,A,Normal value
+CRI,Costa Rica,2022,25574.179219,E,Estimated value
+CRI,Costa Rica,2023,28059.363789,E,Estimated value
+CRI,Costa Rica,2024,30064.067937,E,Estimated value
+CRI,Costa Rica,2025,32068.772085,I,Imputed (linear extrapolation)
+CZE,Czechia,1996,14780.667306,A,Normal value
+CZE,Czechia,1997,14911.838414,A,Normal value
+CZE,Czechia,1998,15062.925926,A,Normal value
+CZE,Czechia,1999,15495.600929,A,Normal value
+CZE,Czechia,2000,16304.563506,A,Normal value
+CZE,Czechia,2001,17696.310327,A,Normal value
+CZE,Czechia,2002,18337.094589,A,Normal value
+CZE,Czechia,2003,19589.385627,A,Normal value
+CZE,Czechia,2004,20967.923167,A,Normal value
+CZE,Czechia,2005,22065.403862,A,Normal value
+CZE,Czechia,2006,23849.56878,A,Normal value
+CZE,Czechia,2007,26206.889497,A,Normal value
+CZE,Czechia,2008,27817.062758,A,Normal value
+CZE,Czechia,2009,27587.624613,A,Normal value
+CZE,Czechia,2010,28039.179541,A,Normal value
+CZE,Czechia,2011,29235.560699,A,Normal value
+CZE,Czechia,2012,29476.5875,A,Normal value
+CZE,Czechia,2013,31048.122456,A,Normal value
+CZE,Czechia,2014,32810.686828,A,Normal value
+CZE,Czechia,2015,34217.975632,A,Normal value
+CZE,Czechia,2016,36627.605125,A,Normal value
+CZE,Czechia,2017,39620.866229,A,Normal value
+CZE,Czechia,2018,42016.459957,A,Normal value
+CZE,Czechia,2019,46139.564802,A,Normal value
+CZE,Czechia,2020,45675.064521,A,Normal value
+CZE,Czechia,2021,47818.435973,A,Normal value
+CZE,Czechia,2022,52516.841992,A,Normal value
+CZE,Czechia,2023,55990.244416,A,Normal value
+CZE,Czechia,2024,57723.004954,A,Normal value
+CZE,Czechia,2025,60463.495661,A,Normal value
+DEU,Germany,1996,24302.223784,A,Normal value
+DEU,Germany,1997,24808.149134,A,Normal value
+DEU,Germany,1998,25633.677084,A,Normal value
+DEU,Germany,1999,26738.840609,A,Normal value
+DEU,Germany,2000,27728.148898,A,Normal value
+DEU,Germany,2001,28967.139925,A,Normal value
+DEU,Germany,2002,29843.073411,A,Normal value
+DEU,Germany,2003,30667.456929,A,Normal value
+DEU,Germany,2004,32166.474119,A,Normal value
+DEU,Germany,2005,32763.616327,A,Normal value
+DEU,Germany,2006,35256.416836,A,Normal value
+DEU,Germany,2007,37494.809238,A,Normal value
+DEU,Germany,2008,39078.248689,A,Normal value
+DEU,Germany,2009,38222.823256,A,Normal value
+DEU,Germany,2010,40452.445425,A,Normal value
+DEU,Germany,2011,43388.849803,A,Normal value
+DEU,Germany,2012,44256.618523,A,Normal value
+DEU,Germany,2013,45997.574319,A,Normal value
+DEU,Germany,2014,48125.224373,A,Normal value
+DEU,Germany,2015,48883.591664,A,Normal value
+DEU,Germany,2016,52015.495253,A,Normal value
+DEU,Germany,2017,54759.959936,A,Normal value
+DEU,Germany,2018,57107.844291,A,Normal value
+DEU,Germany,2019,60297.996502,A,Normal value
+DEU,Germany,2020,59908.579187,A,Normal value
+DEU,Germany,2021,64078.887506,A,Normal value
+DEU,Germany,2022,70591.243611,A,Normal value
+DEU,Germany,2023,72872.533578,P,Provisional value
+DEU,Germany,2024,74946.986361,P,Provisional value
+DEU,Germany,2025,76395.565427,P,Provisional value
+DNK,Denmark,1996,23725.564755,A,Normal value
+DNK,Denmark,1997,24887.437798,A,Normal value
+DNK,Denmark,1998,25803.649671,A,Normal value
+DNK,Denmark,1999,26648.647254,A,Normal value
+DNK,Denmark,2000,28653.864179,A,Normal value
+DNK,Denmark,2001,29467.225097,A,Normal value
+DNK,Denmark,2002,30668.62901,A,Normal value
+DNK,Denmark,2003,30870.142351,A,Normal value
+DNK,Denmark,2004,33024.614235,A,Normal value
+DNK,Denmark,2005,34243.837824,A,Normal value
+DNK,Denmark,2006,37395.870616,A,Normal value
+DNK,Denmark,2007,39117.535909,A,Normal value
+DNK,Denmark,2008,41474.145014,A,Normal value
+DNK,Denmark,2009,40528.031213,A,Normal value
+DNK,Denmark,2010,43040.083042,A,Normal value
+DNK,Denmark,2011,44446.57809,A,Normal value
+DNK,Denmark,2012,44761.579789,A,Normal value
+DNK,Denmark,2013,46883.131074,A,Normal value
+DNK,Denmark,2014,47880.687634,A,Normal value
+DNK,Denmark,2015,48906.109829,A,Normal value
+DNK,Denmark,2016,51814.23663,A,Normal value
+DNK,Denmark,2017,55270.419717,A,Normal value
+DNK,Denmark,2018,57231.330513,A,Normal value
+DNK,Denmark,2019,60568.735529,A,Normal value
+DNK,Denmark,2020,62700.581101,A,Normal value
+DNK,Denmark,2021,69355.383418,A,Normal value
+DNK,Denmark,2022,78509.588131,A,Normal value
+DNK,Denmark,2023,77228.587883,A,Normal value
+DNK,Denmark,2024,82562.975214,A,Normal value
+DNK,Denmark,2025,84752.838856,A,Normal value
+ESP,Spain,1996,16973.642317,A,Normal value
+ESP,Spain,1997,17906.709955,A,Normal value
+ESP,Spain,1998,19087.32137,A,Normal value
+ESP,Spain,1999,19946.673706,A,Normal value
+ESP,Spain,2000,21589.390536,A,Normal value
+ESP,Spain,2001,22999.867726,A,Normal value
+ESP,Spain,2002,24382.57278,A,Normal value
+ESP,Spain,2003,25052.235115,A,Normal value
+ESP,Spain,2004,26198.072929,A,Normal value
+ESP,Spain,2005,27623.705879,A,Normal value
+ESP,Spain,2006,30774.252891,A,Normal value
+ESP,Spain,2007,32529.56037,A,Normal value
+ESP,Spain,2008,33328.860097,A,Normal value
+ESP,Spain,2009,32215.07231,A,Normal value
+ESP,Spain,2010,31814.519318,A,Normal value
+ESP,Spain,2011,32019.985381,A,Normal value
+ESP,Spain,2012,31885.975798,A,Normal value
+ESP,Spain,2013,32629.838139,A,Normal value
+ESP,Spain,2014,33781.105344,A,Normal value
+ESP,Spain,2015,35257.434902,A,Normal value
+ESP,Spain,2016,37637.842903,A,Normal value
+ESP,Spain,2017,39877.2679,A,Normal value
+ESP,Spain,2018,41073.672093,A,Normal value
+ESP,Spain,2019,44071.522632,A,Normal value
+ESP,Spain,2020,39339.972989,A,Normal value
+ESP,Spain,2021,44342.314837,A,Normal value
+ESP,Spain,2022,51482.627914,A,Normal value
+ESP,Spain,2023,55606.154375,A,Normal value
+ESP,Spain,2024,58188.840337,P,Provisional value
+ESP,Spain,2025,59960.432038,P,Provisional value
+EST,Estonia,1996,6845.407473,A,Normal value
+EST,Estonia,1997,7943.087148,A,Normal value
+EST,Estonia,1998,8408.957515,A,Normal value
+EST,Estonia,1999,8479.421227,A,Normal value
+EST,Estonia,2000,9395.48695,A,Normal value
+EST,Estonia,2001,10274.968228,A,Normal value
+EST,Estonia,2002,11631.679006,A,Normal value
+EST,Estonia,2003,13092.26399,A,Normal value
+EST,Estonia,2004,14498.118861,A,Normal value
+EST,Estonia,2005,16587.586213,A,Normal value
+EST,Estonia,2006,19288.534694,A,Normal value
+EST,Estonia,2007,22163.860924,A,Normal value
+EST,Estonia,2008,22781.183415,A,Normal value
+EST,Estonia,2009,20470.756902,A,Normal value
+EST,Estonia,2010,21584.708673,A,Normal value
+EST,Estonia,2011,24610.451711,A,Normal value
+EST,Estonia,2012,26192.961132,A,Normal value
+EST,Estonia,2013,27784.711585,A,Normal value
+EST,Estonia,2014,29375.58987,A,Normal value
+EST,Estonia,2015,29760.31351,A,Normal value
+EST,Estonia,2016,31945.124614,A,Normal value
+EST,Estonia,2017,34553.447713,A,Normal value
+EST,Estonia,2018,37201.036993,A,Normal value
+EST,Estonia,2019,40650.011527,A,Normal value
+EST,Estonia,2020,40691.474697,A,Normal value
+EST,Estonia,2021,44276.148971,A,Normal value
+EST,Estonia,2022,48834.652876,A,Normal value
+EST,Estonia,2023,48755.719194,A,Normal value
+EST,Estonia,2024,50354.314757,A,Normal value
+EST,Estonia,2025,52288.717851,A,Normal value
+FIN,Finland,1996,20067.355803,A,Normal value
+FIN,Finland,1997,21787.261035,A,Normal value
+FIN,Finland,1998,23569.920073,A,Normal value
+FIN,Finland,1999,24761.699883,A,Normal value
+FIN,Finland,2000,26782.894928,A,Normal value
+FIN,Finland,2001,27798.106073,A,Normal value
+FIN,Finland,2002,28596.26124,A,Normal value
+FIN,Finland,2003,29042.780808,A,Normal value
+FIN,Finland,2004,31194.947331,A,Normal value
+FIN,Finland,2005,32047.675821,A,Normal value
+FIN,Finland,2006,34440.160351,A,Normal value
+FIN,Finland,2007,37843.065611,A,Normal value
+FIN,Finland,2008,40081.225921,A,Normal value
+FIN,Finland,2009,37988.229444,A,Normal value
+FIN,Finland,2010,38945.876126,A,Normal value
+FIN,Finland,2011,40845.76575,A,Normal value
+FIN,Finland,2012,40738.873438,A,Normal value
+FIN,Finland,2013,41325.582876,A,Normal value
+FIN,Finland,2014,41539.598953,A,Normal value
+FIN,Finland,2015,42250.407743,A,Normal value
+FIN,Finland,2016,44562.440813,A,Normal value
+FIN,Finland,2017,47234.988667,A,Normal value
+FIN,Finland,2018,49242.642829,A,Normal value
+FIN,Finland,2019,52276.174135,A,Normal value
+FIN,Finland,2020,53285.422279,A,Normal value
+FIN,Finland,2021,56785.46129,A,Normal value
+FIN,Finland,2022,62015.45693,A,Normal value
+FIN,Finland,2023,63478.062378,A,Normal value
+FIN,Finland,2024,65163.009713,A,Normal value
+FIN,Finland,2025,66127.54739,A,Normal value
+FRA,France,1996,21319.321501,A,Normal value
+FRA,France,1997,22246.208477,A,Normal value
+FRA,France,1998,23324.220065,A,Normal value
+FRA,France,1999,24270.460892,A,Normal value
+FRA,France,2000,26081.366244,A,Normal value
+FRA,France,2001,27427.457992,A,Normal value
+FRA,France,2002,28436.646146,A,Normal value
+FRA,France,2003,28113.007406,A,Normal value
+FRA,France,2004,29016.842034,A,Normal value
+FRA,France,2005,30536.043829,A,Normal value
+FRA,France,2006,32540.301896,A,Normal value
+FRA,France,2007,34195.447103,A,Normal value
+FRA,France,2008,35192.163357,A,Normal value
+FRA,France,2009,34827.880811,A,Normal value
+FRA,France,2010,36061.853652,A,Normal value
+FRA,France,2011,37675.170698,A,Normal value
+FRA,France,2012,37841.445959,A,Normal value
+FRA,France,2013,39772.553683,A,Normal value
+FRA,France,2014,40395.427694,A,Normal value
+FRA,France,2015,41049.660974,A,Normal value
+FRA,France,2016,42984.007884,A,Normal value
+FRA,France,2017,44527.741486,A,Normal value
+FRA,France,2018,46397.189077,A,Normal value
+FRA,France,2019,51119.874507,A,Normal value
+FRA,France,2020,49396.416903,A,Normal value
+FRA,France,2021,52428.286509,A,Normal value
+FRA,France,2022,56933.128207,A,Normal value
+FRA,France,2023,60923.022087,A,Normal value
+FRA,France,2024,62647.91382,P,Provisional value
+FRA,France,2025,63973.935639,P,Provisional value
+GBR,United Kingdom,1996,21945.327336,A,Normal value
+GBR,United Kingdom,1997,23092.801946,A,Normal value
+GBR,United Kingdom,1998,23698.321997,A,Normal value
+GBR,United Kingdom,1999,24468.707438,A,Normal value
+GBR,United Kingdom,2000,26529.164271,A,Normal value
+GBR,United Kingdom,2001,27909.279546,A,Normal value
+GBR,United Kingdom,2002,29047.999764,A,Normal value
+GBR,United Kingdom,2003,30296.481679,A,Normal value
+GBR,United Kingdom,2004,32053.316045,A,Normal value
+GBR,United Kingdom,2005,32693.614529,A,Normal value
+GBR,United Kingdom,2006,34744.071014,A,Normal value
+GBR,United Kingdom,2007,35564.382699,A,Normal value
+GBR,United Kingdom,2008,36831.169842,A,Normal value
+GBR,United Kingdom,2009,35231.175437,A,Normal value
+GBR,United Kingdom,2010,36640.418055,A,Normal value
+GBR,United Kingdom,2011,37387.699581,A,Normal value
+GBR,United Kingdom,2012,38548.833602,A,Normal value
+GBR,United Kingdom,2013,40199.844192,A,Normal value
+GBR,United Kingdom,2014,41588.850763,A,Normal value
+GBR,United Kingdom,2015,42792.549104,A,Normal value
+GBR,United Kingdom,2016,44393.310865,A,Normal value
+GBR,United Kingdom,2017,46555.708753,A,Normal value
+GBR,United Kingdom,2018,47779.576583,A,Normal value
+GBR,United Kingdom,2019,50728.644451,A,Normal value
+GBR,United Kingdom,2020,48880.585233,A,Normal value
+GBR,United Kingdom,2021,52067.990087,A,Normal value
+GBR,United Kingdom,2022,60456.448662,A,Normal value
+GBR,United Kingdom,2023,61046.969325,A,Normal value
+GBR,United Kingdom,2024,63155.803902,A,Normal value
+GBR,United Kingdom,2025,64707.085036,A,Normal value
+GRC,Greece,1996,15778.362735,A,Normal value
+GRC,Greece,1997,16630.383026,A,Normal value
+GRC,Greece,1998,17433.479954,A,Normal value
+GRC,Greece,1999,17758.000114,A,Normal value
+GRC,Greece,2000,18819.878374,A,Normal value
+GRC,Greece,2001,20303.892883,A,Normal value
+GRC,Greece,2002,21985.255704,A,Normal value
+GRC,Greece,2003,23252.561477,A,Normal value
+GRC,Greece,2004,24825.525981,A,Normal value
+GRC,Greece,2005,25003.752867,A,Normal value
+GRC,Greece,2006,28076.03072,A,Normal value
+GRC,Greece,2007,28895.806984,A,Normal value
+GRC,Greece,2008,30440.895936,A,Normal value
+GRC,Greece,2009,29963.390193,A,Normal value
+GRC,Greece,2010,27838.636676,A,Normal value
+GRC,Greece,2011,25715.183207,A,Normal value
+GRC,Greece,2012,24631.013052,A,Normal value
+GRC,Greece,2013,25803.712901,A,Normal value
+GRC,Greece,2014,26545.444854,A,Normal value
+GRC,Greece,2015,26723.836122,A,Normal value
+GRC,Greece,2016,27651.759762,A,Normal value
+GRC,Greece,2017,28869.861657,A,Normal value
+GRC,Greece,2018,30028.517766,A,Normal value
+GRC,Greece,2019,32229.843299,A,Normal value
+GRC,Greece,2020,29861.132077,A,Normal value
+GRC,Greece,2021,33734.133236,A,Normal value
+GRC,Greece,2022,39483.757776,A,Normal value
+GRC,Greece,2023,42772.139675,P,Provisional value
+GRC,Greece,2024,44496.997129,P,Provisional value
+GRC,Greece,2025,45696.344125,P,Provisional value
+HUN,Hungary,1996,9387.576008,A,Normal value
+HUN,Hungary,1997,9846.434455,A,Normal value
+HUN,Hungary,1998,10415.29061,A,Normal value
+HUN,Hungary,1999,10892.485621,A,Normal value
+HUN,Hungary,2000,11871.671162,A,Normal value
+HUN,Hungary,2001,13222.729827,A,Normal value
+HUN,Hungary,2002,14532.307506,A,Normal value
+HUN,Hungary,2003,15459.963014,A,Normal value
+HUN,Hungary,2004,16250.652436,A,Normal value
+HUN,Hungary,2005,17091.276145,A,Normal value
+HUN,Hungary,2006,18361.996359,A,Normal value
+HUN,Hungary,2007,19089.293727,A,Normal value
+HUN,Hungary,2008,20708.761512,A,Normal value
+HUN,Hungary,2009,20691.448571,A,Normal value
+HUN,Hungary,2010,21690.986596,A,Normal value
+HUN,Hungary,2011,22992.218466,A,Normal value
+HUN,Hungary,2012,23221.166963,B,Time series break
+HUN,Hungary,2013,24591.637972,A,Normal value
+HUN,Hungary,2014,25796.65024,A,Normal value
+HUN,Hungary,2015,26938.648425,A,Normal value
+HUN,Hungary,2016,28180.323927,A,Normal value
+HUN,Hungary,2017,29729.779915,A,Normal value
+HUN,Hungary,2018,32260.770051,A,Normal value
+HUN,Hungary,2019,35627.39069,A,Normal value
+HUN,Hungary,2020,35578.864252,A,Normal value
+HUN,Hungary,2021,38879.147615,A,Normal value
+HUN,Hungary,2022,44208.008459,A,Normal value
+HUN,Hungary,2023,46447.096938,A,Normal value
+HUN,Hungary,2024,48547.745606,A,Normal value
+HUN,Hungary,2025,49989.16401,P,Provisional value
+IRL,Ireland,1996,20546.019148,A,Normal value
+IRL,Ireland,1997,22698.361379,A,Normal value
+IRL,Ireland,1998,25083.982434,A,Normal value
+IRL,Ireland,1999,27041.428135,A,Normal value
+IRL,Ireland,2000,30223.250283,A,Normal value
+IRL,Ireland,2001,32594.090766,A,Normal value
+IRL,Ireland,2002,35222.905858,A,Normal value
+IRL,Ireland,2003,36276.193559,A,Normal value
+IRL,Ireland,2004,38727.579965,A,Normal value
+IRL,Ireland,2005,40437.864864,A,Normal value
+IRL,Ireland,2006,44230.923583,A,Normal value
+IRL,Ireland,2007,46739.043725,A,Normal value
+IRL,Ireland,2008,44075.242461,A,Normal value
+IRL,Ireland,2009,41429.523094,A,Normal value
+IRL,Ireland,2010,43139.773741,A,Normal value
+IRL,Ireland,2011,45442.128347,A,Normal value
+IRL,Ireland,2012,46648.472896,A,Normal value
+IRL,Ireland,2013,48746.443866,A,Normal value
+IRL,Ireland,2014,52590.095394,A,Normal value
+IRL,Ireland,2015,71572.325406,A,Normal value
+IRL,Ireland,2016,73064.376348,A,Normal value
+IRL,Ireland,2017,80480.838629,A,Normal value
+IRL,Ireland,2018,86452.877902,A,Normal value
+IRL,Ireland,2019,92167.890284,A,Normal value
+IRL,Ireland,2020,97517.329149,A,Normal value
+IRL,Ireland,2021,117138.595887,A,Normal value
+IRL,Ireland,2022,139487.69366,A,Normal value
+IRL,Ireland,2023,132831.237795,A,Normal value
+IRL,Ireland,2024,140847.502865,A,Normal value
+IRL,Ireland,2025,146688.284398,A,Normal value
+ISL,Iceland,1996,25646.90042,P,Provisional value
+ISL,Iceland,1997,27419.737548,P,Provisional value
+ISL,Iceland,1998,29180.562934,P,Provisional value
+ISL,Iceland,1999,29968.795797,P,Provisional value
+ISL,Iceland,2000,30167.718982,P,Provisional value
+ISL,Iceland,2001,32221.29102,P,Provisional value
+ISL,Iceland,2002,32951.981872,P,Provisional value
+ISL,Iceland,2003,33086.504675,P,Provisional value
+ISL,Iceland,2004,35966.361485,P,Provisional value
+ISL,Iceland,2005,37976.963242,P,Provisional value
+ISL,Iceland,2006,40158.134408,P,Provisional value
+ISL,Iceland,2007,42055.901269,P,Provisional value
+ISL,Iceland,2008,44149.323922,P,Provisional value
+ISL,Iceland,2009,42069.730939,P,Provisional value
+ISL,Iceland,2010,40687.475324,P,Provisional value
+ISL,Iceland,2011,42263.457365,P,Provisional value
+ISL,Iceland,2012,43392.897791,P,Provisional value
+ISL,Iceland,2013,45577.697617,P,Provisional value
+ISL,Iceland,2014,47337.514272,P,Provisional value
+ISL,Iceland,2015,50683.342916,P,Provisional value
+ISL,Iceland,2016,55238.628415,P,Provisional value
+ISL,Iceland,2017,57404.754629,P,Provisional value
+ISL,Iceland,2018,59268.540307,P,Provisional value
+ISL,Iceland,2019,62796.311678,P,Provisional value
+ISL,Iceland,2020,58478.464081,P,Provisional value
+ISL,Iceland,2021,64614.903865,P,Provisional value
+ISL,Iceland,2022,79055.669913,P,Provisional value
+ISL,Iceland,2023,83480.213303,P,Provisional value
+ISL,Iceland,2024,83509.504009,P,Provisional value
+ISL,Iceland,2025,83295.990757,P,Provisional value
+ISR,Israel,1996,21236.092161,A,Normal value
+ISR,Israel,1997,21824.141948,A,Normal value
+ISR,Israel,1998,22358.427648,A,Normal value
+ISR,Israel,1999,22825.316663,A,Normal value
+ISR,Israel,2000,25049.061511,A,Normal value
+ISR,Israel,2001,25078.123173,A,Normal value
+ISR,Israel,2002,25353.33,A,Normal value
+ISR,Israel,2003,24156.866082,A,Normal value
+ISR,Israel,2004,25512.980618,A,Normal value
+ISR,Israel,2005,25162.337452,A,Normal value
+ISR,Israel,2006,25781.061435,A,Normal value
+ISR,Israel,2007,27574.419187,A,Normal value
+ISR,Israel,2008,27244.285159,A,Normal value
+ISR,Israel,2009,27406.476534,A,Normal value
+ISR,Israel,2010,28733.626034,A,Normal value
+ISR,Israel,2011,30503.908365,A,Normal value
+ISR,Israel,2012,31592.027133,A,Normal value
+ISR,Israel,2013,33914.488589,A,Normal value
+ISR,Israel,2014,33922.288356,A,Normal value
+ISR,Israel,2015,34978.907097,A,Normal value
+ISR,Israel,2016,37265.12032,A,Normal value
+ISR,Israel,2017,38552.08279,A,Normal value
+ISR,Israel,2018,39361.644254,A,Normal value
+ISR,Israel,2019,40481.138642,A,Normal value
+ISR,Israel,2020,40313.550205,A,Normal value
+ISR,Israel,2021,45289.007615,A,Normal value
+ISR,Israel,2022,52584.706246,A,Normal value
+ISR,Israel,2023,54795.112642,A,Normal value
+ISR,Israel,2024,57449.865074,A,Normal value
+ISR,Israel,2025,60379.592351,E,Estimated value
+ITA,Italy,1996,23100.777628,A,Normal value
+ITA,Italy,1997,23936.771248,A,Normal value
+ITA,Italy,1998,25075.329185,A,Normal value
+ITA,Italy,1999,25654.678425,A,Normal value
+ITA,Italy,2000,27152.142319,A,Normal value
+ITA,Italy,2001,28132.672248,A,Normal value
+ITA,Italy,2002,28833.032966,A,Normal value
+ITA,Italy,2003,29249.176509,A,Normal value
+ITA,Italy,2004,29580.815906,A,Normal value
+ITA,Italy,2005,30137.81213,A,Normal value
+ITA,Italy,2006,32453.612053,A,Normal value
+ITA,Italy,2007,34107.552548,A,Normal value
+ITA,Italy,2008,35422.320586,A,Normal value
+ITA,Italy,2009,34501.666695,A,Normal value
+ITA,Italy,2010,34924.944532,B,Time series break
+ITA,Italy,2011,36348.279662,A,Normal value
+ITA,Italy,2012,36232.488063,A,Normal value
+ITA,Italy,2013,36407.660479,A,Normal value
+ITA,Italy,2014,36603.699813,A,Normal value
+ITA,Italy,2015,37322.253577,A,Normal value
+ITA,Italy,2016,40412.022384,A,Normal value
+ITA,Italy,2017,42065.358536,A,Normal value
+ITA,Italy,2018,43502.748705,A,Normal value
+ITA,Italy,2019,46563.996613,A,Normal value
+ITA,Italy,2020,44328.309515,A,Normal value
+ITA,Italy,2021,49721.691767,A,Normal value
+ITA,Italy,2022,57266.504962,A,Normal value
+ITA,Italy,2023,60321.992447,A,Normal value
+ITA,Italy,2024,62530.325651,A,Normal value
+ITA,Italy,2025,62966.627065,P,Provisional value
+JPN,Japan,1996,25476.69419,A,Normal value
+JPN,Japan,1997,26096.334773,A,Normal value
+JPN,Japan,1998,25817.342687,A,Normal value
+JPN,Japan,1999,26022.801535,A,Normal value
+JPN,Japan,2000,27676.428229,A,Normal value
+JPN,Japan,2001,28314.859815,A,Normal value
+JPN,Japan,2002,29046.049542,A,Normal value
+JPN,Japan,2003,29747.50281,A,Normal value
+JPN,Japan,2004,31129.94642,A,Normal value
+JPN,Japan,2005,32465.315997,A,Normal value
+JPN,Japan,2006,33958.413601,A,Normal value
+JPN,Japan,2007,35349.929425,A,Normal value
+JPN,Japan,2008,35637.617064,A,Normal value
+JPN,Japan,2009,33847.164833,A,Normal value
+JPN,Japan,2010,35661.791806,A,Normal value
+JPN,Japan,2011,36483.013143,A,Normal value
+JPN,Japan,2012,37985.057868,A,Normal value
+JPN,Japan,2013,39865.050092,A,Normal value
+JPN,Japan,2014,40284.78567,A,Normal value
+JPN,Japan,2015,41737.490353,A,Normal value
+JPN,Japan,2016,41473.603703,A,Normal value
+JPN,Japan,2017,42364.55965,A,Normal value
+JPN,Japan,2018,43111.147587,A,Normal value
+JPN,Japan,2019,43770.491798,A,Normal value
+JPN,Japan,2020,43599.732706,A,Normal value
+JPN,Japan,2021,46065.286917,A,Normal value
+JPN,Japan,2022,49316.115916,A,Normal value
+JPN,Japan,2023,52796.051769,A,Normal value
+JPN,Japan,2024,54232.108624,A,Normal value
+JPN,Japan,2025,55479.332903,E,Estimated value
+KOR,Korea,1996,15163.450516,A,Normal value
+KOR,Korea,1997,16240.91595,A,Normal value
+KOR,Korea,1998,15499.981181,A,Normal value
+KOR,Korea,1999,17421.272205,A,Normal value
+KOR,Korea,2000,19236.954257,A,Normal value
+KOR,Korea,2001,20442.285063,A,Normal value
+KOR,Korea,2002,22173.365313,A,Normal value
+KOR,Korea,2003,22919.89965,A,Normal value
+KOR,Korea,2004,24657.929438,A,Normal value
+KOR,Korea,2005,26179.10362,A,Normal value
+KOR,Korea,2006,27972.553371,A,Normal value
+KOR,Korea,2007,30255.166055,A,Normal value
+KOR,Korea,2008,31210.873543,A,Normal value
+KOR,Korea,2009,30739.854371,A,Normal value
+KOR,Korea,2010,33120.426788,A,Normal value
+KOR,Korea,2011,33944.005129,A,Normal value
+KOR,Korea,2012,35061.450514,A,Normal value
+KOR,Korea,2013,35844.149337,A,Normal value
+KOR,Korea,2014,37031.923567,A,Normal value
+KOR,Korea,2015,39794.154766,A,Normal value
+KOR,Korea,2016,41672.467561,A,Normal value
+KOR,Korea,2017,43155.835282,A,Normal value
+KOR,Korea,2018,45511.131505,A,Normal value
+KOR,Korea,2019,46511.059739,A,Normal value
+KOR,Korea,2020,47881.712884,A,Normal value
+KOR,Korea,2021,51759.851509,A,Normal value
+KOR,Korea,2022,55613.679435,A,Normal value
+KOR,Korea,2023,57402.876515,A,Normal value
+KOR,Korea,2024,61226.849353,A,Normal value
+KOR,Korea,2025,63440.371727,P,Provisional value
+LTU,Lithuania,1996,6479.18755,A,Normal value
+LTU,Lithuania,1997,7166.806315,A,Normal value
+LTU,Lithuania,1998,7846.29383,A,Normal value
+LTU,Lithuania,1999,7918.402324,A,Normal value
+LTU,Lithuania,2000,8474.593896,A,Normal value
+LTU,Lithuania,2001,9399.334097,A,Normal value
+LTU,Lithuania,2002,10295.504195,A,Normal value
+LTU,Lithuania,2003,11659.867608,A,Normal value
+LTU,Lithuania,2004,12605.026757,A,Normal value
+LTU,Lithuania,2005,13951.33535,A,Normal value
+LTU,Lithuania,2006,15522.374208,A,Normal value
+LTU,Lithuania,2007,17968.627117,A,Normal value
+LTU,Lithuania,2008,19409.99501,A,Normal value
+LTU,Lithuania,2009,17054.640655,A,Normal value
+LTU,Lithuania,2010,18718.908816,A,Normal value
+LTU,Lithuania,2011,21557.654282,A,Normal value
+LTU,Lithuania,2012,23275.262086,A,Normal value
+LTU,Lithuania,2013,24889.86718,A,Normal value
+LTU,Lithuania,2014,26274.77053,A,Normal value
+LTU,Lithuania,2015,26948.569623,A,Normal value
+LTU,Lithuania,2016,28699.003383,A,Normal value
+LTU,Lithuania,2017,31305.033169,A,Normal value
+LTU,Lithuania,2018,36394.921953,A,Normal value
+LTU,Lithuania,2019,40855.982241,A,Normal value
+LTU,Lithuania,2020,42121.629884,A,Normal value
+LTU,Lithuania,2021,45909.82658,A,Normal value
+LTU,Lithuania,2022,49527.534894,A,Normal value
+LTU,Lithuania,2023,53586.804186,A,Normal value
+LTU,Lithuania,2024,56260.806962,A,Normal value
+LTU,Lithuania,2025,57406.995619,A,Normal value
+LUX,Luxembourg,1996,39699.527308,A,Normal value
+LUX,Luxembourg,1997,42447.221234,A,Normal value
+LUX,Luxembourg,1998,44218.550209,A,Normal value
+LUX,Luxembourg,1999,49744.96918,A,Normal value
+LUX,Luxembourg,2000,55050.906882,A,Normal value
+LUX,Luxembourg,2001,56093.014369,A,Normal value
+LUX,Luxembourg,2002,58513.393595,A,Normal value
+LUX,Luxembourg,2003,60108.074713,A,Normal value
+LUX,Luxembourg,2004,64626.905821,A,Normal value
+LUX,Luxembourg,2005,68707.781706,A,Normal value
+LUX,Luxembourg,2006,78813.141715,A,Normal value
+LUX,Luxembourg,2007,85000.92636,A,Normal value
+LUX,Luxembourg,2008,90863.784075,A,Normal value
+LUX,Luxembourg,2009,86842.659892,A,Normal value
+LUX,Luxembourg,2010,90231.931345,A,Normal value
+LUX,Luxembourg,2011,94278.922851,A,Normal value
+LUX,Luxembourg,2012,96535.745828,A,Normal value
+LUX,Luxembourg,2013,100561.366405,A,Normal value
+LUX,Luxembourg,2014,104917.945675,A,Normal value
+LUX,Luxembourg,2015,107898.304236,A,Normal value
+LUX,Luxembourg,2016,112955.470175,A,Normal value
+LUX,Luxembourg,2017,114862.528755,A,Normal value
+LUX,Luxembourg,2018,116474.621447,A,Normal value
+LUX,Luxembourg,2019,121073.781435,A,Normal value
+LUX,Luxembourg,2020,121926.324774,A,Normal value
+LUX,Luxembourg,2021,136543.605213,A,Normal value
+LUX,Luxembourg,2022,146431.76198,A,Normal value
+LUX,Luxembourg,2023,152293.261508,A,Normal value
+LUX,Luxembourg,2024,157809.485553,P,Provisional value
+LUX,Luxembourg,2025,159706.915664,P,Provisional value
+LVA,Latvia,1996,5688.975376,A,Normal value
+LVA,Latvia,1997,6364.696,A,Normal value
+LVA,Latvia,1998,6922.746952,A,Normal value
+LVA,Latvia,1999,7257.467392,A,Normal value
+LVA,Latvia,2000,7848.693931,A,Normal value
+LVA,Latvia,2001,8805.752026,A,Normal value
+LVA,Latvia,2002,9567.946862,A,Normal value
+LVA,Latvia,2003,10192.653944,A,Normal value
+LVA,Latvia,2004,11319.752429,A,Normal value
+LVA,Latvia,2005,12826.166561,A,Normal value
+LVA,Latvia,2006,14178.056827,A,Normal value
+LVA,Latvia,2007,16240.358189,A,Normal value
+LVA,Latvia,2008,17440.155268,A,Normal value
+LVA,Latvia,2009,15542.757727,A,Normal value
+LVA,Latvia,2010,16375.47549,A,Normal value
+LVA,Latvia,2011,17688.095161,A,Normal value
+LVA,Latvia,2012,19422.920563,A,Normal value
+LVA,Latvia,2013,20471.833185,A,Normal value
+LVA,Latvia,2014,21548.597233,A,Normal value
+LVA,Latvia,2015,22546.371754,A,Normal value
+LVA,Latvia,2016,24065.895822,A,Normal value
+LVA,Latvia,2017,25778.395091,A,Normal value
+LVA,Latvia,2018,29818.875534,A,Normal value
+LVA,Latvia,2019,32201.563802,A,Normal value
+LVA,Latvia,2020,32721.231854,A,Normal value
+LVA,Latvia,2021,36895.00274,A,Normal value
+LVA,Latvia,2022,40377.146959,A,Normal value
+LVA,Latvia,2023,42614.481726,A,Normal value
+LVA,Latvia,2024,44309.339412,A,Normal value
+LVA,Latvia,2025,46682.67516,A,Normal value
+MEX,Mexico,1996,9353.628625,E,Estimated value
+MEX,Mexico,1997,10060.54543,E,Estimated value
+MEX,Mexico,1998,10662.454752,E,Estimated value
+MEX,Mexico,1999,10975.181063,E,Estimated value
+MEX,Mexico,2000,11687.530078,E,Estimated value
+MEX,Mexico,2001,11753.993351,E,Estimated value
+MEX,Mexico,2002,11797.836379,E,Estimated value
+MEX,Mexico,2003,12120.638473,E,Estimated value
+MEX,Mexico,2004,12740.460574,E,Estimated value
+MEX,Mexico,2005,13375.687122,A,Normal value
+MEX,Mexico,2006,14663.955224,A,Normal value
+MEX,Mexico,2007,15163.743825,A,Normal value
+MEX,Mexico,2008,15830.820696,A,Normal value
+MEX,Mexico,2009,15348.154321,A,Normal value
+MEX,Mexico,2010,16087.668108,A,Normal value
+MEX,Mexico,2011,17502.379819,A,Normal value
+MEX,Mexico,2012,18287.362652,A,Normal value
+MEX,Mexico,2013,18481.030676,A,Normal value
+MEX,Mexico,2014,19153.918491,A,Normal value
+MEX,Mexico,2015,19395.333255,A,Normal value
+MEX,Mexico,2016,20410.424987,A,Normal value
+MEX,Mexico,2017,20756.351265,A,Normal value
+MEX,Mexico,2018,21131.365562,A,Normal value
+MEX,Mexico,2019,21098.97701,A,Normal value
+MEX,Mexico,2020,19417.788954,A,Normal value
+MEX,Mexico,2021,20787.951121,A,Normal value
+MEX,Mexico,2022,23141.074029,A,Normal value
+MEX,Mexico,2023,25270.521794,P,Provisional value
+MEX,Mexico,2024,25986.255978,P,Provisional value
+MEX,Mexico,2025,26092.47707,E,Estimated value
+NLD,Netherlands,1996,24564.894941,A,Normal value
+NLD,Netherlands,1997,26061.033068,A,Normal value
+NLD,Netherlands,1998,27749.203624,A,Normal value
+NLD,Netherlands,1999,29316.413114,A,Normal value
+NLD,Netherlands,2000,31893.686152,A,Normal value
+NLD,Netherlands,2001,33259.825002,A,Normal value
+NLD,Netherlands,2002,34568.306846,A,Normal value
+NLD,Netherlands,2003,34287.036685,A,Normal value
+NLD,Netherlands,2004,35960.227474,A,Normal value
+NLD,Netherlands,2005,37778.175906,A,Normal value
+NLD,Netherlands,2006,41208.323426,A,Normal value
+NLD,Netherlands,2007,44202.597716,A,Normal value
+NLD,Netherlands,2008,46713.179,A,Normal value
+NLD,Netherlands,2009,44960.23569,A,Normal value
+NLD,Netherlands,2010,45302.347175,A,Normal value
+NLD,Netherlands,2011,47004.345499,A,Normal value
+NLD,Netherlands,2012,47653.204285,A,Normal value
+NLD,Netherlands,2013,49623.330638,A,Normal value
+NLD,Netherlands,2014,49751.324397,A,Normal value
+NLD,Netherlands,2015,50956.451344,A,Normal value
+NLD,Netherlands,2016,53163.284899,A,Normal value
+NLD,Netherlands,2017,56038.531947,A,Normal value
+NLD,Netherlands,2018,58818.011031,A,Normal value
+NLD,Netherlands,2019,62344.802006,A,Normal value
+NLD,Netherlands,2020,62594.830591,A,Normal value
+NLD,Netherlands,2021,68573.754723,A,Normal value
+NLD,Netherlands,2022,78630.300762,A,Normal value
+NLD,Netherlands,2023,80392.102341,A,Normal value
+NLD,Netherlands,2024,84737.972778,P,Provisional value
+NLD,Netherlands,2025,86656.216895,P,Provisional value
+NOR,Norway,1996,26649.101119,A,Normal value
+NOR,Norway,1997,28372.939452,A,Normal value
+NOR,Norway,1998,27970.220459,A,Normal value
+NOR,Norway,1999,30369.970313,A,Normal value
+NOR,Norway,2000,36813.568451,A,Normal value
+NOR,Norway,2001,37686.605008,A,Normal value
+NOR,Norway,2002,37949.788135,A,Normal value
+NOR,Norway,2003,38646.045968,A,Normal value
+NOR,Norway,2004,42729.803493,A,Normal value
+NOR,Norway,2005,48192.531649,A,Normal value
+NOR,Norway,2006,54801.60883,A,Normal value
+NOR,Norway,2007,56902.525614,A,Normal value
+NOR,Norway,2008,63029.206869,A,Normal value
+NOR,Norway,2009,56747.097347,A,Normal value
+NOR,Norway,2010,59442.441376,A,Normal value
+NOR,Norway,2011,63894.912549,A,Normal value
+NOR,Norway,2012,67347.07177,A,Normal value
+NOR,Norway,2013,69181.161078,A,Normal value
+NOR,Norway,2014,68198.732748,A,Normal value
+NOR,Norway,2015,62678.527984,A,Normal value
+NOR,Norway,2016,61232.852344,A,Normal value
+NOR,Norway,2017,66828.372646,A,Normal value
+NOR,Norway,2018,72616.957033,A,Normal value
+NOR,Norway,2019,73628.639413,A,Normal value
+NOR,Norway,2020,69785.450242,A,Normal value
+NOR,Norway,2021,92211.230958,A,Normal value
+NOR,Norway,2022,129917.060525,A,Normal value
+NOR,Norway,2023,107760.191206,A,Normal value
+NOR,Norway,2024,105662.319293,A,Normal value
+NOR,Norway,2025,104078.357127,A,Normal value
+NZL,New Zealand,1996,18317.071225,A,Normal value
+NZL,New Zealand,1997,19045.307378,A,Normal value
+NZL,New Zealand,1998,19288.403385,A,Normal value
+NZL,New Zealand,1999,20537.414244,A,Normal value
+NZL,New Zealand,2000,21457.502218,A,Normal value
+NZL,New Zealand,2001,22401.407165,A,Normal value
+NZL,New Zealand,2002,23180.407929,A,Normal value
+NZL,New Zealand,2003,23891.10889,A,Normal value
+NZL,New Zealand,2004,25039.217361,A,Normal value
+NZL,New Zealand,2005,25590.441556,A,Normal value
+NZL,New Zealand,2006,27652.229909,A,Normal value
+NZL,New Zealand,2007,29251.732888,A,Normal value
+NZL,New Zealand,2008,29817.097495,A,Normal value
+NZL,New Zealand,2009,30637.219769,A,Normal value
+NZL,New Zealand,2010,31218.343524,A,Normal value
+NZL,New Zealand,2011,32670.737598,A,Normal value
+NZL,New Zealand,2012,32973.366509,A,Normal value
+NZL,New Zealand,2013,36091.841189,A,Normal value
+NZL,New Zealand,2014,37107.105841,A,Normal value
+NZL,New Zealand,2015,37264.455775,A,Normal value
+NZL,New Zealand,2016,39726.945129,A,Normal value
+NZL,New Zealand,2017,41995.787917,A,Normal value
+NZL,New Zealand,2018,42310.333757,A,Normal value
+NZL,New Zealand,2019,45012.488916,A,Normal value
+NZL,New Zealand,2020,45533.658782,A,Normal value
+NZL,New Zealand,2021,48202.087583,A,Normal value
+NZL,New Zealand,2022,53833.067313,A,Normal value
+NZL,New Zealand,2023,54617.775911,A,Normal value
+NZL,New Zealand,2024,55691.878727,P,Provisional value
+NZL,New Zealand,2025,57261.106929,E,Estimated value
+POL,Poland,1996,8383.085952,A,Normal value
+POL,Poland,1997,9050.871101,A,Normal value
+POL,Poland,1998,9615.084445,A,Normal value
+POL,Poland,1999,10183.490717,A,Normal value
+POL,Poland,2000,10721.956286,A,Normal value
+POL,Poland,2001,11174.490417,A,Normal value
+POL,Poland,2002,11840.6687,A,Normal value
+POL,Poland,2003,12331.931909,A,Normal value
+POL,Poland,2004,13413.750494,A,Normal value
+POL,Poland,2005,13937.067151,A,Normal value
+POL,Poland,2006,15208.463176,A,Normal value
+POL,Poland,2007,16835.266362,A,Normal value
+POL,Poland,2008,18377.124067,A,Normal value
+POL,Poland,2009,19299.264252,A,Normal value
+POL,Poland,2010,20991.127756,B,Time series break
+POL,Poland,2011,22815.837302,A,Normal value
+POL,Poland,2012,23730.66271,A,Normal value
+POL,Poland,2013,24439.399612,A,Normal value
+POL,Poland,2014,25463.477003,A,Normal value
+POL,Poland,2015,26991.529004,A,Normal value
+POL,Poland,2016,28369.630488,A,Normal value
+POL,Poland,2017,30180.215303,A,Normal value
+POL,Poland,2018,32360.863997,A,Normal value
+POL,Poland,2019,35898.762974,A,Normal value
+POL,Poland,2020,37438.457425,B,Time series break
+POL,Poland,2021,41069.401398,A,Normal value
+POL,Poland,2022,45592.041112,B,Time series break
+POL,Poland,2023,47258.26412,A,Normal value
+POL,Poland,2024,50162.415934,A,Normal value
+POL,Poland,2025,53200.257084,A,Normal value
+PRT,Portugal,1996,14922.008389,A,Normal value
+PRT,Portugal,1997,15789.482191,A,Normal value
+PRT,Portugal,1998,16688.046345,A,Normal value
+PRT,Portugal,1999,17718.151009,A,Normal value
+PRT,Portugal,2000,18883.102682,A,Normal value
+PRT,Portugal,2001,19528.594721,A,Normal value
+PRT,Portugal,2002,20356.66099,A,Normal value
+PRT,Portugal,2003,20849.585699,A,Normal value
+PRT,Portugal,2004,21475.564242,A,Normal value
+PRT,Portugal,2005,22725.286697,A,Normal value
+PRT,Portugal,2006,24677.296374,A,Normal value
+PRT,Portugal,2007,25738.014326,A,Normal value
+PRT,Portugal,2008,26665.829666,A,Normal value
+PRT,Portugal,2009,26471.907074,A,Normal value
+PRT,Portugal,2010,27292.06746,A,Normal value
+PRT,Portugal,2011,26760.221914,A,Normal value
+PRT,Portugal,2012,26434.55939,A,Normal value
+PRT,Portugal,2013,27921.48826,A,Normal value
+PRT,Portugal,2014,28713.307665,A,Normal value
+PRT,Portugal,2015,29540.258688,A,Normal value
+PRT,Portugal,2016,31494.521541,A,Normal value
+PRT,Portugal,2017,32843.839011,A,Normal value
+PRT,Portugal,2018,34725.227331,A,Normal value
+PRT,Portugal,2019,37616.202115,A,Normal value
+PRT,Portugal,2020,35662.771078,A,Normal value
+PRT,Portugal,2021,38487.267226,A,Normal value
+PRT,Portugal,2022,45100.728118,A,Normal value
+PRT,Portugal,2023,49800.381489,A,Normal value
+PRT,Portugal,2024,52760.594228,A,Normal value
+PRT,Portugal,2025,53456.384279,P,Provisional value
+SVK,Slovak Republic,1996,9499.07304,A,Normal value
+SVK,Slovak Republic,1997,10136.746758,A,Normal value
+SVK,Slovak Republic,1998,10665.780402,A,Normal value
+SVK,Slovak Republic,1999,10726.456752,A,Normal value
+SVK,Slovak Republic,2000,11344.767001,A,Normal value
+SVK,Slovak Republic,2001,12365.823685,B,Time series break
+SVK,Slovak Republic,2002,13287.467897,A,Normal value
+SVK,Slovak Republic,2003,14072.666427,A,Normal value
+SVK,Slovak Republic,2004,15137.471944,A,Normal value
+SVK,Slovak Republic,2005,16526.308269,A,Normal value
+SVK,Slovak Republic,2006,18843.08013,A,Normal value
+SVK,Slovak Republic,2007,21145.908679,A,Normal value
+SVK,Slovak Republic,2008,23597.312871,A,Normal value
+SVK,Slovak Republic,2009,22943.837337,A,Normal value
+SVK,Slovak Republic,2010,25201.516353,A,Normal value
+SVK,Slovak Republic,2011,26203.003452,B,Time series break
+SVK,Slovak Republic,2012,27029.454343,A,Normal value
+SVK,Slovak Republic,2013,28077.468286,A,Normal value
+SVK,Slovak Republic,2014,29108.581679,A,Normal value
+SVK,Slovak Republic,2015,30156.073348,A,Normal value
+SVK,Slovak Republic,2016,29867.939446,A,Normal value
+SVK,Slovak Republic,2017,30250.447061,A,Normal value
+SVK,Slovak Republic,2018,31453.73815,A,Normal value
+SVK,Slovak Republic,2019,33940.104361,A,Normal value
+SVK,Slovak Republic,2020,35388.280507,A,Normal value
+SVK,Slovak Republic,2021,38405.793335,B,Time series break
+SVK,Slovak Republic,2022,41388.117984,A,Normal value
+SVK,Slovak Republic,2023,45828.439932,A,Normal value
+SVK,Slovak Republic,2024,48189.858525,A,Normal value
+SVK,Slovak Republic,2025,49726.540592,A,Normal value
+SVN,Slovenia,1996,14275.516275,A,Normal value
+SVN,Slovenia,1997,15254.03517,A,Normal value
+SVN,Slovenia,1998,15987.652004,A,Normal value
+SVN,Slovenia,1999,17001.002723,A,Normal value
+SVN,Slovenia,2000,17887.367002,A,Normal value
+SVN,Slovenia,2001,18764.485952,A,Normal value
+SVN,Slovenia,2002,19999.265793,A,Normal value
+SVN,Slovenia,2003,20909.853117,A,Normal value
+SVN,Slovenia,2004,22584.844416,A,Normal value
+SVN,Slovenia,2005,23678.358919,A,Normal value
+SVN,Slovenia,2006,25558.568581,A,Normal value
+SVN,Slovenia,2007,27457.925697,A,Normal value
+SVN,Slovenia,2008,29451.362317,B,Time series break
+SVN,Slovenia,2009,27202.074838,A,Normal value
+SVN,Slovenia,2010,27576.22243,A,Normal value
+SVN,Slovenia,2011,28715.673819,A,Normal value
+SVN,Slovenia,2012,28792.167923,A,Normal value
+SVN,Slovenia,2013,29639.918271,A,Normal value
+SVN,Slovenia,2014,30574.654323,A,Normal value
+SVN,Slovenia,2015,31339.762298,A,Normal value
+SVN,Slovenia,2016,33581.830353,A,Normal value
+SVN,Slovenia,2017,36189.974505,A,Normal value
+SVN,Slovenia,2018,38656.349114,A,Normal value
+SVN,Slovenia,2019,42360.50795,A,Normal value
+SVN,Slovenia,2020,41759.657287,A,Normal value
+SVN,Slovenia,2021,45930.296258,A,Normal value
+SVN,Slovenia,2022,52407.030531,A,Normal value
+SVN,Slovenia,2023,56208.874028,A,Normal value
+SVN,Slovenia,2024,57635.917751,A,Normal value
+SVN,Slovenia,2025,59788.409227,A,Normal value
+SWE,Sweden,1996,23948.142561,A,Normal value
+SWE,Sweden,1997,24814.690668,A,Normal value
+SWE,Sweden,1998,25894.579971,A,Normal value
+SWE,Sweden,1999,27497.393471,A,Normal value
+SWE,Sweden,2000,29638.924158,A,Normal value
+SWE,Sweden,2001,29943.192415,A,Normal value
+SWE,Sweden,2002,30980.881294,A,Normal value
+SWE,Sweden,2003,31789.075554,A,Normal value
+SWE,Sweden,2004,33804.81695,A,Normal value
+SWE,Sweden,2005,34208.914617,A,Normal value
+SWE,Sweden,2006,37660.109595,A,Normal value
+SWE,Sweden,2007,40821.942458,A,Normal value
+SWE,Sweden,2008,41913.489431,A,Normal value
+SWE,Sweden,2009,40102.527574,A,Normal value
+SWE,Sweden,2010,41956.291951,A,Normal value
+SWE,Sweden,2011,44334.246331,A,Normal value
+SWE,Sweden,2012,45216.868117,A,Normal value
+SWE,Sweden,2013,46104.879291,A,Normal value
+SWE,Sweden,2014,46836.782787,A,Normal value
+SWE,Sweden,2015,48762.744179,A,Normal value
+SWE,Sweden,2016,50215.031704,A,Normal value
+SWE,Sweden,2017,51386.592307,A,Normal value
+SWE,Sweden,2018,52962.188337,A,Normal value
+SWE,Sweden,2019,56881.050434,A,Normal value
+SWE,Sweden,2020,57396.259715,A,Normal value
+SWE,Sweden,2021,62190.857743,A,Normal value
+SWE,Sweden,2022,66263.391463,A,Normal value
+SWE,Sweden,2023,68052.463005,A,Normal value
+SWE,Sweden,2024,71381.448249,A,Normal value
+SWE,Sweden,2025,72816.145253,A,Normal value
+TUR,Türkiye,1996,10844.74023,A,Normal value
+TUR,Türkiye,1997,11748.632339,A,Normal value
+TUR,Türkiye,1998,8940.341942,A,Normal value
+TUR,Türkiye,1999,8634.631625,A,Normal value
+TUR,Türkiye,2000,9491.689267,A,Normal value
+TUR,Türkiye,2001,9164.260726,A,Normal value
+TUR,Türkiye,2002,9299.571295,A,Normal value
+TUR,Türkiye,2003,9622.37302,A,Normal value
+TUR,Türkiye,2004,10918.98767,A,Normal value
+TUR,Türkiye,2005,11957.577163,A,Normal value
+TUR,Türkiye,2006,13704.985738,A,Normal value
+TUR,Türkiye,2007,14951.685097,A,Normal value
+TUR,Türkiye,2008,16141.697581,A,Normal value
+TUR,Türkiye,2009,15551.642025,A,Normal value
+TUR,Türkiye,2010,17468.207009,A,Normal value
+TUR,Türkiye,2011,19717.249247,A,Normal value
+TUR,Türkiye,2012,20739.268812,A,Normal value
+TUR,Türkiye,2013,22440.091672,A,Normal value
+TUR,Türkiye,2014,23922.270243,A,Normal value
+TUR,Türkiye,2015,25247.735559,A,Normal value
+TUR,Türkiye,2016,25860.15106,A,Normal value
+TUR,Türkiye,2017,27289.769955,A,Normal value
+TUR,Türkiye,2018,27442.270247,A,Normal value
+TUR,Türkiye,2019,27795.689271,A,Normal value
+TUR,Türkiye,2020,28003.06167,A,Normal value
+TUR,Türkiye,2021,30758.261963,A,Normal value
+TUR,Türkiye,2022,38275.633214,A,Normal value
+TUR,Türkiye,2023,41572.48312,A,Normal value
+TUR,Türkiye,2024,43625.913923,A,Normal value
+TUR,Türkiye,2025,44106.121507,A,Normal value
+USA,United States,1996,29932.157767,A,Normal value
+USA,United States,1997,31424.438925,A,Normal value
+USA,United States,1998,32817.981996,A,Normal value
+USA,United States,1999,34479.794364,A,Normal value
+USA,United States,2000,36299.662179,A,Normal value
+USA,United States,2001,37100.259855,A,Normal value
+USA,United States,2002,37954.255361,A,Normal value
+USA,United States,2003,39419.885806,A,Normal value
+USA,United States,2004,41659.613397,A,Normal value
+USA,United States,2005,44052.400557,A,Normal value
+USA,United States,2006,46234.163576,A,Normal value
+USA,United States,2007,47976.184512,A,Normal value
+USA,United States,2008,48498.453811,A,Normal value
+USA,United States,2009,47122.976733,A,Normal value
+USA,United States,2010,48570.346571,A,Normal value
+USA,United States,2011,49951.892299,A,Normal value
+USA,United States,2012,51644.919129,A,Normal value
+USA,United States,2013,53234.733183,A,Normal value
+USA,United States,2014,55094.20052,A,Normal value
+USA,United States,2015,56796.977767,A,Normal value
+USA,United States,2016,57930.913353,A,Normal value
+USA,United States,2017,60001.581167,A,Normal value
+USA,United States,2018,62825.006014,A,Normal value
+USA,United States,2019,65171.438574,A,Normal value
+USA,United States,2020,64414.422123,A,Normal value
+USA,United States,2021,71354.679507,A,Normal value
+USA,United States,2022,77926.16719,A,Normal value
+USA,United States,2023,82505.457048,A,Normal value
+USA,United States,2024,86146.556109,A,Normal value
+USA,United States,2025,89997.484968,E,Estimated value
