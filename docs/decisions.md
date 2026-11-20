@@ -31,6 +31,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-018](#d-018--one-clean-klowf-woman--wave-panel-saved-as-parquet) | One clean KLoWF woman × wave panel, saved as Parquet | Accepted | 2026-11-15 |
 | [D-019](#d-019--children-ever-born-from-the-birth-history-extended-with-births-reported-each-wave) | Children ever born from the birth history, extended with births reported each wave | Accepted | 2026-11-15 |
 | [D-020](#d-020--family-type-and-household-size-follow-the-klowf-household-member-definition) | Family type and household size follow the KLoWF household-member definition | Accepted | 2026-11-15 |
+| [D-021](#d-021--clean-oecd-gdp-table-long-status-per-value-one-extrapolated-gap) | Clean OECD GDP table: long, status per value, one extrapolated gap | Accepted | 2026-11-18 |
 
 ---
 
@@ -213,6 +214,17 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** A household member lives there or temporarily apart (`H01LT02C*`/`D*` = 1 or 2), as in `HH01HZ`. Family type is derived from the members' relationship to the head (`HH01RHC*`, `HH01RHD*`), in this order: one person, extended family (any relative other than spouse and children), couple with children, couple only, single parent, other; non-relatives are ignored. Spousal arrangement: lives with spouse or apart (`P10LA01`), separated, no spouse.
 - **Consequences:** Family type describes the woman's household seen from its head, so an adult daughter living with her widowed mother is in a "single parent" household. `household_coresident` keeps the count of members living there now.
 - **Source:** `src/wmp/klowf.py` (`family_type`, `spousal_arrangement`), `docs/datasets/klowf_overview.md` (section 10).
+
+---
+
+## D-021 — Clean OECD GDP table: long, status per value, one extrapolated gap
+
+- **Date:** 2026-11-18
+- **Status:** Accepted
+- **Context:** The GDP per capita download (USD, current prices, current PPPs) has 44 columns, of which 40 are empty or constant, and lacks one country-year (Costa Rica 2025, the last year of the series).
+- **Decision:** Keep the fertility-table layout (`country_code`, `country`, `year`, `gdp_per_capita_usd_ppp`, `status_code`, `status_label`), keep every value including P/E/B flags, and fill Costa Rica 2025 by linear extrapolation of the 2023–2024 change, marked with the project-specific status `I` (*Imputed (linear extrapolation)*).
+- **Consequences:** The table is complete (38 countries × 30 years). Analyses that must avoid imputed data filter out `status_code == "I"`.
+- **Source:** `notebooks/06_oecd_gdp_cleaning.ipynb`, `data/processed/oecd/oecd_gdp_per_capita_1996_2025.csv`.
 
 ---
 
