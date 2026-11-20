@@ -27,11 +27,12 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-014](#d-014--define-panel-exits-as-transitions-and-classify-them-with-the-next-household-roster) | Define panel exits as transitions and classify them with the next household roster | Accepted | 2026-11-11 |
 | [D-015](#d-015--figures-in-one-svg-folder-per-notebook-committed-to-git) | Figures in one SVG folder per notebook, committed to git | Accepted | 2026-11-12 |
 | [D-016](#d-016--use-the-stata-version-of-the-klowf-job-history) | Use the STATA version of the KLoWF job history | Accepted | 2026-11-11 |
-| [D-017](#d-017--clean-oecd-education-table-wide-no-imputation-status-per-value) | Clean OECD education table: wide, no imputation, status per value | Accepted | 2026-11-15 |
+| [D-017](#d-017--clean-oecd-education-table-wide-no-imputation-status-per-value) | Clean OECD education table: wide, no imputation, status per value | Superseded by D-022 | 2026-11-15 |
 | [D-018](#d-018--one-clean-klowf-woman--wave-panel-saved-as-parquet) | One clean KLoWF woman × wave panel, saved as Parquet | Accepted | 2026-11-15 |
 | [D-019](#d-019--children-ever-born-from-the-birth-history-extended-with-births-reported-each-wave) | Children ever born from the birth history, extended with births reported each wave | Accepted | 2026-11-15 |
 | [D-020](#d-020--family-type-and-household-size-follow-the-klowf-household-member-definition) | Family type and household size follow the KLoWF household-member definition | Accepted | 2026-11-15 |
 | [D-021](#d-021--clean-oecd-gdp-table-long-status-per-value-one-extrapolated-gap) | Clean OECD GDP table: long, status per value, one extrapolated gap | Accepted | 2026-11-18 |
+| [D-022](#d-022--clean-oecd-education-table-tertiary-share-by-age-group) | Clean OECD education table: tertiary share by age group | Accepted | 2026-11-20 |
 
 ---
 
@@ -182,7 +183,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 ## D-017 — Clean OECD education table: wide, no imputation, status per value
 
 - **Date:** 2026-11-15
-- **Status:** Accepted
+- **Status:** Superseded by D-022
 - **Context:** The OECD female educational attainment file is SDMX long format with 502 gaps out of 3,510 cells, a status flag that does not always match the gaps, about a third of the values flagged as series breaks, and the OECD aggregate mixed with the countries.
 - **Decision:** One row per country-year for the 38 member countries (aggregate removed), one column per education level, and one `<level>_status` column (`normal`, `break`, `other_category`, `missing`, `confidential`, `no_row`). Gaps stay NaN: no interpolation and no value derived from the other levels. Japan 2025 upper secondary, which already adds up to 100 with tertiary, is flagged `other_category`.
 - **Consequences:** `data/processed/oecd/oecd_female_education_attainment_1996_2025.csv` holds every published value unchanged. Analyses filter by the status columns (e.g. exclude `break` years for trends), and any imputation is an explicit, separate decision.
@@ -225,6 +226,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** Keep the fertility-table layout (`country_code`, `country`, `year`, `gdp_per_capita_usd_ppp`, `status_code`, `status_label`), keep every value including P/E/B flags, and fill Costa Rica 2025 by linear extrapolation of the 2023–2024 change, marked with the project-specific status `I` (*Imputed (linear extrapolation)*).
 - **Consequences:** The table is complete (38 countries × 30 years). Analyses that must avoid imputed data filter out `status_code == "I"`.
 - **Source:** `notebooks/06_oecd_gdp_cleaning.ipynb`, `data/processed/oecd/oecd_gdp_per_capita_1996_2025.csv`.
+
+## D-022 — Clean OECD education table: tertiary share by age group
+
+- **Date:** 2026-11-20
+- **Status:** Accepted
+- **Context:** Replaces [D-017](#d-017--clean-oecd-education-table-wide-no-imputation-status-per-value). The new download of `05_tertiary_attainment_oecd.csv` has only the tertiary level, for women aged 25–34 and 25–64, no OECD aggregate and empty label columns. Its 25–64 values are identical to the earlier download.
+- **Decision:** One row per country-year (38 × 30) with `country_code`, `country`, `year`, `tertiary_25_34`, `tertiary_25_64` and one `<column>_status` each (same statuses as D-017, without the Japan 2025 rule). Country names come from `wmp.countries.OECD_COUNTRIES` (the OECD's own labels). Gaps stay NaN: no interpolation, and no age group is derived from the other.
+- **Consequences:** The clean table loses the two lower education levels and gains the 25–34 share, which describes women of childbearing age; the analysis chooses which age group to use. Key columns now match the other OECD clean tables (`country_code` + `year`). Other notebooks can reuse `wmp.countries` for downloads without labels.
+- **Source:** `notebooks/03_oecd_female_education_cleaning.ipynb`, `docs/datasets/oecd_female_education_rate_overview.md`.
 
 ---
 

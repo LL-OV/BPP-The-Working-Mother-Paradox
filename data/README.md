@@ -124,9 +124,11 @@ number into two datasets. `_chart` marks a single-chart CSV export of a Family D
     (plus 2 in 2016 and 2 in 2025). The break is linked to the change to ISCED 2011, but the flags
     are on the years before it, not "from 2012".
   - 134 empty values (`OBS_STATUS=O`, missing).
-  - Only the tertiary level. The processed file
-    `processed/oecd/oecd_female_education_attainment_1996_2025.csv` was built from the earlier
-    download, which had other attainment levels too.
+  - Only the tertiary level (the earlier download also had the two lower levels). The 25–64 values
+    are identical to the earlier download.
+  - The label columns are empty: country names come from `src/wmp/countries.py`.
+  - Clean table: `processed/oecd/oecd_female_education_attainment_1996_2025.csv`, one column per age
+    group (`notebooks/03_oecd_female_education_cleaning.ipynb`, D-022).
 
 ### `06b_family_spending_socx_oecd.csv` — public family spending (SOCX)
 - **Source / dataset**: `OECD.ELS.SPD:DSD_SOCX_AGG@DF_SOCX_AGG(1.0)`
