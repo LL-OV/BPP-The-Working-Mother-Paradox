@@ -20,3 +20,6 @@ data/processed/klowf/*
 __pycache__/
 *.egg-info/
 .ipynb_checkpoints/
+
+data/raw/check_report.txt
+scripts/check_raw.py
