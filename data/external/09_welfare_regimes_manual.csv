@@ -1,0 +1,39 @@
+iso3,country,welfare_regime,ambiguous,note
+DNK,Denmark,Social-democratic,no,Esping-Andersen (1990)
+FIN,Finland,Social-democratic,no,Esping-Andersen (1990)
+ISL,Iceland,Social-democratic,no,Not in Esping-Andersen (1990); usually grouped with Nordic countries
+NOR,Norway,Social-democratic,no,Esping-Andersen (1990)
+SWE,Sweden,Social-democratic,no,Esping-Andersen (1990)
+AUT,Austria,Conservative,no,Esping-Andersen (1990)
+BEL,Belgium,Conservative,no,Esping-Andersen (1990)
+FRA,France,Conservative,no,Esping-Andersen (1990)
+DEU,Germany,Conservative,no,Esping-Andersen (1990)
+LUX,Luxembourg,Conservative,no,Usually grouped as conservative; not in Esping-Andersen (1990)
+NLD,Netherlands,Conservative,yes,Hybrid: classification varies across studies - check before using
+CHE,Switzerland,Conservative,yes,Hybrid: classification varies across studies - check before using
+AUS,Australia,Liberal,no,Esping-Andersen (1990)
+CAN,Canada,Liberal,no,Esping-Andersen (1990)
+IRL,Ireland,Liberal,yes,Hybrid: classification varies across studies - check before using
+NZL,New Zealand,Liberal,no,Esping-Andersen (1990)
+GBR,United Kingdom,Liberal,no,Esping-Andersen (1990)
+USA,United States,Liberal,no,Esping-Andersen (1990)
+GRC,Greece,Southern European,no,Ferrera (1996)
+ITA,Italy,Southern European,no,Ferrera (1996); conservative in Esping-Andersen (1990)
+PRT,Portugal,Southern European,no,Ferrera (1996)
+ESP,Spain,Southern European,no,Ferrera (1996)
+JPN,Japan,East Asian,no,Holliday (2000) productivist welfare; Esping-Andersen called it a hybrid
+KOR,Korea,East Asian,no,Holliday (2000) productivist welfare
+CZE,Czechia,Post-socialist,no,Fenger (2007)
+EST,Estonia,Post-socialist,no,Fenger (2007)
+HUN,Hungary,Post-socialist,no,Fenger (2007)
+LVA,Latvia,Post-socialist,no,Fenger (2007)
+LTU,Lithuania,Post-socialist,no,Fenger (2007)
+POL,Poland,Post-socialist,no,Fenger (2007)
+SVK,Slovakia,Post-socialist,no,Fenger (2007)
+SVN,Slovenia,Post-socialist,yes,Fenger (2007); often closer to conservative
+CHL,Chile,Latin American,yes,No single standard classification - cite the source you use
+COL,Colombia,Latin American,yes,No single standard classification - cite the source you use
+CRI,Costa Rica,Latin American,yes,No single standard classification - cite the source you use
+MEX,Mexico,Latin American,yes,No single standard classification - cite the source you use
+ISR,Israel,Other / hybrid,yes,Not covered by the main typologies
+TUR,Türkiye,Other / hybrid,yes,Sometimes grouped as Southern European
