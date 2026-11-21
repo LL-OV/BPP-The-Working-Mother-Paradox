@@ -236,6 +236,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Consequences:** The clean table loses the two lower education levels and gains the 25–34 share, which describes women of childbearing age; the analysis chooses which age group to use. Key columns now match the other OECD clean tables (`country_code` + `year`). Other notebooks can reuse `wmp.countries` for downloads without labels.
 - **Source:** `notebooks/03_oecd_female_education_cleaning.ipynb`, `docs/datasets/oecd_female_education_rate_overview.md`.
 
+## D-023 — Weekly hours: one raw file for the 37-country and the USA downloads
+
+- **Date:** 2026-11-21
+- **Status:** Accepted
+- **Context:** Weekly hours (`03b`) came as two downloads of the same dataflow (`DF_AVG_USL_WK_WKD`) with the same 40 columns: 37 countries with `WORKER_STATUS=_T`, and the USA alone with `ICSE93_1` (employees), because the USA has no `_T` series. The team wants one file per dataset in `data/raw/oecd/`.
+- **Decision:** Exception to the "raw files are untouched downloads" rule: the USA rows are appended unchanged (byte for byte, sorted by sex and year) to `03b_weekly_hours_oecd.csv`, and `03b_weekly_hours_usa_employees_oecd.csv` is deleted. `03a` (annual actual hours) is a different measure and stays a separate file.
+- **Consequences:** `03b` covers 38/38 countries in one file; the USA rows are told apart by `WORKER_STATUS` and must be labelled "employees". The two original downloads remain in the git history. No other raw file is combined: gaps (e.g. Colombia's fertility) are filled from the World Bank in the cleaning phase.
+- **Source:** commit `6ae58cc`, `data/README.md`.
+
 ---
 
 ## Template

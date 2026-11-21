@@ -14,8 +14,8 @@ Items marked `[x]` are done. File details are in [`README.md`](README.md).
 ## Per dataset
 - [ ] **Fertility**: take Colombia from the World Bank (`raw/worldbank/01_fertility_worldbank.csv`,
       skip 4 header lines, keep only `Country Code == "COL"`; no 2025).
-- [ ] **Weekly hours (3b)**: mark the USA data as "employees" (`WORKER_STATUS=ICSE93_1`) when
-      appending it to the 37-country total-employment file.
+- [ ] **Weekly hours (3b)**: the USA rows are already in `03b_weekly_hours_oecd.csv` (D-023); mark
+      them as "employees" using `WORKER_STATUS` (`ICSE93_1`, vs `_T` for the other 37 countries).
 - [ ] **Gender wage gap**: decide what to do with the gaps (interpolate, or accept fewer
       observations); seven countries have only 6 years.
 - [x] **Education**: split the two age groups (`Y25T34`, `Y25T64`) into separate columns, and decide

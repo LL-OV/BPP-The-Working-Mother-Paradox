@@ -27,9 +27,12 @@ number into two datasets. `_chart` marks a single-chart CSV export of a Family D
 - *URL*: the API query documented in the project's dataset list. Where the file does not match
   that query exactly, the entry says so. The exact query actually used was not recorded.
 - *Downloaded*: date of the local file.
-- All OECD SDMX files are `format=csvfilewithlabels`, but the label columns are **empty** in
-  every file except `03b_weekly_hours_usa_employees_oecd.csv` (headers read `REF_AREA,,MEASURE,,…`;
-  pandas names them `Unnamed: N`). `02_female_lfp_oecd.csv` has no label columns at all. Use the codes.
+- All OECD SDMX files are `format=csvfilewithlabels`, but the label columns are **empty** (headers
+  read `REF_AREA,,MEASURE,,…`; pandas names them `Unnamed: N`). The only labels are on the 60 USA
+  rows of `03b_weekly_hours_oecd.csv`. `02_female_lfp_oecd.csv` has no label columns at all. Use the codes.
+- Gaps in the OECD files are filled from the World Bank (`raw/worldbank/`) in the cleaning phase,
+  never in the raw files.
+- `raw/oecd/README.md` gives a short overview of the folder.
 
 ---
 
@@ -73,29 +76,30 @@ number into two datasets. `_chart` marks a single-chart CSV export of a Family D
   - The OECD says these data are for trends over time, **not for comparing levels between countries**.
   - Not split by sex.
   - One empty value: COL 2025.
+  - Not the same measure as `03b` (actual hours per year vs usual hours per week): they cannot be
+    converted into each other, so `03a` is kept as an independent dataset. Use it for changes within
+    each country over time; use `03b` to compare countries.
 
 ### `03b_weekly_hours_oecd.csv` — average usual weekly hours, by sex, 25–54
 - **Source / dataset**: `OECD.ELS.SAE:DSD_HW@DF_AVG_USL_WK_WKD(1.0)`
-- **Filters**: `SEX=F+M`, `AGE=Y25T54`, `LABOUR_FORCE_STATUS=EMP`, `HOURS_TYPE=USUAL`, `WORKER_STATUS=_T`, `WORK_TIME_ARNGMNT=_T`, `JOB_COVERAGE=MAIN`
+- **Filters**: `SEX=F+M`, `AGE=Y25T54`, `LABOUR_FORCE_STATUS=EMP`, `HOURS_TYPE=USUAL`, `WORK_TIME_ARNGMNT=_T`, `JOB_COVERAGE=MAIN`;
+  `WORKER_STATUS=_T` (all workers) for 37 countries and `WORKER_STATUS=ICSE93_1` (employees) for the USA
 - **Unit**: hours per week per person (`H_WK_PS`), main job
-- **Countries / period**: 37/38 (no USA), 1996–2025
-- **Downloaded**: 2026-11-20
-- **URL**: `https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_USL_WK_WKD,/AUS+AUT+BEL+CAN+CHL+COL+CRI+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+ISL+IRL+ISR+ITA+JPN+KOR+LVA+LTU+LUX+MEX+NLD+NZL+NOR+POL+PRT+SVK+SVN+ESP+SWE+CHE+TUR+GBR+USA...F+M.Y25T54...._T._T...?startPeriod=1996&endPeriod=2025&format=csvfilewithlabels`
+- **Countries / period**: 38/38, 1996–2025 (2,096 rows: 2,036 for the 37 countries, 60 for the USA)
+- **Downloaded**: 2026-11-20, as two queries combined into this file (D-023):
+  - 37 countries, all workers: `https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_USL_WK_WKD,/AUS+AUT+BEL+CAN+CHL+COL+CRI+CZE+DNK+EST+FIN+FRA+DEU+GRC+HUN+ISL+IRL+ISR+ITA+JPN+KOR+LVA+LTU+LUX+MEX+NLD+NZL+NOR+POL+PRT+SVK+SVN+ESP+SWE+CHE+TUR+GBR+USA...F+M.Y25T54...._T._T...?startPeriod=1996&endPeriod=2025&format=csvfilewithlabels`
+  - USA, employees (re-downloaded with `AGE=Y25T54` only; the first download also had `AGE=_T`): `https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_USL_WK_WKD,/USA...F+M.Y25T54....ICSE93_1._T...?startPeriod=1996&endPeriod=2025&format=csvfilewithlabels`
+- **Combined file**: the rows of the first download unchanged, then the 60 USA rows, sorted by sex
+  and year. The header is the first download's (empty label columns); the USA rows keep their labels.
+  The two original files are in the git history (before commit `6ae58cc`).
 - **Known issues**
   - Two rows per country-year (F and M).
-  - The USA has no `WORKER_STATUS=_T` series: it is in the file below, with employees only.
+  - The USA has no `WORKER_STATUS=_T` series, so its rows are employees only (`ICSE93_1`).
+    Employees ≠ total employment (excludes the self-employed): label the USA as "employees", and
+    tell its rows apart by `WORKER_STATUS`.
   - Korea and Japan have no employees series (found when downloading; not re-checked here), so the
     USA cannot be compared with them on the same definition.
   - The OECD marks this dataflow as "non-production".
-
-### `03b_weekly_hours_usa_employees_oecd.csv` — same as above, USA, employees
-- **Source / dataset**: `OECD.ELS.SAE:DSD_HW@DF_AVG_USL_WK_WKD(1.0)`
-- **Filters**: `REF_AREA=USA`, `SEX=F+M`, `AGE=Y25T54`, `WORKER_STATUS=ICSE93_1` (employees), `WORK_TIME_ARNGMNT=_T`
-- **Unit**: hours per week per person (`H_WK_PS`), main job
-- **Countries / period**: USA only, 1996–2025 (60 rows)
-- **Downloaded**: 2026-11-20 (re-downloaded with `AGE=Y25T54` only; the first download also had `AGE=_T`)
-- **URL**: `https://sdmx.oecd.org/public/rest/data/OECD.ELS.SAE,DSD_HW@DF_AVG_USL_WK_WKD,/USA...F+M.Y25T54....ICSE93_1._T...?startPeriod=1996&endPeriod=2025&format=csvfilewithlabels`
-- **Known issues**: employees ≠ total employment (excludes the self-employed). Label it as "employees".
 
 ### `04_gender_wage_gap_oecd.csv` — gender wage gap
 - **Source / dataset**: `OECD.ELS.SAE:DSD_EARNINGS@GENDER_WAGE_GAP(1.1)`
@@ -145,6 +149,24 @@ number into two datasets. `_chart` marks a single-chart CSV export of a Family D
   - Very few values after 2021: 13 countries in 2022, 5 in 2023 (38 every year up to 2021).
   - 98 empty values.
 
+### `07_trends_in_leave_entitlements_around_childbirth.csv` — leave entitlements around childbirth
+- **Source / dataset**: OECD Family Database, PF2.5. **Not an SDMX file**: it is a CSV export of the
+  `Time-Series` sheet of `family_database/07a_leave_trends_family_database.xlsx` (checked: same
+  2,166 rows and the same values).
+- **Format**: `;`-separated, `,` as the decimal mark, UTF-8 with BOM, `..` for missing values.
+  Line 1 has the 18 variable codes (e.g. `Maternity_paid`, `Total_paid`, `Patleave`), line 2 their
+  descriptions, lines 3–7 are empty, line 8 is a `Country;Year;Figure;…` header, data start on line 9.
+- **Unit**: weeks
+- **Countries / period**: 38/38 (country names, not ISO codes), 1970–2026, one row per country-year
+- **Added**: 2026-11-21 (commit `175a843`)
+- **Known issues**
+  - 11,141 cells are `..` (not applicable or missing).
+  - Trim to 1996–2025.
+- **Use**: for now, this file is the source for leave entitlements; the `family_database/` files are
+  not used. If more detail is needed, the Family Database has it: `07a` (the full workbook),
+  `07b` (parental leave systems, latest year only) and `13` (use of childbirth leave).
+  `notebooks/06_leave_entitlements_data_cleaning.ipynb` still reads the `07a` workbook (same values).
+
 ### `08_gdp_per_capita_oecd.csv` — GDP per capita
 - **Source / dataset**: `OECD.SDD.NAD:DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_HCPC(2.0)`
 - **Filters**: `FREQ=A`, `TRANSACTION=B1GQ_POP`, `UNIT_MEASURE=USD_PPP_PS`, `PRICE_BASE=V`
@@ -183,7 +205,7 @@ All workbooks: `https://webfs.oecd.org/Els-com/Family_Database/<original name>.x
 | File | Indicator | Original name | Downloaded | Time-series sheets (country × year) |
 |---|---|---|---|---|
 | `06a_childcare_spending_family_database.xlsx` | PF3.1 public spending on ECEC, % of GDP | `PF3_1_Public_spending_on_childcare_and_early_education` | 2026-11-20 | `Time-series` (1980–…) |
-| `07a_leave_trends_family_database.xlsx` | PF2.5 leave entitlements around childbirth | `PF2_5_Trends_in_leave_entitlements_around_childbirth` | 2026-11-08 | `Time-Series` (used by notebook 06) |
+| `07a_leave_trends_family_database.xlsx` | PF2.5 leave entitlements around childbirth | `PF2_5_Trends_in_leave_entitlements_around_childbirth` | 2026-11-08 | `Time-Series` (used by notebook 06; CSV copy in `raw/oecd/07_…csv`, the source in use) |
 | `07b_leave_systems_family_database.xlsx` | PF2.1 parental leave systems (incl. full-rate equivalent weeks) | `PF2_1_Parental_leave_systems` | 2026-11-20 | **none**: tables and charts for the latest year only |
 | `10_maternal_employment_family_database.xlsx` | LMF1.2 maternal employment rates | `LMF_1_2_Maternal_Employment` | 2026-11-20 | `MER-PT-FT-15-64`, `MER-Child-Age-15-64`, `MER-Child-Num-15-64`, `MER-Education-15-64`, `MER-Leave-Status-15-64`, and the same five for `25-54` (1998–…, several rows per country) |
 | `11_childcare_enrolment_family_database.xlsx` | PF3.2 enrolment in ECEC | `PF3_2_Enrolment_childcare_preschool` | 2026-11-20 | `Enrolment_0-2-year-olds`, `Enrolment_3-5-year-olds` (2005–…) |
