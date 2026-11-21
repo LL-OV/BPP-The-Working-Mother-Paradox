@@ -1,997 +1,1103 @@
-country_code,country,year,fertility_rate,status_code,status_label
-AUS,Australia,1996,1.805,A,Normal value
-AUS,Australia,1997,1.788,A,Normal value
-AUS,Australia,1998,1.773,A,Normal value
-AUS,Australia,1999,1.767,A,Normal value
-AUS,Australia,2000,1.769,A,Normal value
-AUS,Australia,2001,1.743,A,Normal value
-AUS,Australia,2002,1.771,A,Normal value
-AUS,Australia,2003,1.765,A,Normal value
-AUS,Australia,2004,1.782,A,Normal value
-AUS,Australia,2005,1.846,A,Normal value
-AUS,Australia,2006,1.875,A,Normal value
-AUS,Australia,2007,1.994,A,Normal value
-AUS,Australia,2008,2.023,A,Normal value
-AUS,Australia,2009,1.97,A,Normal value
-AUS,Australia,2010,1.954,A,Normal value
-AUS,Australia,2011,1.917,A,Normal value
-AUS,Australia,2012,1.929,A,Normal value
-AUS,Australia,2013,1.881,A,Normal value
-AUS,Australia,2014,1.795,A,Normal value
-AUS,Australia,2015,1.796,A,Normal value
-AUS,Australia,2016,1.792,A,Normal value
-AUS,Australia,2017,1.743,A,Normal value
-AUS,Australia,2018,1.745,A,Normal value
-AUS,Australia,2019,1.666,A,Normal value
-AUS,Australia,2020,1.593,A,Normal value
-AUS,Australia,2021,1.696,A,Normal value
-AUS,Australia,2022,1.631,A,Normal value
-AUS,Australia,2023,1.499,A,Normal value
-AUT,Austria,1996,1.45,A,Normal value
-AUT,Austria,1997,1.39,A,Normal value
-AUT,Austria,1998,1.37,A,Normal value
-AUT,Austria,1999,1.34,A,Normal value
-AUT,Austria,2000,1.36,A,Normal value
-AUT,Austria,2001,1.33,A,Normal value
-AUT,Austria,2002,1.39,A,Normal value
-AUT,Austria,2003,1.38,A,Normal value
-AUT,Austria,2004,1.42,A,Normal value
-AUT,Austria,2005,1.41,A,Normal value
-AUT,Austria,2006,1.41,A,Normal value
-AUT,Austria,2007,1.38,A,Normal value
-AUT,Austria,2008,1.42,A,Normal value
-AUT,Austria,2009,1.39,A,Normal value
-AUT,Austria,2010,1.44,A,Normal value
-AUT,Austria,2011,1.43,A,Normal value
-AUT,Austria,2012,1.44,A,Normal value
-AUT,Austria,2013,1.44,A,Normal value
-AUT,Austria,2014,1.46,A,Normal value
-AUT,Austria,2015,1.49,A,Normal value
-AUT,Austria,2016,1.53,A,Normal value
-AUT,Austria,2017,1.52,A,Normal value
-AUT,Austria,2018,1.48,A,Normal value
-AUT,Austria,2019,1.47,A,Normal value
-AUT,Austria,2020,1.44,A,Normal value
-AUT,Austria,2021,1.48,A,Normal value
-AUT,Austria,2022,1.42,A,Normal value
-AUT,Austria,2023,1.32,A,Normal value
-AUT,Austria,2024,1.32,A,Normal value
-BEL,Belgium,1996,1.59,A,Normal value
-BEL,Belgium,1997,1.6,A,Normal value
-BEL,Belgium,1998,1.6,A,Normal value
-BEL,Belgium,1999,1.62,A,Normal value
-BEL,Belgium,2000,1.67,A,Normal value
-BEL,Belgium,2001,1.67,A,Normal value
-BEL,Belgium,2002,1.65,A,Normal value
-BEL,Belgium,2003,1.66,A,Normal value
-BEL,Belgium,2004,1.72,A,Normal value
-BEL,Belgium,2005,1.76,A,Normal value
-BEL,Belgium,2006,1.8,A,Normal value
-BEL,Belgium,2007,1.82,A,Normal value
-BEL,Belgium,2008,1.85,A,Normal value
-BEL,Belgium,2009,1.84,A,Normal value
-BEL,Belgium,2010,1.86,A,Normal value
-BEL,Belgium,2013,1.76,A,Normal value
-BEL,Belgium,2014,1.74,A,Normal value
-BEL,Belgium,2015,1.7,A,Normal value
-BEL,Belgium,2016,1.69,A,Normal value
-BEL,Belgium,2017,1.65,A,Normal value
-BEL,Belgium,2018,1.62,A,Normal value
-BEL,Belgium,2019,1.61,A,Normal value
-BEL,Belgium,2020,1.56,A,Normal value
-BEL,Belgium,2021,1.6,A,Normal value
-BEL,Belgium,2022,1.53,A,Normal value
-BEL,Belgium,2023,1.48,A,Normal value
-BEL,Belgium,2024,1.45,A,Normal value
-CAN,Canada,1996,1.63,A,Normal value
-CAN,Canada,1997,1.57,A,Normal value
-CAN,Canada,1998,1.56,A,Normal value
-CAN,Canada,1999,1.55,A,Normal value
-CAN,Canada,2000,1.51,A,Normal value
-CAN,Canada,2001,1.54,A,Normal value
-CAN,Canada,2002,1.52,A,Normal value
-CAN,Canada,2003,1.55,A,Normal value
-CAN,Canada,2004,1.56,A,Normal value
-CAN,Canada,2005,1.58,A,Normal value
-CAN,Canada,2006,1.63,A,Normal value
-CAN,Canada,2007,1.67,A,Normal value
-CAN,Canada,2008,1.7,A,Normal value
-CAN,Canada,2009,1.69,A,Normal value
-CAN,Canada,2010,1.65,A,Normal value
-CAN,Canada,2011,1.63,A,Normal value
-CAN,Canada,2012,1.63,A,Normal value
-CAN,Canada,2013,1.61,A,Normal value
-CAN,Canada,2014,1.61,A,Normal value
-CAN,Canada,2015,1.6,A,Normal value
-CAN,Canada,2016,1.59,A,Normal value
-CAN,Canada,2017,1.55,A,Normal value
-CAN,Canada,2018,1.51,A,Normal value
-CAN,Canada,2019,1.47,A,Normal value
-CAN,Canada,2020,1.41,A,Normal value
-CAN,Canada,2021,1.43,A,Normal value
-CHE,Switzerland,1996,1.5,A,Normal value
-CHE,Switzerland,1997,1.48,A,Normal value
-CHE,Switzerland,1998,1.47,A,Normal value
-CHE,Switzerland,1999,1.48,A,Normal value
-CHE,Switzerland,2000,1.5,A,Normal value
-CHE,Switzerland,2001,1.38,A,Normal value
-CHE,Switzerland,2002,1.39,A,Normal value
-CHE,Switzerland,2003,1.39,A,Normal value
-CHE,Switzerland,2004,1.42,A,Normal value
-CHE,Switzerland,2005,1.42,A,Normal value
-CHE,Switzerland,2006,1.44,A,Normal value
-CHE,Switzerland,2007,1.46,A,Normal value
-CHE,Switzerland,2008,1.48,A,Normal value
-CHE,Switzerland,2009,1.5,A,Normal value
-CHE,Switzerland,2010,1.52,A,Normal value
-CHE,Switzerland,2011,1.52,A,Normal value
-CHE,Switzerland,2012,1.52,A,Normal value
-CHE,Switzerland,2013,1.52,A,Normal value
-CHE,Switzerland,2014,1.54,A,Normal value
-CHE,Switzerland,2015,1.54,A,Normal value
-CHE,Switzerland,2016,1.55,A,Normal value
-CHE,Switzerland,2017,1.53,A,Normal value
-CHE,Switzerland,2018,1.52,A,Normal value
-CHE,Switzerland,2019,1.49,A,Normal value
-CHE,Switzerland,2020,1.47,A,Normal value
-CHE,Switzerland,2021,1.53,A,Normal value
-CHE,Switzerland,2022,1.4,A,Normal value
-CHE,Switzerland,2023,1.34,A,Normal value
-CHE,Switzerland,2024,1.29,A,Normal value
-CHL,Chile,2020,1.3,E,Estimated value
-CHL,Chile,2024,1.12,A,Normal value
-CRI,Costa Rica,2000,2.41671666796451,A,Normal value
-CRI,Costa Rica,2001,2.30866022891049,A,Normal value
-CRI,Costa Rica,2002,2.10538684845987,A,Normal value
-CRI,Costa Rica,2003,2.11722561681313,A,Normal value
-CRI,Costa Rica,2004,2.0558229003739,A,Normal value
-CRI,Costa Rica,2005,1.99261112160497,A,Normal value
-CRI,Costa Rica,2006,1.94265419524335,A,Normal value
-CRI,Costa Rica,2007,1.95620571635467,A,Normal value
-CRI,Costa Rica,2008,1.97863494088161,A,Normal value
-CRI,Costa Rica,2009,1.94818292733002,A,Normal value
-CRI,Costa Rica,2010,1.81551389392829,A,Normal value
-CRI,Costa Rica,2011,1.85856852751832,A,Normal value
-CRI,Costa Rica,2012,1.84024886169153,A,Normal value
-CRI,Costa Rica,2013,1.756116411917,A,Normal value
-CRI,Costa Rica,2014,1.86473914095751,A,Normal value
-CRI,Costa Rica,2015,1.75734444511311,A,Normal value
-CRI,Costa Rica,2016,1.70563821251992,A,Normal value
-CRI,Costa Rica,2017,1.67132059024697,A,Normal value
-CRI,Costa Rica,2018,1.6609885715193,A,Normal value
-CRI,Costa Rica,2019,1.55680422542604,A,Normal value
-CRI,Costa Rica,2020,1.40614659736081,A,Normal value
-CRI,Costa Rica,2021,1.31,A,Normal value
-CRI,Costa Rica,2022,1.29,A,Normal value
-CRI,Costa Rica,2023,1.19,A,Normal value
-CRI,Costa Rica,2024,1.2,A,Normal value
-CZE,Czechia,1996,1.18,A,Normal value
-CZE,Czechia,1997,1.17,A,Normal value
-CZE,Czechia,1998,1.16,A,Normal value
-CZE,Czechia,1999,1.13,A,Normal value
-CZE,Czechia,2000,1.15,A,Normal value
-CZE,Czechia,2001,1.15,A,Normal value
-CZE,Czechia,2002,1.17,A,Normal value
-CZE,Czechia,2003,1.18,A,Normal value
-CZE,Czechia,2004,1.23,A,Normal value
-CZE,Czechia,2005,1.29,A,Normal value
-CZE,Czechia,2006,1.34,A,Normal value
-CZE,Czechia,2007,1.45,A,Normal value
-CZE,Czechia,2008,1.51,A,Normal value
-CZE,Czechia,2009,1.51,A,Normal value
-CZE,Czechia,2010,1.51,A,Normal value
-CZE,Czechia,2011,1.43,A,Normal value
-CZE,Czechia,2012,1.45,A,Normal value
-CZE,Czechia,2013,1.46,A,Normal value
-CZE,Czechia,2014,1.53,A,Normal value
-CZE,Czechia,2015,1.57,A,Normal value
-CZE,Czechia,2016,1.63,A,Normal value
-CZE,Czechia,2017,1.69,A,Normal value
-CZE,Czechia,2018,1.71,A,Normal value
-CZE,Czechia,2019,1.71,A,Normal value
-CZE,Czechia,2020,1.75,B,Time series break
-CZE,Czechia,2021,1.83,A,Normal value
-CZE,Czechia,2022,1.64,A,Normal value
-CZE,Czechia,2023,1.45,A,Normal value
-CZE,Czechia,2024,1.36,A,Normal value
-DEU,Germany,2000,1.38,A,Normal value
-DEU,Germany,2001,1.35,A,Normal value
-DEU,Germany,2002,1.34,A,Normal value
-DEU,Germany,2003,1.34,A,Normal value
-DEU,Germany,2004,1.36,A,Normal value
-DEU,Germany,2005,1.34,A,Normal value
-DEU,Germany,2006,1.33,A,Normal value
-DEU,Germany,2007,1.37,A,Normal value
-DEU,Germany,2008,1.38,A,Normal value
-DEU,Germany,2009,1.36,A,Normal value
-DEU,Germany,2010,1.39,A,Normal value
-DEU,Germany,2011,1.36,A,Normal value
-DEU,Germany,2012,1.41,A,Normal value
-DEU,Germany,2013,1.42,A,Normal value
-DEU,Germany,2014,1.48,A,Normal value
-DEU,Germany,2015,1.5,A,Normal value
-DEU,Germany,2016,1.6,A,Normal value
-DEU,Germany,2017,1.58,A,Normal value
-DEU,Germany,2018,1.57,A,Normal value
-DEU,Germany,2019,1.55,A,Normal value
-DEU,Germany,2020,1.54,A,Normal value
-DEU,Germany,2021,1.58,A,Normal value
-DEU,Germany,2022,1.46,A,Normal value
-DEU,Germany,2023,1.39,B,Time series break
-DEU,Germany,2024,1.36,A,Normal value
-DNK,Denmark,1996,1.75,A,Normal value
-DNK,Denmark,1997,1.75,A,Normal value
-DNK,Denmark,1998,1.72,A,Normal value
-DNK,Denmark,1999,1.73,A,Normal value
-DNK,Denmark,2000,1.77,A,Normal value
-DNK,Denmark,2001,1.74,A,Normal value
-DNK,Denmark,2002,1.72,A,Normal value
-DNK,Denmark,2003,1.76,A,Normal value
-DNK,Denmark,2004,1.78,A,Normal value
-DNK,Denmark,2005,1.8,A,Normal value
-DNK,Denmark,2006,1.85,A,Normal value
-DNK,Denmark,2007,1.84,A,Normal value
-DNK,Denmark,2008,1.89,A,Normal value
-DNK,Denmark,2009,1.84,A,Normal value
-DNK,Denmark,2010,1.87,A,Normal value
-DNK,Denmark,2011,1.75,A,Normal value
-DNK,Denmark,2012,1.73,A,Normal value
-DNK,Denmark,2013,1.66,A,Normal value
-DNK,Denmark,2014,1.68,A,Normal value
-DNK,Denmark,2015,1.7,A,Normal value
-DNK,Denmark,2016,1.78,A,Normal value
-DNK,Denmark,2017,1.75,A,Normal value
-DNK,Denmark,2018,1.73,A,Normal value
-DNK,Denmark,2019,1.7,A,Normal value
-DNK,Denmark,2020,1.68,A,Normal value
-DNK,Denmark,2021,1.73,A,Normal value
-DNK,Denmark,2022,1.56,A,Normal value
-DNK,Denmark,2023,1.5,A,Normal value
-DNK,Denmark,2024,1.47,A,Normal value
-ESP,Spain,1996,1.14,A,Normal value
-ESP,Spain,1997,1.15,A,Normal value
-ESP,Spain,1998,1.13,A,Normal value
-ESP,Spain,1999,1.17,A,Normal value
-ESP,Spain,2000,1.22,A,Normal value
-ESP,Spain,2001,1.23,A,Normal value
-ESP,Spain,2002,1.25,A,Normal value
-ESP,Spain,2003,1.3,A,Normal value
-ESP,Spain,2004,1.31,A,Normal value
-ESP,Spain,2005,1.33,A,Normal value
-ESP,Spain,2006,1.36,A,Normal value
-ESP,Spain,2007,1.38,A,Normal value
-ESP,Spain,2008,1.45,A,Normal value
-ESP,Spain,2009,1.38,A,Normal value
-ESP,Spain,2010,1.37,A,Normal value
-ESP,Spain,2011,1.34,A,Normal value
-ESP,Spain,2012,1.32,A,Normal value
-ESP,Spain,2013,1.28,A,Normal value
-ESP,Spain,2014,1.32,A,Normal value
-ESP,Spain,2015,1.33,A,Normal value
-ESP,Spain,2016,1.33,A,Normal value
-ESP,Spain,2017,1.3,A,Normal value
-ESP,Spain,2018,1.25,A,Normal value
-ESP,Spain,2019,1.23,A,Normal value
-ESP,Spain,2020,1.18,A,Normal value
-ESP,Spain,2021,1.18,A,Normal value
-ESP,Spain,2022,1.15,A,Normal value
-ESP,Spain,2023,1.11,A,Normal value
-ESP,Spain,2024,1.1,A,Normal value
-EST,Estonia,1996,1.37,A,Normal value
-EST,Estonia,1997,1.32,A,Normal value
-EST,Estonia,1998,1.28,A,Normal value
-EST,Estonia,1999,1.32,A,Normal value
-EST,Estonia,2000,1.36,A,Normal value
-EST,Estonia,2001,1.32,A,Normal value
-EST,Estonia,2002,1.36,A,Normal value
-EST,Estonia,2003,1.37,A,Normal value
-EST,Estonia,2004,1.47,A,Normal value
-EST,Estonia,2005,1.52,A,Normal value
-EST,Estonia,2006,1.58,A,Normal value
-EST,Estonia,2007,1.69,A,Normal value
-EST,Estonia,2008,1.72,A,Normal value
-EST,Estonia,2009,1.7,A,Normal value
-EST,Estonia,2010,1.72,A,Normal value
-EST,Estonia,2011,1.61,A,Normal value
-EST,Estonia,2012,1.56,A,Normal value
-EST,Estonia,2013,1.53,A,Normal value
-EST,Estonia,2014,1.54,B,Time series break
-EST,Estonia,2015,1.58,A,Normal value
-EST,Estonia,2016,1.61,A,Normal value
-EST,Estonia,2017,1.6,A,Normal value
-EST,Estonia,2018,1.68,A,Normal value
-EST,Estonia,2019,1.67,A,Normal value
-EST,Estonia,2020,1.59,A,Normal value
-EST,Estonia,2021,1.61,A,Normal value
-EST,Estonia,2022,1.41,A,Normal value
-EST,Estonia,2023,1.31,A,Normal value
-EST,Estonia,2024,1.17,A,Normal value
-FIN,Finland,1996,1.78,A,Normal value
-FIN,Finland,1997,1.75,A,Normal value
-FIN,Finland,1998,1.7,A,Normal value
-FIN,Finland,1999,1.73,A,Normal value
-FIN,Finland,2000,1.73,A,Normal value
-FIN,Finland,2001,1.73,A,Normal value
-FIN,Finland,2002,1.72,A,Normal value
-FIN,Finland,2003,1.76,A,Normal value
-FIN,Finland,2004,1.8,A,Normal value
-FIN,Finland,2005,1.8,A,Normal value
-FIN,Finland,2006,1.84,A,Normal value
-FIN,Finland,2007,1.83,A,Normal value
-FIN,Finland,2008,1.85,A,Normal value
-FIN,Finland,2009,1.86,A,Normal value
-FIN,Finland,2010,1.87,A,Normal value
-FIN,Finland,2011,1.83,A,Normal value
-FIN,Finland,2012,1.8,A,Normal value
-FIN,Finland,2013,1.75,A,Normal value
-FIN,Finland,2014,1.71,A,Normal value
-FIN,Finland,2015,1.65,A,Normal value
-FIN,Finland,2016,1.57,A,Normal value
-FIN,Finland,2017,1.49,A,Normal value
-FIN,Finland,2018,1.41,A,Normal value
-FIN,Finland,2019,1.35,A,Normal value
-FIN,Finland,2020,1.37,A,Normal value
-FIN,Finland,2021,1.46,A,Normal value
-FIN,Finland,2022,1.32,A,Normal value
-FIN,Finland,2023,1.26,A,Normal value
-FIN,Finland,2024,1.26,A,Normal value
-FRA,France,1996,1.73,A,Normal value
-FRA,France,1997,1.73,A,Normal value
-FRA,France,1998,1.78,A,Normal value
-FRA,France,1999,1.81,A,Normal value
-FRA,France,2000,1.89,A,Normal value
-FRA,France,2001,1.9,A,Normal value
-FRA,France,2002,1.88,A,Normal value
-FRA,France,2003,1.89,A,Normal value
-FRA,France,2004,1.92,A,Normal value
-FRA,France,2005,1.94,A,Normal value
-FRA,France,2006,2.0,A,Normal value
-FRA,France,2007,1.98,A,Normal value
-FRA,France,2008,2.01,A,Normal value
-FRA,France,2009,2.0,A,Normal value
-FRA,France,2010,2.03,A,Normal value
-FRA,France,2011,2.01,A,Normal value
-FRA,France,2012,2.01,A,Normal value
-FRA,France,2013,1.99,A,Normal value
-FRA,France,2014,2.0,A,Normal value
-FRA,France,2015,1.96,A,Normal value
-FRA,France,2016,1.92,A,Normal value
-FRA,France,2017,1.89,A,Normal value
-FRA,France,2018,1.87,A,Normal value
-FRA,France,2019,1.86,A,Normal value
-FRA,France,2020,1.82,A,Normal value
-FRA,France,2021,1.82,A,Normal value
-FRA,France,2022,1.78,P,Provisional value
-FRA,France,2023,1.66,P,Provisional value
-FRA,France,2024,1.61,P,Provisional value
-GBR,United Kingdom,1996,1.48,A,Normal value
-GBR,United Kingdom,1997,1.48,A,Normal value
-GBR,United Kingdom,1998,1.48,A,Normal value
-GBR,United Kingdom,1999,1.48,A,Normal value
-GBR,United Kingdom,2000,1.48,A,Normal value
-GBR,United Kingdom,2001,1.48,A,Normal value
-GBR,United Kingdom,2002,1.48,A,Normal value
-GBR,United Kingdom,2003,1.48,A,Normal value
-GBR,United Kingdom,2004,1.48,A,Normal value
-GBR,United Kingdom,2005,1.48,A,Normal value
-GBR,United Kingdom,2006,1.48,A,Normal value
-GBR,United Kingdom,2007,1.48,A,Normal value
-GBR,United Kingdom,2008,1.48,A,Normal value
-GBR,United Kingdom,2009,1.48,A,Normal value
-GBR,United Kingdom,2010,1.48,A,Normal value
-GBR,United Kingdom,2011,1.48,A,Normal value
-GBR,United Kingdom,2012,1.48,A,Normal value
-GBR,United Kingdom,2013,1.83,A,Normal value
-GBR,United Kingdom,2014,1.82,A,Normal value
-GBR,United Kingdom,2015,1.81,A,Normal value
-GBR,United Kingdom,2016,1.79,A,Normal value
-GBR,United Kingdom,2017,1.74,A,Normal value
-GBR,United Kingdom,2018,1.68,A,Normal value
-GBR,United Kingdom,2019,1.48,A,Normal value
-GBR,United Kingdom,2020,1.48,A,Normal value
-GBR,United Kingdom,2021,1.48,A,Normal value
-GBR,United Kingdom,2022,1.48,A,Normal value
-GBR,United Kingdom,2023,1.48,A,Normal value
-GRC,Greece,1996,1.26,A,Normal value
-GRC,Greece,1997,1.27,A,Normal value
-GRC,Greece,1998,1.24,A,Normal value
-GRC,Greece,1999,1.23,A,Normal value
-GRC,Greece,2000,1.25,A,Normal value
-GRC,Greece,2001,1.25,A,Normal value
-GRC,Greece,2002,1.28,A,Normal value
-GRC,Greece,2003,1.29,A,Normal value
-GRC,Greece,2004,1.31,A,Normal value
-GRC,Greece,2005,1.34,A,Normal value
-GRC,Greece,2006,1.4,A,Normal value
-GRC,Greece,2007,1.41,A,Normal value
-GRC,Greece,2008,1.5,A,Normal value
-GRC,Greece,2009,1.5,A,Normal value
-GRC,Greece,2010,1.48,A,Normal value
-GRC,Greece,2011,1.4,A,Normal value
-GRC,Greece,2012,1.34,A,Normal value
-GRC,Greece,2013,1.3,A,Normal value
-GRC,Greece,2014,1.3,A,Normal value
-GRC,Greece,2015,1.33,A,Normal value
-GRC,Greece,2016,1.38,A,Normal value
-GRC,Greece,2017,1.35,A,Normal value
-GRC,Greece,2018,1.35,A,Normal value
-GRC,Greece,2019,1.33,A,Normal value
-GRC,Greece,2020,1.38,A,Normal value
-GRC,Greece,2021,1.42,B,Time series break
-GRC,Greece,2022,1.31,A,Normal value
-GRC,Greece,2023,1.25,A,Normal value
-GRC,Greece,2024,1.24,A,Normal value
-HUN,Hungary,1996,1.46,A,Normal value
-HUN,Hungary,1997,1.37,A,Normal value
-HUN,Hungary,1998,1.32,A,Normal value
-HUN,Hungary,1999,1.28,A,Normal value
-HUN,Hungary,2000,1.32,A,Normal value
-HUN,Hungary,2001,1.31,A,Normal value
-HUN,Hungary,2002,1.3,A,Normal value
-HUN,Hungary,2003,1.27,A,Normal value
-HUN,Hungary,2004,1.28,A,Normal value
-HUN,Hungary,2005,1.31,A,Normal value
-HUN,Hungary,2006,1.34,A,Normal value
-HUN,Hungary,2007,1.32,A,Normal value
-HUN,Hungary,2008,1.35,A,Normal value
-HUN,Hungary,2009,1.32,A,Normal value
-HUN,Hungary,2010,1.25,A,Normal value
-HUN,Hungary,2011,1.23,A,Normal value
-HUN,Hungary,2012,1.34,A,Normal value
-HUN,Hungary,2013,1.36,A,Normal value
-HUN,Hungary,2014,1.44,A,Normal value
-HUN,Hungary,2015,1.46,A,Normal value
-HUN,Hungary,2016,1.54,A,Normal value
-HUN,Hungary,2017,1.56,A,Normal value
-HUN,Hungary,2018,1.56,A,Normal value
-HUN,Hungary,2019,1.57,A,Normal value
-HUN,Hungary,2020,1.61,A,Normal value
-HUN,Hungary,2021,1.63,A,Normal value
-HUN,Hungary,2022,1.57,A,Normal value
-HUN,Hungary,2023,1.55,A,Normal value
-HUN,Hungary,2024,1.41,A,Normal value
-IRL,Ireland,1996,1.88,A,Normal value
-IRL,Ireland,1997,1.93,A,Normal value
-IRL,Ireland,1998,1.94,A,Normal value
-IRL,Ireland,1999,1.9,A,Normal value
-IRL,Ireland,2000,1.89,A,Normal value
-IRL,Ireland,2001,1.94,A,Normal value
-IRL,Ireland,2002,1.97,A,Normal value
-IRL,Ireland,2003,1.96,A,Normal value
-IRL,Ireland,2004,1.93,A,Normal value
-IRL,Ireland,2005,1.86,A,Normal value
-IRL,Ireland,2006,1.92,A,Normal value
-IRL,Ireland,2007,2.01,A,Normal value
-IRL,Ireland,2008,2.06,A,Normal value
-IRL,Ireland,2009,2.06,A,Normal value
-IRL,Ireland,2010,2.05,A,Normal value
-IRL,Ireland,2011,2.03,A,Normal value
-IRL,Ireland,2012,1.98,A,Normal value
-IRL,Ireland,2013,1.94,A,Normal value
-IRL,Ireland,2014,1.9,A,Normal value
-IRL,Ireland,2015,1.86,A,Normal value
-IRL,Ireland,2016,1.82,A,Normal value
-IRL,Ireland,2017,1.77,A,Normal value
-IRL,Ireland,2018,1.75,A,Normal value
-IRL,Ireland,2019,1.69,A,Normal value
-IRL,Ireland,2020,1.6,A,Normal value
-IRL,Ireland,2021,1.72,A,Normal value
-IRL,Ireland,2022,1.51,A,Normal value
-IRL,Ireland,2023,1.5,A,Normal value
-IRL,Ireland,2024,1.47,A,Normal value
-ISL,Iceland,1996,2.12,A,Normal value
-ISL,Iceland,1997,2.04,A,Normal value
-ISL,Iceland,1998,2.05,A,Normal value
-ISL,Iceland,1999,1.99,A,Normal value
-ISL,Iceland,2000,2.08,A,Normal value
-ISL,Iceland,2001,1.95,A,Normal value
-ISL,Iceland,2002,1.93,A,Normal value
-ISL,Iceland,2003,1.99,A,Normal value
-ISL,Iceland,2004,2.04,A,Normal value
-ISL,Iceland,2005,2.05,A,Normal value
-ISL,Iceland,2006,2.08,A,Normal value
-ISL,Iceland,2007,2.09,A,Normal value
-ISL,Iceland,2008,2.15,A,Normal value
-ISL,Iceland,2009,2.23,A,Normal value
-ISL,Iceland,2010,2.2,A,Normal value
-ISL,Iceland,2011,2.02,A,Normal value
-ISL,Iceland,2012,2.04,A,Normal value
-ISL,Iceland,2013,1.93,A,Normal value
-ISL,Iceland,2014,1.93,A,Normal value
-ISL,Iceland,2015,1.81,A,Normal value
-ISL,Iceland,2016,1.75,A,Normal value
-ISL,Iceland,2017,1.71,A,Normal value
-ISL,Iceland,2018,1.71,A,Normal value
-ISL,Iceland,2019,1.75,A,Normal value
-ISL,Iceland,2020,1.73,A,Normal value
-ISL,Iceland,2021,1.83,A,Normal value
-ISL,Iceland,2022,1.6,A,Normal value
-ISL,Iceland,2023,1.56,A,Normal value
-ISL,Iceland,2024,1.57,A,Normal value
-ISR,Israel,1996,2.86,A,Normal value
-ISR,Israel,1997,2.88,A,Normal value
-ISR,Israel,1998,2.92,A,Normal value
-ISR,Israel,1999,2.89,A,Normal value
-ISR,Israel,2000,2.92,A,Normal value
-ISR,Israel,2001,2.87,A,Normal value
-ISR,Israel,2002,2.88,A,Normal value
-ISR,Israel,2003,2.92,A,Normal value
-ISR,Israel,2004,2.85,A,Normal value
-ISR,Israel,2005,2.79,A,Normal value
-ISR,Israel,2006,2.83,A,Normal value
-ISR,Israel,2007,2.85,A,Normal value
-ISR,Israel,2008,2.9,A,Normal value
-ISR,Israel,2009,2.94,A,Normal value
-ISR,Israel,2010,3.03,A,Normal value
-ISR,Israel,2011,3.01,A,Normal value
-ISR,Israel,2012,3.05,A,Normal value
-ISR,Israel,2013,3.04,A,Normal value
-ISR,Israel,2014,3.08,A,Normal value
-ISR,Israel,2015,3.09,A,Normal value
-ISR,Israel,2016,3.11,A,Normal value
-ISR,Israel,2017,3.12,A,Normal value
-ISR,Israel,2018,3.1,A,Normal value
-ISR,Israel,2019,3.03,A,Normal value
-ISR,Israel,2020,2.94,A,Normal value
-ISR,Israel,2021,3.02,A,Normal value
-ISR,Israel,2022,2.94,A,Normal value
-ISR,Israel,2023,2.83,A,Normal value
-ITA,Italy,1996,1.2,A,Normal value
-ITA,Italy,1997,1.21,A,Normal value
-ITA,Italy,1998,1.21,A,Normal value
-ITA,Italy,1999,1.23,A,Normal value
-ITA,Italy,2000,1.26,A,Normal value
-ITA,Italy,2001,1.25,A,Normal value
-ITA,Italy,2002,1.27,A,Normal value
-ITA,Italy,2003,1.29,A,Normal value
-ITA,Italy,2004,1.34,A,Normal value
-ITA,Italy,2005,1.34,A,Normal value
-ITA,Italy,2006,1.37,A,Normal value
-ITA,Italy,2007,1.4,A,Normal value
-ITA,Italy,2008,1.45,A,Normal value
-ITA,Italy,2009,1.45,A,Normal value
-ITA,Italy,2010,1.46,A,Normal value
-ITA,Italy,2011,1.44,A,Normal value
-ITA,Italy,2012,1.43,A,Normal value
-ITA,Italy,2013,1.39,A,Normal value
-ITA,Italy,2014,1.38,A,Normal value
-ITA,Italy,2015,1.36,A,Normal value
-ITA,Italy,2016,1.35,A,Normal value
-ITA,Italy,2017,1.33,A,Normal value
-ITA,Italy,2018,1.3,B,Time series break
-ITA,Italy,2019,1.26,A,Normal value
-ITA,Italy,2020,1.24,A,Normal value
-ITA,Italy,2021,1.25,A,Normal value
-ITA,Italy,2022,1.24,A,Normal value
-ITA,Italy,2023,1.2,A,Normal value
-ITA,Italy,2024,1.18,A,Normal value
-JPN,Japan,2000,1.36,A,Normal value
-JPN,Japan,2001,1.33,A,Normal value
-JPN,Japan,2002,1.32,A,Normal value
-JPN,Japan,2003,1.29,A,Normal value
-JPN,Japan,2004,1.29,A,Normal value
-JPN,Japan,2005,1.26,A,Normal value
-JPN,Japan,2006,1.32,A,Normal value
-JPN,Japan,2007,1.34,A,Normal value
-JPN,Japan,2008,1.37,A,Normal value
-JPN,Japan,2009,1.37,A,Normal value
-JPN,Japan,2010,1.39,A,Normal value
-JPN,Japan,2011,1.39,A,Normal value
-JPN,Japan,2012,1.41,A,Normal value
-JPN,Japan,2013,1.43,A,Normal value
-JPN,Japan,2014,1.42,A,Normal value
-JPN,Japan,2015,1.45,A,Normal value
-JPN,Japan,2016,1.44,A,Normal value
-JPN,Japan,2017,1.43,A,Normal value
-JPN,Japan,2018,1.42,A,Normal value
-JPN,Japan,2019,1.36,A,Normal value
-JPN,Japan,2020,1.33,A,Normal value
-JPN,Japan,2021,1.3,A,Normal value
-JPN,Japan,2022,1.26,A,Normal value
-JPN,Japan,2023,1.2,A,Normal value
-JPN,Japan,2024,1.15,A,Normal value
-KOR,Korea,1997,1.537,A,Normal value
-KOR,Korea,1998,1.464,A,Normal value
-KOR,Korea,1999,1.425,A,Normal value
-KOR,Korea,2000,1.48,A,Normal value
-KOR,Korea,2001,1.309,A,Normal value
-KOR,Korea,2002,1.178,A,Normal value
-KOR,Korea,2003,1.191,A,Normal value
-KOR,Korea,2004,1.164,A,Normal value
-KOR,Korea,2005,1.085,A,Normal value
-KOR,Korea,2006,1.132,A,Normal value
-KOR,Korea,2007,1.259,A,Normal value
-KOR,Korea,2008,1.192,A,Normal value
-KOR,Korea,2009,1.149,A,Normal value
-KOR,Korea,2010,1.226,A,Normal value
-KOR,Korea,2011,1.244,A,Normal value
-KOR,Korea,2012,1.297,A,Normal value
-KOR,Korea,2013,1.187,A,Normal value
-KOR,Korea,2014,1.205,A,Normal value
-KOR,Korea,2015,1.239,A,Normal value
-KOR,Korea,2016,1.172,A,Normal value
-KOR,Korea,2017,1.052,A,Normal value
-KOR,Korea,2018,0.977,A,Normal value
-KOR,Korea,2019,0.918,A,Normal value
-KOR,Korea,2020,0.837,A,Normal value
-KOR,Korea,2021,0.808,A,Normal value
-KOR,Korea,2022,0.778,A,Normal value
-KOR,Korea,2023,0.721,A,Normal value
-KOR,Korea,2024,0.748,A,Normal value
-LTU,Lithuania,1996,1.49,A,Normal value
-LTU,Lithuania,1997,1.47,A,Normal value
-LTU,Lithuania,1998,1.46,A,Normal value
-LTU,Lithuania,1999,1.46,A,Normal value
-LTU,Lithuania,2000,1.39,A,Normal value
-LTU,Lithuania,2001,1.29,A,Normal value
-LTU,Lithuania,2002,1.23,A,Normal value
-LTU,Lithuania,2003,1.26,A,Normal value
-LTU,Lithuania,2004,1.27,A,Normal value
-LTU,Lithuania,2005,1.29,A,Normal value
-LTU,Lithuania,2006,1.33,A,Normal value
-LTU,Lithuania,2007,1.36,A,Normal value
-LTU,Lithuania,2008,1.45,A,Normal value
-LTU,Lithuania,2009,1.5,A,Normal value
-LTU,Lithuania,2010,1.5,A,Normal value
-LTU,Lithuania,2011,1.55,A,Normal value
-LTU,Lithuania,2012,1.6,A,Normal value
-LTU,Lithuania,2013,1.59,A,Normal value
-LTU,Lithuania,2014,1.57,A,Normal value
-LTU,Lithuania,2015,1.63,A,Normal value
-LTU,Lithuania,2016,1.63,A,Normal value
-LTU,Lithuania,2017,1.57,A,Normal value
-LTU,Lithuania,2018,1.53,A,Normal value
-LTU,Lithuania,2019,1.44,A,Normal value
-LTU,Lithuania,2020,1.36,A,Normal value
-LTU,Lithuania,2021,1.37,A,Normal value
-LTU,Lithuania,2022,1.28,A,Normal value
-LTU,Lithuania,2023,1.19,A,Normal value
-LTU,Lithuania,2024,1.11,A,Normal value
-LUX,Luxembourg,1996,1.77,A,Normal value
-LUX,Luxembourg,1997,1.71,A,Normal value
-LUX,Luxembourg,1998,1.68,A,Normal value
-LUX,Luxembourg,1999,1.74,A,Normal value
-LUX,Luxembourg,2000,1.76,A,Normal value
-LUX,Luxembourg,2001,1.66,A,Normal value
-LUX,Luxembourg,2002,1.63,A,Normal value
-LUX,Luxembourg,2003,1.62,A,Normal value
-LUX,Luxembourg,2004,1.66,A,Normal value
-LUX,Luxembourg,2005,1.63,A,Normal value
-LUX,Luxembourg,2006,1.65,A,Normal value
-LUX,Luxembourg,2007,1.61,A,Normal value
-LUX,Luxembourg,2008,1.61,A,Normal value
-LUX,Luxembourg,2009,1.59,A,Normal value
-LUX,Luxembourg,2010,1.63,A,Normal value
-LUX,Luxembourg,2011,1.52,A,Normal value
-LUX,Luxembourg,2012,1.57,A,Normal value
-LUX,Luxembourg,2013,1.55,A,Normal value
-LUX,Luxembourg,2014,1.5,A,Normal value
-LUX,Luxembourg,2015,1.47,A,Normal value
-LUX,Luxembourg,2016,1.42,A,Normal value
-LUX,Luxembourg,2017,1.4,A,Normal value
-LUX,Luxembourg,2018,1.39,A,Normal value
-LUX,Luxembourg,2019,1.34,A,Normal value
-LUX,Luxembourg,2020,1.37,A,Normal value
-LUX,Luxembourg,2021,1.39,A,Normal value
-LUX,Luxembourg,2022,1.32,A,Normal value
-LUX,Luxembourg,2023,1.26,A,Normal value
-LUX,Luxembourg,2024,1.26,A,Normal value
-LVA,Latvia,2000,1.25,A,Normal value
-LVA,Latvia,2001,1.22,A,Normal value
-LVA,Latvia,2002,1.26,A,Normal value
-LVA,Latvia,2003,1.32,A,Normal value
-LVA,Latvia,2004,1.29,A,Normal value
-LVA,Latvia,2005,1.39,A,Normal value
-LVA,Latvia,2006,1.46,A,Normal value
-LVA,Latvia,2007,1.54,A,Normal value
-LVA,Latvia,2008,1.58,A,Normal value
-LVA,Latvia,2009,1.46,A,Normal value
-LVA,Latvia,2010,1.36,A,Normal value
-LVA,Latvia,2011,1.33,A,Normal value
-LVA,Latvia,2012,1.44,A,Normal value
-LVA,Latvia,2013,1.53,A,Normal value
-LVA,Latvia,2014,1.65,A,Normal value
-LVA,Latvia,2015,1.71,A,Normal value
-LVA,Latvia,2016,1.74,A,Normal value
-LVA,Latvia,2017,1.7,A,Normal value
-LVA,Latvia,2018,1.61,A,Normal value
-LVA,Latvia,2019,1.61,A,Normal value
-LVA,Latvia,2020,1.55,A,Normal value
-LVA,Latvia,2021,1.57,A,Normal value
-LVA,Latvia,2022,1.46,A,Normal value
-LVA,Latvia,2023,1.34,A,Normal value
-LVA,Latvia,2024,1.23,A,Normal value
-MEX,Mexico,2000,2.932,E,Estimated value
-MEX,Mexico,2001,2.827,E,Estimated value
-MEX,Mexico,2002,2.752,E,Estimated value
-MEX,Mexico,2003,2.663,E,Estimated value
-MEX,Mexico,2004,2.624,E,Estimated value
-MEX,Mexico,2005,2.587,E,Estimated value
-MEX,Mexico,2006,2.511,E,Estimated value
-MEX,Mexico,2007,2.621,E,Estimated value
-MEX,Mexico,2008,2.582,E,Estimated value
-MEX,Mexico,2009,2.511,E,Estimated value
-MEX,Mexico,2010,2.555,E,Estimated value
-MEX,Mexico,2011,2.47,E,Estimated value
-MEX,Mexico,2012,2.4,E,Estimated value
-MEX,Mexico,2013,2.374,E,Estimated value
-MEX,Mexico,2014,2.34,E,Estimated value
-MEX,Mexico,2015,2.232,E,Estimated value
-MEX,Mexico,2016,2.172,E,Estimated value
-MEX,Mexico,2017,2.11,E,Estimated value
-MEX,Mexico,2018,2.059,E,Estimated value
-MEX,Mexico,2019,2.0,E,Estimated value
-MEX,Mexico,2020,1.541,E,Estimated value
-MEX,Mexico,2021,1.787,E,Estimated value
-NLD,Netherlands,1996,1.53,A,Normal value
-NLD,Netherlands,1997,1.56,A,Normal value
-NLD,Netherlands,1998,1.63,A,Normal value
-NLD,Netherlands,1999,1.65,A,Normal value
-NLD,Netherlands,2000,1.72,A,Normal value
-NLD,Netherlands,2001,1.71,A,Normal value
-NLD,Netherlands,2002,1.73,A,Normal value
-NLD,Netherlands,2003,1.75,A,Normal value
-NLD,Netherlands,2004,1.72,A,Normal value
-NLD,Netherlands,2005,1.71,A,Normal value
-NLD,Netherlands,2006,1.72,A,Normal value
-NLD,Netherlands,2007,1.72,A,Normal value
-NLD,Netherlands,2008,1.77,A,Normal value
-NLD,Netherlands,2009,1.79,A,Normal value
-NLD,Netherlands,2010,1.79,A,Normal value
-NLD,Netherlands,2011,1.76,A,Normal value
-NLD,Netherlands,2012,1.72,A,Normal value
-NLD,Netherlands,2013,1.67,A,Normal value
-NLD,Netherlands,2014,1.71,A,Normal value
-NLD,Netherlands,2015,1.66,A,Normal value
-NLD,Netherlands,2016,1.66,A,Normal value
-NLD,Netherlands,2017,1.62,A,Normal value
-NLD,Netherlands,2018,1.59,A,Normal value
-NLD,Netherlands,2019,1.57,A,Normal value
-NLD,Netherlands,2020,1.55,A,Normal value
-NLD,Netherlands,2021,1.63,A,Normal value
-NLD,Netherlands,2022,1.49,A,Normal value
-NLD,Netherlands,2023,1.43,A,Normal value
-NLD,Netherlands,2024,1.43,A,Normal value
-NOR,Norway,1996,1.89,A,Normal value
-NOR,Norway,1997,1.86,A,Normal value
-NOR,Norway,1998,1.81,A,Normal value
-NOR,Norway,1999,1.85,A,Normal value
-NOR,Norway,2000,1.85,A,Normal value
-NOR,Norway,2001,1.78,A,Normal value
-NOR,Norway,2002,1.75,A,Normal value
-NOR,Norway,2003,1.8,A,Normal value
-NOR,Norway,2004,1.83,A,Normal value
-NOR,Norway,2005,1.84,A,Normal value
-NOR,Norway,2006,1.9,A,Normal value
-NOR,Norway,2007,1.9,A,Normal value
-NOR,Norway,2008,1.96,A,Normal value
-NOR,Norway,2009,1.98,A,Normal value
-NOR,Norway,2010,1.95,A,Normal value
-NOR,Norway,2011,1.88,A,Normal value
-NOR,Norway,2012,1.85,A,Normal value
-NOR,Norway,2013,1.78,A,Normal value
-NOR,Norway,2014,1.75,A,Normal value
-NOR,Norway,2015,1.73,A,Normal value
-NOR,Norway,2016,1.71,A,Normal value
-NOR,Norway,2017,1.63,A,Normal value
-NOR,Norway,2018,1.57,A,Normal value
-NOR,Norway,2019,1.54,A,Normal value
-NOR,Norway,2020,1.48,A,Normal value
-NOR,Norway,2021,1.56,A,Normal value
-NOR,Norway,2022,1.42,A,Normal value
-NOR,Norway,2023,1.41,A,Normal value
-NOR,Norway,2024,1.45,A,Normal value
-NZL,New Zealand,1996,1.94115,A,Normal value
-NZL,New Zealand,1997,1.94486,A,Normal value
-NZL,New Zealand,1998,1.87843,A,Normal value
-NZL,New Zealand,1999,1.95386,A,Normal value
-NZL,New Zealand,2000,1.98,A,Normal value
-NZL,New Zealand,2001,1.97,A,Normal value
-NZL,New Zealand,2002,1.89,A,Normal value
-NZL,New Zealand,2003,1.93,A,Normal value
-NZL,New Zealand,2004,1.98,A,Normal value
-NZL,New Zealand,2005,1.97,A,Normal value
-NZL,New Zealand,2006,2.01,A,Normal value
-NZL,New Zealand,2007,2.18,A,Normal value
-NZL,New Zealand,2008,2.19,A,Normal value
-NZL,New Zealand,2009,2.13,A,Normal value
-NZL,New Zealand,2010,2.17,A,Normal value
-NZL,New Zealand,2011,2.09,A,Normal value
-NZL,New Zealand,2012,2.1,A,Normal value
-NZL,New Zealand,2013,2.01,A,Normal value
-NZL,New Zealand,2014,1.92,A,Normal value
-NZL,New Zealand,2015,1.99,A,Normal value
-NZL,New Zealand,2016,1.87,A,Normal value
-NZL,New Zealand,2017,1.81,A,Normal value
-NZL,New Zealand,2018,1.71,A,Normal value
-NZL,New Zealand,2019,1.72,A,Normal value
-NZL,New Zealand,2020,1.62,A,Normal value
-NZL,New Zealand,2021,1.65,A,Normal value
-NZL,New Zealand,2022,1.67,A,Normal value
-NZL,New Zealand,2023,1.57,A,Normal value
-NZL,New Zealand,2024,1.57,A,Normal value
-POL,Poland,1996,1.59,A,Normal value
-POL,Poland,1997,1.51,A,Normal value
-POL,Poland,1998,1.44,A,Normal value
-POL,Poland,1999,1.37,A,Normal value
-POL,Poland,2000,1.37,A,Normal value
-POL,Poland,2001,1.31,A,Normal value
-POL,Poland,2002,1.25,A,Normal value
-POL,Poland,2003,1.22,A,Normal value
-POL,Poland,2004,1.23,A,Normal value
-POL,Poland,2005,1.24,A,Normal value
-POL,Poland,2006,1.27,A,Normal value
-POL,Poland,2007,1.31,A,Normal value
-POL,Poland,2008,1.39,A,Normal value
-POL,Poland,2009,1.4,A,Normal value
-POL,Poland,2010,1.38,A,Normal value
-POL,Poland,2011,1.3,A,Normal value
-POL,Poland,2012,1.3,A,Normal value
-POL,Poland,2013,1.3,A,Normal value
-POL,Poland,2014,1.33,A,Normal value
-POL,Poland,2015,1.33,A,Normal value
-POL,Poland,2016,1.39,A,Normal value
-POL,Poland,2017,1.49,A,Normal value
-POL,Poland,2018,1.46,A,Normal value
-POL,Poland,2019,1.44,A,Normal value
-POL,Poland,2020,1.4,E,Estimated value
-POL,Poland,2021,1.34,E,Estimated value
-POL,Poland,2022,1.29,B,Time series break
-POL,Poland,2023,1.2,E,Estimated value
-POL,Poland,2024,1.14,E,Estimated value
-PRT,Portugal,1996,1.44,A,Normal value
-PRT,Portugal,1997,1.47,A,Normal value
-PRT,Portugal,1998,1.47,A,Normal value
-PRT,Portugal,1999,1.5,A,Normal value
-PRT,Portugal,2000,1.55,A,Normal value
-PRT,Portugal,2001,1.45,A,Normal value
-PRT,Portugal,2002,1.46,A,Normal value
-PRT,Portugal,2003,1.44,A,Normal value
-PRT,Portugal,2004,1.4,A,Normal value
-PRT,Portugal,2005,1.41,A,Normal value
-PRT,Portugal,2006,1.37,A,Normal value
-PRT,Portugal,2007,1.35,A,Normal value
-PRT,Portugal,2008,1.39,A,Normal value
-PRT,Portugal,2009,1.34,A,Normal value
-PRT,Portugal,2010,1.39,A,Normal value
-PRT,Portugal,2011,1.35,A,Normal value
-PRT,Portugal,2012,1.28,A,Normal value
-PRT,Portugal,2013,1.21,A,Normal value
-PRT,Portugal,2014,1.23,A,Normal value
-PRT,Portugal,2015,1.31,A,Normal value
-PRT,Portugal,2016,1.36,A,Normal value
-PRT,Portugal,2017,1.38,A,Normal value
-PRT,Portugal,2018,1.42,A,Normal value
-PRT,Portugal,2019,1.43,A,Normal value
-PRT,Portugal,2020,1.41,A,Normal value
-PRT,Portugal,2021,1.35,A,Normal value
-PRT,Portugal,2022,1.42,A,Normal value
-PRT,Portugal,2023,1.44,A,Normal value
-PRT,Portugal,2024,1.4,A,Normal value
-SVK,Slovak Republic,1996,1.47,A,Normal value
-SVK,Slovak Republic,1997,1.43,A,Normal value
-SVK,Slovak Republic,1998,1.37,A,Normal value
-SVK,Slovak Republic,1999,1.33,A,Normal value
-SVK,Slovak Republic,2000,1.3,A,Normal value
-SVK,Slovak Republic,2001,1.2,A,Normal value
-SVK,Slovak Republic,2002,1.19,A,Normal value
-SVK,Slovak Republic,2003,1.2,A,Normal value
-SVK,Slovak Republic,2004,1.25,A,Normal value
-SVK,Slovak Republic,2005,1.27,A,Normal value
-SVK,Slovak Republic,2006,1.25,A,Normal value
-SVK,Slovak Republic,2007,1.27,A,Normal value
-SVK,Slovak Republic,2008,1.34,A,Normal value
-SVK,Slovak Republic,2009,1.44,A,Normal value
-SVK,Slovak Republic,2010,1.43,A,Normal value
-SVK,Slovak Republic,2011,1.45,A,Normal value
-SVK,Slovak Republic,2012,1.34,A,Normal value
-SVK,Slovak Republic,2013,1.35,A,Normal value
-SVK,Slovak Republic,2014,1.37,A,Normal value
-SVK,Slovak Republic,2015,1.41,A,Normal value
-SVK,Slovak Republic,2016,1.49,A,Normal value
-SVK,Slovak Republic,2017,1.53,A,Normal value
-SVK,Slovak Republic,2018,1.55,A,Normal value
-SVK,Slovak Republic,2019,1.57,A,Normal value
-SVK,Slovak Republic,2020,1.59,A,Normal value
-SVK,Slovak Republic,2021,1.63,A,Normal value
-SVK,Slovak Republic,2022,1.57,A,Normal value
-SVK,Slovak Republic,2023,1.49,A,Normal value
-SVK,Slovak Republic,2024,1.45,A,Normal value
-SVN,Slovenia,1996,1.28,A,Normal value
-SVN,Slovenia,1997,1.25,A,Normal value
-SVN,Slovenia,1998,1.23,A,Normal value
-SVN,Slovenia,1999,1.21,A,Normal value
-SVN,Slovenia,2000,1.26,A,Normal value
-SVN,Slovenia,2001,1.21,A,Normal value
-SVN,Slovenia,2002,1.21,A,Normal value
-SVN,Slovenia,2003,1.2,A,Normal value
-SVN,Slovenia,2004,1.25,A,Normal value
-SVN,Slovenia,2005,1.26,A,Normal value
-SVN,Slovenia,2006,1.31,A,Normal value
-SVN,Slovenia,2007,1.38,A,Normal value
-SVN,Slovenia,2008,1.53,A,Normal value
-SVN,Slovenia,2009,1.53,A,Normal value
-SVN,Slovenia,2010,1.57,A,Normal value
-SVN,Slovenia,2011,1.56,A,Normal value
-SVN,Slovenia,2012,1.58,A,Normal value
-SVN,Slovenia,2013,1.55,A,Normal value
-SVN,Slovenia,2014,1.58,A,Normal value
-SVN,Slovenia,2015,1.58,A,Normal value
-SVN,Slovenia,2016,1.59,A,Normal value
-SVN,Slovenia,2017,1.62,A,Normal value
-SVN,Slovenia,2018,1.61,A,Normal value
-SVN,Slovenia,2019,1.61,A,Normal value
-SVN,Slovenia,2020,1.59,A,Normal value
-SVN,Slovenia,2021,1.64,A,Normal value
-SVN,Slovenia,2022,1.54,A,Normal value
-SVN,Slovenia,2023,1.51,A,Normal value
-SVN,Slovenia,2024,1.52,A,Normal value
-SWE,Sweden,1996,1.6,A,Normal value
-SWE,Sweden,1997,1.52,A,Normal value
-SWE,Sweden,1998,1.5,A,Normal value
-SWE,Sweden,1999,1.5,A,Normal value
-SWE,Sweden,2000,1.54,A,Normal value
-SWE,Sweden,2001,1.57,A,Normal value
-SWE,Sweden,2002,1.65,A,Normal value
-SWE,Sweden,2003,1.71,A,Normal value
-SWE,Sweden,2004,1.75,A,Normal value
-SWE,Sweden,2005,1.77,A,Normal value
-SWE,Sweden,2006,1.85,A,Normal value
-SWE,Sweden,2007,1.88,A,Normal value
-SWE,Sweden,2008,1.91,A,Normal value
-SWE,Sweden,2009,1.94,A,Normal value
-SWE,Sweden,2010,1.98,A,Normal value
-SWE,Sweden,2011,1.9,A,Normal value
-SWE,Sweden,2012,1.91,A,Normal value
-SWE,Sweden,2013,1.88,A,Normal value
-SWE,Sweden,2014,1.88,A,Normal value
-SWE,Sweden,2015,1.85,A,Normal value
-SWE,Sweden,2016,1.86,A,Normal value
-SWE,Sweden,2017,1.79,A,Normal value
-SWE,Sweden,2018,1.76,A,Normal value
-SWE,Sweden,2019,1.72,A,Normal value
-SWE,Sweden,2020,1.68,A,Normal value
-SWE,Sweden,2021,1.69,A,Normal value
-SWE,Sweden,2022,1.54,A,Normal value
-SWE,Sweden,2023,1.46,A,Normal value
-SWE,Sweden,2024,1.44,A,Normal value
-TUR,Türkiye,2008,2.1,A,Normal value
-TUR,Türkiye,2009,2.0998985555903222,A,Normal value
-TUR,Türkiye,2010,2.0801795493176245,A,Normal value
-TUR,Türkiye,2011,2.047192294211247,A,Normal value
-TUR,Türkiye,2012,2.108610408590648,A,Normal value
-TUR,Türkiye,2013,2.10681139654783,A,Normal value
-TUR,Türkiye,2014,2.17,A,Normal value
-TUR,Türkiye,2015,2.14,A,Normal value
-TUR,Türkiye,2016,2.11,A,Normal value
-TUR,Türkiye,2017,2.07,A,Normal value
-TUR,Türkiye,2018,2.0,A,Normal value
-TUR,Türkiye,2019,1.88,A,Normal value
-TUR,Türkiye,2020,1.76,A,Normal value
-TUR,Türkiye,2021,1.7096390620045836,A,Normal value
-TUR,Türkiye,2022,1.63,A,Normal value
-TUR,Türkiye,2023,1.509347084701664,A,Normal value
-TUR,Türkiye,2024,1.49,A,Normal value
-USA,United States,2001,2.0305,A,Normal value
-USA,United States,2002,2.0205,A,Normal value
-USA,United States,2003,2.0475,A,Normal value
-USA,United States,2004,2.0515,A,Normal value
-USA,United States,2005,2.057,A,Normal value
-USA,United States,2006,2.108,A,Normal value
-USA,United States,2007,2.12,A,Normal value
-USA,United States,2008,2.072,A,Normal value
-USA,United States,2009,2.002,A,Normal value
-USA,United States,2010,1.931,A,Normal value
-USA,United States,2011,1.8945,A,Normal value
-USA,United States,2012,1.8805,A,Normal value
-USA,United States,2013,1.8575,A,Normal value
-USA,United States,2014,1.8625,A,Normal value
-USA,United States,2015,1.8435,A,Normal value
-USA,United States,2016,1.8205,A,Normal value
-USA,United States,2017,1.7655,A,Normal value
-USA,United States,2018,1.7295,A,Normal value
-USA,United States,2019,1.706,A,Normal value
-USA,United States,2020,1.6415,A,Normal value
-USA,United States,2021,1.664,A,Normal value
-USA,United States,2022,1.6565,A,Normal value
-USA,United States,2023,1.621,A,Normal value
+country_code,country,year,fertility_rate,source,status_code,status_label,fertility_rate_oecd,fertility_rate_wb
+AUS,Australia,1996,1.805,oecd,A,Normal value,1.805,1.796
+AUS,Australia,1997,1.788,oecd,A,Normal value,1.788,1.778
+AUS,Australia,1998,1.773,oecd,A,Normal value,1.773,1.762
+AUS,Australia,1999,1.767,oecd,A,Normal value,1.767,1.755
+AUS,Australia,2000,1.769,oecd,A,Normal value,1.769,1.756
+AUS,Australia,2001,1.743,oecd,A,Normal value,1.743,1.739
+AUS,Australia,2002,1.771,oecd,A,Normal value,1.771,1.756
+AUS,Australia,2003,1.765,oecd,A,Normal value,1.765,1.748
+AUS,Australia,2004,1.782,oecd,A,Normal value,1.782,1.768
+AUS,Australia,2005,1.846,oecd,A,Normal value,1.846,1.807
+AUS,Australia,2006,1.875,oecd,A,Normal value,1.875,1.908
+AUS,Australia,2007,1.994,oecd,A,Normal value,1.994,1.959
+AUS,Australia,2008,2.023,oecd,A,Normal value,2.023,1.984
+AUS,Australia,2009,1.97,oecd,A,Normal value,1.97,1.971
+AUS,Australia,2010,1.954,oecd,A,Normal value,1.954,1.928
+AUS,Australia,2011,1.917,oecd,A,Normal value,1.917,1.926
+AUS,Australia,2012,1.929,oecd,A,Normal value,1.929,1.92
+AUS,Australia,2013,1.881,oecd,A,Normal value,1.881,1.855
+AUS,Australia,2014,1.795,oecd,A,Normal value,1.795,1.826
+AUS,Australia,2015,1.796,oecd,A,Normal value,1.796,1.814
+AUS,Australia,2016,1.792,oecd,A,Normal value,1.792,1.752
+AUS,Australia,2017,1.743,oecd,A,Normal value,1.743,1.741
+AUS,Australia,2018,1.745,oecd,A,Normal value,1.745,1.74
+AUS,Australia,2019,1.666,oecd,A,Normal value,1.666,1.657
+AUS,Australia,2020,1.593,oecd,A,Normal value,1.593,1.581
+AUS,Australia,2021,1.696,oecd,A,Normal value,1.696,1.7
+AUS,Australia,2022,1.631,oecd,A,Normal value,1.631,1.63
+AUS,Australia,2023,1.499,oecd,A,Normal value,1.499,1.499
+AUS,Australia,2024,1.481,worldbank_gap,,,,1.481
+AUT,Austria,1996,1.45,oecd,A,Normal value,1.45,1.45
+AUT,Austria,1997,1.39,oecd,A,Normal value,1.39,1.39
+AUT,Austria,1998,1.37,oecd,A,Normal value,1.37,1.37
+AUT,Austria,1999,1.34,oecd,A,Normal value,1.34,1.34
+AUT,Austria,2000,1.36,oecd,A,Normal value,1.36,1.36
+AUT,Austria,2001,1.33,oecd,A,Normal value,1.33,1.33
+AUT,Austria,2002,1.39,oecd,A,Normal value,1.39,1.39
+AUT,Austria,2003,1.38,oecd,A,Normal value,1.38,1.38
+AUT,Austria,2004,1.42,oecd,A,Normal value,1.42,1.42
+AUT,Austria,2005,1.41,oecd,A,Normal value,1.41,1.41
+AUT,Austria,2006,1.41,oecd,A,Normal value,1.41,1.41
+AUT,Austria,2007,1.38,oecd,A,Normal value,1.38,1.38
+AUT,Austria,2008,1.42,oecd,A,Normal value,1.42,1.42
+AUT,Austria,2009,1.39,oecd,A,Normal value,1.39,1.39
+AUT,Austria,2010,1.44,oecd,A,Normal value,1.44,1.44
+AUT,Austria,2011,1.43,oecd,A,Normal value,1.43,1.43
+AUT,Austria,2012,1.44,oecd,A,Normal value,1.44,1.44
+AUT,Austria,2013,1.44,oecd,A,Normal value,1.44,1.44
+AUT,Austria,2014,1.46,oecd,A,Normal value,1.46,1.46
+AUT,Austria,2015,1.49,oecd,A,Normal value,1.49,1.49
+AUT,Austria,2016,1.53,oecd,A,Normal value,1.53,1.53
+AUT,Austria,2017,1.52,oecd,A,Normal value,1.52,1.52
+AUT,Austria,2018,1.48,oecd,A,Normal value,1.48,1.47
+AUT,Austria,2019,1.47,oecd,A,Normal value,1.47,1.46
+AUT,Austria,2020,1.44,oecd,A,Normal value,1.44,1.44
+AUT,Austria,2021,1.48,oecd,A,Normal value,1.48,1.48
+AUT,Austria,2022,1.42,oecd,A,Normal value,1.42,1.41
+AUT,Austria,2023,1.32,oecd,A,Normal value,1.32,1.32
+AUT,Austria,2024,1.32,oecd,A,Normal value,1.32,1.31
+BEL,Belgium,1996,1.59,oecd,A,Normal value,1.59,1.59
+BEL,Belgium,1997,1.6,oecd,A,Normal value,1.6,1.6
+BEL,Belgium,1998,1.6,oecd,A,Normal value,1.6,1.6
+BEL,Belgium,1999,1.62,oecd,A,Normal value,1.62,1.62
+BEL,Belgium,2000,1.67,oecd,A,Normal value,1.67,1.67
+BEL,Belgium,2001,1.67,oecd,A,Normal value,1.67,1.67
+BEL,Belgium,2002,1.65,oecd,A,Normal value,1.65,1.65
+BEL,Belgium,2003,1.66,oecd,A,Normal value,1.66,1.67
+BEL,Belgium,2004,1.72,oecd,A,Normal value,1.72,1.72
+BEL,Belgium,2005,1.76,oecd,A,Normal value,1.76,1.76
+BEL,Belgium,2006,1.8,oecd,A,Normal value,1.8,1.8
+BEL,Belgium,2007,1.82,oecd,A,Normal value,1.82,1.82
+BEL,Belgium,2008,1.85,oecd,A,Normal value,1.85,1.85
+BEL,Belgium,2009,1.84,oecd,A,Normal value,1.84,1.84
+BEL,Belgium,2010,1.86,oecd,A,Normal value,1.86,1.86
+BEL,Belgium,2011,1.81,worldbank_gap,,,,1.81
+BEL,Belgium,2012,1.8,worldbank_gap,,,,1.8
+BEL,Belgium,2013,1.76,oecd,A,Normal value,1.76,1.76
+BEL,Belgium,2014,1.74,oecd,A,Normal value,1.74,1.74
+BEL,Belgium,2015,1.7,oecd,A,Normal value,1.7,1.7
+BEL,Belgium,2016,1.69,oecd,A,Normal value,1.69,1.68
+BEL,Belgium,2017,1.65,oecd,A,Normal value,1.65,1.65
+BEL,Belgium,2018,1.62,oecd,A,Normal value,1.62,1.62
+BEL,Belgium,2019,1.61,oecd,A,Normal value,1.61,1.6
+BEL,Belgium,2020,1.56,oecd,A,Normal value,1.56,1.55
+BEL,Belgium,2021,1.6,oecd,A,Normal value,1.6,1.6
+BEL,Belgium,2022,1.53,oecd,A,Normal value,1.53,1.53
+BEL,Belgium,2023,1.48,oecd,A,Normal value,1.48,1.47
+BEL,Belgium,2024,1.45,oecd,A,Normal value,1.45,1.44
+CAN,Canada,1996,1.63,oecd,A,Normal value,1.63,1.63
+CAN,Canada,1997,1.57,oecd,A,Normal value,1.57,1.57
+CAN,Canada,1998,1.56,oecd,A,Normal value,1.56,1.56
+CAN,Canada,1999,1.55,oecd,A,Normal value,1.55,1.55
+CAN,Canada,2000,1.51,oecd,A,Normal value,1.51,1.51
+CAN,Canada,2001,1.54,oecd,A,Normal value,1.54,1.54
+CAN,Canada,2002,1.52,oecd,A,Normal value,1.52,1.52
+CAN,Canada,2003,1.55,oecd,A,Normal value,1.55,1.55
+CAN,Canada,2004,1.56,oecd,A,Normal value,1.56,1.56
+CAN,Canada,2005,1.58,oecd,A,Normal value,1.58,1.58
+CAN,Canada,2006,1.63,oecd,A,Normal value,1.63,1.63
+CAN,Canada,2007,1.67,oecd,A,Normal value,1.67,1.67
+CAN,Canada,2008,1.7,oecd,A,Normal value,1.7,1.7
+CAN,Canada,2009,1.69,oecd,A,Normal value,1.69,1.69
+CAN,Canada,2010,1.65,oecd,A,Normal value,1.65,1.65
+CAN,Canada,2011,1.63,oecd,A,Normal value,1.63,1.63
+CAN,Canada,2012,1.63,oecd,A,Normal value,1.63,1.63
+CAN,Canada,2013,1.61,oecd,A,Normal value,1.61,1.61
+CAN,Canada,2014,1.61,oecd,A,Normal value,1.61,1.61
+CAN,Canada,2015,1.6,oecd,A,Normal value,1.6,1.6
+CAN,Canada,2016,1.59,oecd,A,Normal value,1.59,1.59
+CAN,Canada,2017,1.55,oecd,A,Normal value,1.55,1.55
+CAN,Canada,2018,1.51,oecd,A,Normal value,1.51,1.51
+CAN,Canada,2019,1.47,oecd,A,Normal value,1.47,1.47
+CAN,Canada,2020,1.41,oecd,A,Normal value,1.41,1.41
+CAN,Canada,2021,1.43,oecd,A,Normal value,1.43,1.44
+CAN,Canada,2022,1.34,worldbank_gap,,,,1.34
+CAN,Canada,2023,1.27,worldbank_gap,,,,1.27
+CAN,Canada,2024,1.25,worldbank_gap,,,,1.25
+CHE,Switzerland,1996,1.5,oecd,A,Normal value,1.5,1.5
+CHE,Switzerland,1997,1.48,oecd,A,Normal value,1.48,1.48
+CHE,Switzerland,1998,1.47,oecd,A,Normal value,1.47,1.47
+CHE,Switzerland,1999,1.48,oecd,A,Normal value,1.48,1.48
+CHE,Switzerland,2000,1.5,oecd,A,Normal value,1.5,1.5
+CHE,Switzerland,2001,1.38,oecd,A,Normal value,1.38,1.38
+CHE,Switzerland,2002,1.39,oecd,A,Normal value,1.39,1.39
+CHE,Switzerland,2003,1.39,oecd,A,Normal value,1.39,1.39
+CHE,Switzerland,2004,1.42,oecd,A,Normal value,1.42,1.42
+CHE,Switzerland,2005,1.42,oecd,A,Normal value,1.42,1.42
+CHE,Switzerland,2006,1.44,oecd,A,Normal value,1.44,1.44
+CHE,Switzerland,2007,1.46,oecd,A,Normal value,1.46,1.46
+CHE,Switzerland,2008,1.48,oecd,A,Normal value,1.48,1.48
+CHE,Switzerland,2009,1.5,oecd,A,Normal value,1.5,1.5
+CHE,Switzerland,2010,1.52,oecd,A,Normal value,1.52,1.52
+CHE,Switzerland,2011,1.52,oecd,A,Normal value,1.52,1.52
+CHE,Switzerland,2012,1.52,oecd,A,Normal value,1.52,1.52
+CHE,Switzerland,2013,1.52,oecd,A,Normal value,1.52,1.52
+CHE,Switzerland,2014,1.54,oecd,A,Normal value,1.54,1.54
+CHE,Switzerland,2015,1.54,oecd,A,Normal value,1.54,1.54
+CHE,Switzerland,2016,1.55,oecd,A,Normal value,1.55,1.54
+CHE,Switzerland,2017,1.53,oecd,A,Normal value,1.53,1.52
+CHE,Switzerland,2018,1.52,oecd,A,Normal value,1.52,1.52
+CHE,Switzerland,2019,1.49,oecd,A,Normal value,1.49,1.48
+CHE,Switzerland,2020,1.47,oecd,A,Normal value,1.47,1.46
+CHE,Switzerland,2021,1.53,oecd,A,Normal value,1.53,1.52
+CHE,Switzerland,2022,1.4,oecd,A,Normal value,1.4,1.39
+CHE,Switzerland,2023,1.34,oecd,A,Normal value,1.34,1.33
+CHE,Switzerland,2024,1.29,oecd,A,Normal value,1.29,1.29
+CHL,Chile,1996,2.284,worldbank_gap,,,,2.284
+CHL,Chile,1997,2.202,worldbank_gap,,,,2.202
+CHL,Chile,1998,2.149,worldbank_gap,,,,2.149
+CHL,Chile,1999,2.074,worldbank_gap,,,,2.074
+CHL,Chile,2000,2.046,worldbank_gap,,,,2.046
+CHL,Chile,2001,2.007,worldbank_gap,,,,2.007
+CHL,Chile,2002,1.934,worldbank_gap,,,,1.934
+CHL,Chile,2003,1.885,worldbank_gap,,,,1.885
+CHL,Chile,2004,1.844,worldbank_gap,,,,1.844
+CHL,Chile,2005,1.825,worldbank_gap,,,,1.825
+CHL,Chile,2006,1.798,worldbank_gap,,,,1.798
+CHL,Chile,2007,1.826,worldbank_gap,,,,1.826
+CHL,Chile,2008,1.85,worldbank_gap,,,,1.85
+CHL,Chile,2009,1.855,worldbank_gap,,,,1.855
+CHL,Chile,2010,1.844,worldbank_gap,,,,1.844
+CHL,Chile,2011,1.823,worldbank_gap,,,,1.823
+CHL,Chile,2012,1.798,worldbank_gap,,,,1.798
+CHL,Chile,2013,1.786,worldbank_gap,,,,1.786
+CHL,Chile,2014,1.774,worldbank_gap,,,,1.774
+CHL,Chile,2015,1.737,worldbank_gap,,,,1.737
+CHL,Chile,2016,1.686,worldbank_gap,,,,1.686
+CHL,Chile,2017,1.563,worldbank_gap,,,,1.563
+CHL,Chile,2018,1.543,worldbank_gap,,,,1.543
+CHL,Chile,2019,1.43,worldbank_gap,,,,1.43
+CHL,Chile,2020,1.3,oecd,E,Estimated value,1.3,1.307
+CHL,Chile,2021,1.176,worldbank_gap,,,,1.176
+CHL,Chile,2022,1.255,worldbank_gap,,,,1.255
+CHL,Chile,2023,1.167,worldbank_gap,,,,1.167
+CHL,Chile,2024,1.12,oecd,A,Normal value,1.12,1.14
+COL,Colombia,1996,2.768,worldbank_gap,,,,2.768
+COL,Colombia,1997,2.743,worldbank_gap,,,,2.743
+COL,Colombia,1998,2.717,worldbank_gap,,,,2.717
+COL,Colombia,1999,2.637,worldbank_gap,,,,2.637
+COL,Colombia,2000,2.574,worldbank_gap,,,,2.574
+COL,Colombia,2001,2.522,worldbank_gap,,,,2.522
+COL,Colombia,2002,2.489,worldbank_gap,,,,2.489
+COL,Colombia,2003,2.45,worldbank_gap,,,,2.45
+COL,Colombia,2004,2.384,worldbank_gap,,,,2.384
+COL,Colombia,2005,2.309,worldbank_gap,,,,2.309
+COL,Colombia,2006,2.241,worldbank_gap,,,,2.241
+COL,Colombia,2007,2.195,worldbank_gap,,,,2.195
+COL,Colombia,2008,2.155,worldbank_gap,,,,2.155
+COL,Colombia,2009,2.096,worldbank_gap,,,,2.096
+COL,Colombia,2010,2.01,worldbank_gap,,,,2.01
+COL,Colombia,2011,1.938,worldbank_gap,,,,1.938
+COL,Colombia,2012,1.899,worldbank_gap,,,,1.899
+COL,Colombia,2013,1.86,worldbank_gap,,,,1.86
+COL,Colombia,2014,1.822,worldbank_gap,,,,1.822
+COL,Colombia,2015,1.771,worldbank_gap,,,,1.771
+COL,Colombia,2016,1.719,worldbank_gap,,,,1.719
+COL,Colombia,2017,1.717,worldbank_gap,,,,1.717
+COL,Colombia,2018,1.715,worldbank_gap,,,,1.715
+COL,Colombia,2019,1.71,worldbank_gap,,,,1.71
+COL,Colombia,2020,1.694,worldbank_gap,,,,1.694
+COL,Colombia,2021,1.68,worldbank_gap,,,,1.68
+COL,Colombia,2022,1.663,worldbank_gap,,,,1.663
+COL,Colombia,2023,1.645,worldbank_gap,,,,1.645
+COL,Colombia,2024,1.634,worldbank_gap,,,,1.634
+CRI,Costa Rica,1996,2.681,worldbank_gap,,,,2.681
+CRI,Costa Rica,1997,2.589,worldbank_gap,,,,2.589
+CRI,Costa Rica,1998,2.527,worldbank_gap,,,,2.527
+CRI,Costa Rica,1999,2.481,worldbank_gap,,,,2.481
+CRI,Costa Rica,2000,2.41671666796451,oecd,A,Normal value,2.41671666796451,2.413
+CRI,Costa Rica,2001,2.30866022891049,oecd,A,Normal value,2.30866022891049,2.312
+CRI,Costa Rica,2002,2.10538684845987,oecd,A,Normal value,2.10538684845987,2.162
+CRI,Costa Rica,2003,2.11722561681313,oecd,A,Normal value,2.11722561681313,2.084
+CRI,Costa Rica,2004,2.0558229003739,oecd,A,Normal value,2.0558229003739,2.028
+CRI,Costa Rica,2005,1.99261112160497,oecd,A,Normal value,1.99261112160497,2.038
+CRI,Costa Rica,2006,1.94265419524335,oecd,A,Normal value,1.94265419524335,1.937
+CRI,Costa Rica,2007,1.95620571635467,oecd,A,Normal value,1.95620571635467,1.954
+CRI,Costa Rica,2008,1.97863494088161,oecd,A,Normal value,1.97863494088161,1.98
+CRI,Costa Rica,2009,1.94818292733002,oecd,A,Normal value,1.94818292733002,1.953
+CRI,Costa Rica,2010,1.81551389392829,oecd,A,Normal value,1.81551389392829,1.827
+CRI,Costa Rica,2011,1.85856852751832,oecd,A,Normal value,1.85856852751832,1.877
+CRI,Costa Rica,2012,1.84024886169153,oecd,A,Normal value,1.84024886169153,1.851
+CRI,Costa Rica,2013,1.756116411917,oecd,A,Normal value,1.756116411917,1.779
+CRI,Costa Rica,2014,1.86473914095751,oecd,A,Normal value,1.86473914095751,1.8
+CRI,Costa Rica,2015,1.75734444511311,oecd,A,Normal value,1.75734444511311,1.797
+CRI,Costa Rica,2016,1.70563821251992,oecd,A,Normal value,1.70563821251992,1.746
+CRI,Costa Rica,2017,1.67132059024697,oecd,A,Normal value,1.67132059024697,1.714
+CRI,Costa Rica,2018,1.6609885715193,oecd,A,Normal value,1.6609885715193,1.706
+CRI,Costa Rica,2019,1.55680422542604,oecd,A,Normal value,1.55680422542604,1.6
+CRI,Costa Rica,2020,1.40614659736081,oecd,A,Normal value,1.40614659736081,1.448
+CRI,Costa Rica,2021,1.31,oecd,A,Normal value,1.31,1.353
+CRI,Costa Rica,2022,1.29,oecd,A,Normal value,1.29,1.335
+CRI,Costa Rica,2023,1.19,oecd,A,Normal value,1.19,1.33
+CRI,Costa Rica,2024,1.2,oecd,A,Normal value,1.2,1.318
+CZE,Czechia,1996,1.18,oecd,A,Normal value,1.18,1.18
+CZE,Czechia,1997,1.17,oecd,A,Normal value,1.17,1.17
+CZE,Czechia,1998,1.16,oecd,A,Normal value,1.16,1.16
+CZE,Czechia,1999,1.13,oecd,A,Normal value,1.13,1.13
+CZE,Czechia,2000,1.15,oecd,A,Normal value,1.15,1.15
+CZE,Czechia,2001,1.15,oecd,A,Normal value,1.15,1.15
+CZE,Czechia,2002,1.17,oecd,A,Normal value,1.17,1.17
+CZE,Czechia,2003,1.18,oecd,A,Normal value,1.18,1.18
+CZE,Czechia,2004,1.23,oecd,A,Normal value,1.23,1.23
+CZE,Czechia,2005,1.29,oecd,A,Normal value,1.29,1.29
+CZE,Czechia,2006,1.34,oecd,A,Normal value,1.34,1.34
+CZE,Czechia,2007,1.45,oecd,A,Normal value,1.45,1.45
+CZE,Czechia,2008,1.51,oecd,A,Normal value,1.51,1.51
+CZE,Czechia,2009,1.51,oecd,A,Normal value,1.51,1.51
+CZE,Czechia,2010,1.51,oecd,A,Normal value,1.51,1.51
+CZE,Czechia,2011,1.43,oecd,A,Normal value,1.43,1.43
+CZE,Czechia,2012,1.45,oecd,A,Normal value,1.45,1.45
+CZE,Czechia,2013,1.46,oecd,A,Normal value,1.46,1.46
+CZE,Czechia,2014,1.53,oecd,A,Normal value,1.53,1.53
+CZE,Czechia,2015,1.57,oecd,A,Normal value,1.57,1.57
+CZE,Czechia,2016,1.63,oecd,A,Normal value,1.63,1.63
+CZE,Czechia,2017,1.69,oecd,A,Normal value,1.69,1.69
+CZE,Czechia,2018,1.71,oecd,A,Normal value,1.71,1.71
+CZE,Czechia,2019,1.71,oecd,A,Normal value,1.71,1.71
+CZE,Czechia,2020,1.75,oecd,B,Time series break,1.75,1.74
+CZE,Czechia,2021,1.83,oecd,A,Normal value,1.83,1.83
+CZE,Czechia,2022,1.64,oecd,A,Normal value,1.64,1.64
+CZE,Czechia,2023,1.45,oecd,A,Normal value,1.45,1.46
+CZE,Czechia,2024,1.36,oecd,A,Normal value,1.36,1.36
+DEU,Germany,1996,1.3,worldbank_gap,,,,1.3
+DEU,Germany,1997,1.35,worldbank_gap,,,,1.35
+DEU,Germany,1998,1.36,worldbank_gap,,,,1.36
+DEU,Germany,1999,1.36,worldbank_gap,,,,1.36
+DEU,Germany,2000,1.38,oecd,A,Normal value,1.38,1.38
+DEU,Germany,2001,1.35,oecd,A,Normal value,1.35,1.35
+DEU,Germany,2002,1.34,oecd,A,Normal value,1.34,1.34
+DEU,Germany,2003,1.34,oecd,A,Normal value,1.34,1.34
+DEU,Germany,2004,1.36,oecd,A,Normal value,1.36,1.36
+DEU,Germany,2005,1.34,oecd,A,Normal value,1.34,1.34
+DEU,Germany,2006,1.33,oecd,A,Normal value,1.33,1.33
+DEU,Germany,2007,1.37,oecd,A,Normal value,1.37,1.37
+DEU,Germany,2008,1.38,oecd,A,Normal value,1.38,1.38
+DEU,Germany,2009,1.36,oecd,A,Normal value,1.36,1.36
+DEU,Germany,2010,1.39,oecd,A,Normal value,1.39,1.39
+DEU,Germany,2011,1.36,oecd,A,Normal value,1.36,1.39
+DEU,Germany,2012,1.41,oecd,A,Normal value,1.41,1.41
+DEU,Germany,2013,1.42,oecd,A,Normal value,1.42,1.42
+DEU,Germany,2014,1.48,oecd,A,Normal value,1.48,1.47
+DEU,Germany,2015,1.5,oecd,A,Normal value,1.5,1.5
+DEU,Germany,2016,1.6,oecd,A,Normal value,1.6,1.6
+DEU,Germany,2017,1.58,oecd,A,Normal value,1.58,1.57
+DEU,Germany,2018,1.57,oecd,A,Normal value,1.57,1.57
+DEU,Germany,2019,1.55,oecd,A,Normal value,1.55,1.54
+DEU,Germany,2020,1.54,oecd,A,Normal value,1.54,1.53
+DEU,Germany,2021,1.58,oecd,A,Normal value,1.58,1.58
+DEU,Germany,2022,1.46,oecd,A,Normal value,1.46,1.455
+DEU,Germany,2023,1.39,oecd,B,Time series break,1.39,1.39
+DEU,Germany,2024,1.36,oecd,A,Normal value,1.36,1.36
+DNK,Denmark,1996,1.75,oecd,A,Normal value,1.75,1.75
+DNK,Denmark,1997,1.75,oecd,A,Normal value,1.75,1.75
+DNK,Denmark,1998,1.72,oecd,A,Normal value,1.72,1.72
+DNK,Denmark,1999,1.73,oecd,A,Normal value,1.73,1.73
+DNK,Denmark,2000,1.77,oecd,A,Normal value,1.77,1.77
+DNK,Denmark,2001,1.74,oecd,A,Normal value,1.74,1.74
+DNK,Denmark,2002,1.72,oecd,A,Normal value,1.72,1.72
+DNK,Denmark,2003,1.76,oecd,A,Normal value,1.76,1.76
+DNK,Denmark,2004,1.78,oecd,A,Normal value,1.78,1.78
+DNK,Denmark,2005,1.8,oecd,A,Normal value,1.8,1.8
+DNK,Denmark,2006,1.85,oecd,A,Normal value,1.85,1.85
+DNK,Denmark,2007,1.84,oecd,A,Normal value,1.84,1.84
+DNK,Denmark,2008,1.89,oecd,A,Normal value,1.89,1.89
+DNK,Denmark,2009,1.84,oecd,A,Normal value,1.84,1.84
+DNK,Denmark,2010,1.87,oecd,A,Normal value,1.87,1.87
+DNK,Denmark,2011,1.75,oecd,A,Normal value,1.75,1.75
+DNK,Denmark,2012,1.73,oecd,A,Normal value,1.73,1.73
+DNK,Denmark,2013,1.66,oecd,A,Normal value,1.66,1.67
+DNK,Denmark,2014,1.68,oecd,A,Normal value,1.68,1.69
+DNK,Denmark,2015,1.7,oecd,A,Normal value,1.7,1.71
+DNK,Denmark,2016,1.78,oecd,A,Normal value,1.78,1.79
+DNK,Denmark,2017,1.75,oecd,A,Normal value,1.75,1.75
+DNK,Denmark,2018,1.73,oecd,A,Normal value,1.73,1.73
+DNK,Denmark,2019,1.7,oecd,A,Normal value,1.7,1.7
+DNK,Denmark,2020,1.68,oecd,A,Normal value,1.68,1.68
+DNK,Denmark,2021,1.73,oecd,A,Normal value,1.73,1.72
+DNK,Denmark,2022,1.56,oecd,A,Normal value,1.56,1.55
+DNK,Denmark,2023,1.5,oecd,A,Normal value,1.5,1.5
+DNK,Denmark,2024,1.47,oecd,A,Normal value,1.47,1.47
+ESP,Spain,1996,1.14,oecd,A,Normal value,1.14,1.14
+ESP,Spain,1997,1.15,oecd,A,Normal value,1.15,1.15
+ESP,Spain,1998,1.13,oecd,A,Normal value,1.13,1.13
+ESP,Spain,1999,1.17,oecd,A,Normal value,1.17,1.17
+ESP,Spain,2000,1.22,oecd,A,Normal value,1.22,1.22
+ESP,Spain,2001,1.23,oecd,A,Normal value,1.23,1.23
+ESP,Spain,2002,1.25,oecd,A,Normal value,1.25,1.25
+ESP,Spain,2003,1.3,oecd,A,Normal value,1.3,1.3
+ESP,Spain,2004,1.31,oecd,A,Normal value,1.31,1.31
+ESP,Spain,2005,1.33,oecd,A,Normal value,1.33,1.33
+ESP,Spain,2006,1.36,oecd,A,Normal value,1.36,1.36
+ESP,Spain,2007,1.38,oecd,A,Normal value,1.38,1.38
+ESP,Spain,2008,1.45,oecd,A,Normal value,1.45,1.45
+ESP,Spain,2009,1.38,oecd,A,Normal value,1.38,1.38
+ESP,Spain,2010,1.37,oecd,A,Normal value,1.37,1.37
+ESP,Spain,2011,1.34,oecd,A,Normal value,1.34,1.34
+ESP,Spain,2012,1.32,oecd,A,Normal value,1.32,1.32
+ESP,Spain,2013,1.28,oecd,A,Normal value,1.28,1.27
+ESP,Spain,2014,1.32,oecd,A,Normal value,1.32,1.32
+ESP,Spain,2015,1.33,oecd,A,Normal value,1.33,1.33
+ESP,Spain,2016,1.33,oecd,A,Normal value,1.33,1.33
+ESP,Spain,2017,1.3,oecd,A,Normal value,1.3,1.31
+ESP,Spain,2018,1.25,oecd,A,Normal value,1.25,1.26
+ESP,Spain,2019,1.23,oecd,A,Normal value,1.23,1.23
+ESP,Spain,2020,1.18,oecd,A,Normal value,1.18,1.18
+ESP,Spain,2021,1.18,oecd,A,Normal value,1.18,1.18
+ESP,Spain,2022,1.15,oecd,A,Normal value,1.15,1.16
+ESP,Spain,2023,1.11,oecd,A,Normal value,1.11,1.12
+ESP,Spain,2024,1.1,oecd,A,Normal value,1.1,1.1
+EST,Estonia,1996,1.37,oecd,A,Normal value,1.37,1.37
+EST,Estonia,1997,1.32,oecd,A,Normal value,1.32,1.32
+EST,Estonia,1998,1.28,oecd,A,Normal value,1.28,1.28
+EST,Estonia,1999,1.32,oecd,A,Normal value,1.32,1.3
+EST,Estonia,2000,1.36,oecd,A,Normal value,1.36,1.36
+EST,Estonia,2001,1.32,oecd,A,Normal value,1.32,1.32
+EST,Estonia,2002,1.36,oecd,A,Normal value,1.36,1.36
+EST,Estonia,2003,1.37,oecd,A,Normal value,1.37,1.37
+EST,Estonia,2004,1.47,oecd,A,Normal value,1.47,1.47
+EST,Estonia,2005,1.52,oecd,A,Normal value,1.52,1.52
+EST,Estonia,2006,1.58,oecd,A,Normal value,1.58,1.58
+EST,Estonia,2007,1.69,oecd,A,Normal value,1.69,1.69
+EST,Estonia,2008,1.72,oecd,A,Normal value,1.72,1.72
+EST,Estonia,2009,1.7,oecd,A,Normal value,1.7,1.7
+EST,Estonia,2010,1.72,oecd,A,Normal value,1.72,1.72
+EST,Estonia,2011,1.61,oecd,A,Normal value,1.61,1.61
+EST,Estonia,2012,1.56,oecd,A,Normal value,1.56,1.56
+EST,Estonia,2013,1.53,oecd,A,Normal value,1.53,1.52
+EST,Estonia,2014,1.54,oecd,B,Time series break,1.54,1.54
+EST,Estonia,2015,1.58,oecd,A,Normal value,1.58,1.58
+EST,Estonia,2016,1.61,oecd,A,Normal value,1.61,1.6
+EST,Estonia,2017,1.6,oecd,A,Normal value,1.6,1.59
+EST,Estonia,2018,1.68,oecd,A,Normal value,1.68,1.67
+EST,Estonia,2019,1.67,oecd,A,Normal value,1.67,1.66
+EST,Estonia,2020,1.59,oecd,A,Normal value,1.59,1.58
+EST,Estonia,2021,1.61,oecd,A,Normal value,1.61,1.61
+EST,Estonia,2022,1.41,oecd,A,Normal value,1.41,1.41
+EST,Estonia,2023,1.31,oecd,A,Normal value,1.31,1.31
+EST,Estonia,2024,1.17,oecd,A,Normal value,1.17,1.18
+FIN,Finland,1996,1.78,oecd,A,Normal value,1.78,1.78
+FIN,Finland,1997,1.75,oecd,A,Normal value,1.75,1.75
+FIN,Finland,1998,1.7,oecd,A,Normal value,1.7,1.7
+FIN,Finland,1999,1.73,oecd,A,Normal value,1.73,1.73
+FIN,Finland,2000,1.73,oecd,A,Normal value,1.73,1.73
+FIN,Finland,2001,1.73,oecd,A,Normal value,1.73,1.73
+FIN,Finland,2002,1.72,oecd,A,Normal value,1.72,1.72
+FIN,Finland,2003,1.76,oecd,A,Normal value,1.76,1.76
+FIN,Finland,2004,1.8,oecd,A,Normal value,1.8,1.8
+FIN,Finland,2005,1.8,oecd,A,Normal value,1.8,1.8
+FIN,Finland,2006,1.84,oecd,A,Normal value,1.84,1.84
+FIN,Finland,2007,1.83,oecd,A,Normal value,1.83,1.83
+FIN,Finland,2008,1.85,oecd,A,Normal value,1.85,1.85
+FIN,Finland,2009,1.86,oecd,A,Normal value,1.86,1.86
+FIN,Finland,2010,1.87,oecd,A,Normal value,1.87,1.87
+FIN,Finland,2011,1.83,oecd,A,Normal value,1.83,1.83
+FIN,Finland,2012,1.8,oecd,A,Normal value,1.8,1.8
+FIN,Finland,2013,1.75,oecd,A,Normal value,1.75,1.75
+FIN,Finland,2014,1.71,oecd,A,Normal value,1.71,1.71
+FIN,Finland,2015,1.65,oecd,A,Normal value,1.65,1.65
+FIN,Finland,2016,1.57,oecd,A,Normal value,1.57,1.57
+FIN,Finland,2017,1.49,oecd,A,Normal value,1.49,1.49
+FIN,Finland,2018,1.41,oecd,A,Normal value,1.41,1.41
+FIN,Finland,2019,1.35,oecd,A,Normal value,1.35,1.35
+FIN,Finland,2020,1.37,oecd,A,Normal value,1.37,1.37
+FIN,Finland,2021,1.46,oecd,A,Normal value,1.46,1.46
+FIN,Finland,2022,1.32,oecd,A,Normal value,1.32,1.32
+FIN,Finland,2023,1.26,oecd,A,Normal value,1.26,1.26
+FIN,Finland,2024,1.26,oecd,A,Normal value,1.26,1.25
+FRA,France,1996,1.73,oecd,A,Normal value,1.73,1.75
+FRA,France,1997,1.73,oecd,A,Normal value,1.73,1.77
+FRA,France,1998,1.78,oecd,A,Normal value,1.78,1.78
+FRA,France,1999,1.81,oecd,A,Normal value,1.81,1.81
+FRA,France,2000,1.89,oecd,A,Normal value,1.89,1.89
+FRA,France,2001,1.9,oecd,A,Normal value,1.9,1.9
+FRA,France,2002,1.88,oecd,A,Normal value,1.88,1.88
+FRA,France,2003,1.89,oecd,A,Normal value,1.89,1.89
+FRA,France,2004,1.92,oecd,A,Normal value,1.92,1.92
+FRA,France,2005,1.94,oecd,A,Normal value,1.94,1.94
+FRA,France,2006,2.0,oecd,A,Normal value,2.0,2.0
+FRA,France,2007,1.98,oecd,A,Normal value,1.98,1.98
+FRA,France,2008,2.01,oecd,A,Normal value,2.01,2.01
+FRA,France,2009,2.0,oecd,A,Normal value,2.0,2.0
+FRA,France,2010,2.03,oecd,A,Normal value,2.03,2.03
+FRA,France,2011,2.01,oecd,A,Normal value,2.01,2.01
+FRA,France,2012,2.01,oecd,A,Normal value,2.01,2.01
+FRA,France,2013,1.99,oecd,A,Normal value,1.99,1.99
+FRA,France,2014,2.0,oecd,A,Normal value,2.0,2.0
+FRA,France,2015,1.96,oecd,A,Normal value,1.96,1.96
+FRA,France,2016,1.92,oecd,A,Normal value,1.92,1.92
+FRA,France,2017,1.89,oecd,A,Normal value,1.89,1.89
+FRA,France,2018,1.87,oecd,A,Normal value,1.87,1.87
+FRA,France,2019,1.86,oecd,A,Normal value,1.86,1.86
+FRA,France,2020,1.82,oecd,A,Normal value,1.82,1.82
+FRA,France,2021,1.82,oecd,A,Normal value,1.82,1.83
+FRA,France,2022,1.78,oecd,P,Provisional value,1.78,1.78
+FRA,France,2023,1.66,oecd,P,Provisional value,1.66,1.66
+FRA,France,2024,1.61,oecd,P,Provisional value,1.61,1.61
+GBR,United Kingdom,1996,1.73,worldbank_invalid_oecd,A,Normal value,1.48,1.73
+GBR,United Kingdom,1997,1.72,worldbank_invalid_oecd,A,Normal value,1.48,1.72
+GBR,United Kingdom,1998,1.71,worldbank_invalid_oecd,A,Normal value,1.48,1.71
+GBR,United Kingdom,1999,1.68,worldbank_invalid_oecd,A,Normal value,1.48,1.68
+GBR,United Kingdom,2000,1.64,worldbank_invalid_oecd,A,Normal value,1.48,1.64
+GBR,United Kingdom,2001,1.63,worldbank_invalid_oecd,A,Normal value,1.48,1.63
+GBR,United Kingdom,2002,1.63,worldbank_invalid_oecd,A,Normal value,1.48,1.63
+GBR,United Kingdom,2003,1.7,worldbank_invalid_oecd,A,Normal value,1.48,1.7
+GBR,United Kingdom,2004,1.75,worldbank_invalid_oecd,A,Normal value,1.48,1.75
+GBR,United Kingdom,2005,1.76,worldbank_invalid_oecd,A,Normal value,1.48,1.76
+GBR,United Kingdom,2006,1.82,worldbank_invalid_oecd,A,Normal value,1.48,1.82
+GBR,United Kingdom,2007,1.86,worldbank_invalid_oecd,A,Normal value,1.48,1.86
+GBR,United Kingdom,2008,1.91,worldbank_invalid_oecd,A,Normal value,1.48,1.91
+GBR,United Kingdom,2009,1.89,worldbank_invalid_oecd,A,Normal value,1.48,1.89
+GBR,United Kingdom,2010,1.92,worldbank_invalid_oecd,A,Normal value,1.48,1.92
+GBR,United Kingdom,2011,1.91,worldbank_invalid_oecd,A,Normal value,1.48,1.91
+GBR,United Kingdom,2012,1.92,worldbank_invalid_oecd,A,Normal value,1.48,1.92
+GBR,United Kingdom,2013,1.83,oecd,A,Normal value,1.83,1.83
+GBR,United Kingdom,2014,1.82,oecd,A,Normal value,1.82,1.81
+GBR,United Kingdom,2015,1.81,oecd,A,Normal value,1.81,1.8
+GBR,United Kingdom,2016,1.79,oecd,A,Normal value,1.79,1.79
+GBR,United Kingdom,2017,1.74,oecd,A,Normal value,1.74,1.74
+GBR,United Kingdom,2018,1.68,oecd,A,Normal value,1.68,1.68
+GBR,United Kingdom,2019,1.632,worldbank_invalid_oecd,A,Normal value,1.48,1.632
+GBR,United Kingdom,2020,1.571,worldbank_invalid_oecd,A,Normal value,1.48,1.571
+GBR,United Kingdom,2021,1.583,worldbank_invalid_oecd,A,Normal value,1.48,1.583
+GBR,United Kingdom,2022,1.56,worldbank_invalid_oecd,A,Normal value,1.48,1.56
+GBR,United Kingdom,2023,1.56,worldbank_invalid_oecd,A,Normal value,1.48,1.56
+GBR,United Kingdom,2024,1.551,worldbank_gap,,,,1.551
+GRC,Greece,1996,1.26,oecd,A,Normal value,1.26,1.26
+GRC,Greece,1997,1.27,oecd,A,Normal value,1.27,1.27
+GRC,Greece,1998,1.24,oecd,A,Normal value,1.24,1.24
+GRC,Greece,1999,1.23,oecd,A,Normal value,1.23,1.23
+GRC,Greece,2000,1.25,oecd,A,Normal value,1.25,1.25
+GRC,Greece,2001,1.25,oecd,A,Normal value,1.25,1.25
+GRC,Greece,2002,1.28,oecd,A,Normal value,1.28,1.28
+GRC,Greece,2003,1.29,oecd,A,Normal value,1.29,1.29
+GRC,Greece,2004,1.31,oecd,A,Normal value,1.31,1.31
+GRC,Greece,2005,1.34,oecd,A,Normal value,1.34,1.34
+GRC,Greece,2006,1.4,oecd,A,Normal value,1.4,1.4
+GRC,Greece,2007,1.41,oecd,A,Normal value,1.41,1.41
+GRC,Greece,2008,1.5,oecd,A,Normal value,1.5,1.5
+GRC,Greece,2009,1.5,oecd,A,Normal value,1.5,1.5
+GRC,Greece,2010,1.48,oecd,A,Normal value,1.48,1.48
+GRC,Greece,2011,1.4,oecd,A,Normal value,1.4,1.4
+GRC,Greece,2012,1.34,oecd,A,Normal value,1.34,1.34
+GRC,Greece,2013,1.3,oecd,A,Normal value,1.3,1.29
+GRC,Greece,2014,1.3,oecd,A,Normal value,1.3,1.3
+GRC,Greece,2015,1.33,oecd,A,Normal value,1.33,1.33
+GRC,Greece,2016,1.38,oecd,A,Normal value,1.38,1.38
+GRC,Greece,2017,1.35,oecd,A,Normal value,1.35,1.35
+GRC,Greece,2018,1.35,oecd,A,Normal value,1.35,1.35
+GRC,Greece,2019,1.33,oecd,A,Normal value,1.33,1.34
+GRC,Greece,2020,1.38,oecd,A,Normal value,1.38,1.39
+GRC,Greece,2021,1.42,oecd,B,Time series break,1.42,1.43
+GRC,Greece,2022,1.31,oecd,A,Normal value,1.31,1.32
+GRC,Greece,2023,1.25,oecd,A,Normal value,1.25,1.26
+GRC,Greece,2024,1.24,oecd,A,Normal value,1.24,1.24
+HUN,Hungary,1996,1.46,oecd,A,Normal value,1.46,1.46
+HUN,Hungary,1997,1.37,oecd,A,Normal value,1.37,1.37
+HUN,Hungary,1998,1.32,oecd,A,Normal value,1.32,1.32
+HUN,Hungary,1999,1.28,oecd,A,Normal value,1.28,1.28
+HUN,Hungary,2000,1.32,oecd,A,Normal value,1.32,1.32
+HUN,Hungary,2001,1.31,oecd,A,Normal value,1.31,1.31
+HUN,Hungary,2002,1.3,oecd,A,Normal value,1.3,1.3
+HUN,Hungary,2003,1.27,oecd,A,Normal value,1.27,1.27
+HUN,Hungary,2004,1.28,oecd,A,Normal value,1.28,1.28
+HUN,Hungary,2005,1.31,oecd,A,Normal value,1.31,1.31
+HUN,Hungary,2006,1.34,oecd,A,Normal value,1.34,1.34
+HUN,Hungary,2007,1.32,oecd,A,Normal value,1.32,1.32
+HUN,Hungary,2008,1.35,oecd,A,Normal value,1.35,1.35
+HUN,Hungary,2009,1.32,oecd,A,Normal value,1.32,1.32
+HUN,Hungary,2010,1.25,oecd,A,Normal value,1.25,1.25
+HUN,Hungary,2011,1.23,oecd,A,Normal value,1.23,1.23
+HUN,Hungary,2012,1.34,oecd,A,Normal value,1.34,1.34
+HUN,Hungary,2013,1.36,oecd,A,Normal value,1.36,1.36
+HUN,Hungary,2014,1.44,oecd,A,Normal value,1.44,1.45
+HUN,Hungary,2015,1.46,oecd,A,Normal value,1.46,1.46
+HUN,Hungary,2016,1.54,oecd,A,Normal value,1.54,1.55
+HUN,Hungary,2017,1.56,oecd,A,Normal value,1.56,1.56
+HUN,Hungary,2018,1.56,oecd,A,Normal value,1.56,1.57
+HUN,Hungary,2019,1.57,oecd,A,Normal value,1.57,1.58
+HUN,Hungary,2020,1.61,oecd,A,Normal value,1.61,1.61
+HUN,Hungary,2021,1.63,oecd,A,Normal value,1.63,1.63
+HUN,Hungary,2022,1.57,oecd,A,Normal value,1.57,1.57
+HUN,Hungary,2023,1.55,oecd,A,Normal value,1.55,1.55
+HUN,Hungary,2024,1.41,oecd,A,Normal value,1.41,1.41
+IRL,Ireland,1996,1.88,oecd,A,Normal value,1.88,1.88
+IRL,Ireland,1997,1.93,oecd,A,Normal value,1.93,1.93
+IRL,Ireland,1998,1.94,oecd,A,Normal value,1.94,1.94
+IRL,Ireland,1999,1.9,oecd,A,Normal value,1.9,1.9
+IRL,Ireland,2000,1.89,oecd,A,Normal value,1.89,1.89
+IRL,Ireland,2001,1.94,oecd,A,Normal value,1.94,1.94
+IRL,Ireland,2002,1.97,oecd,A,Normal value,1.97,1.97
+IRL,Ireland,2003,1.96,oecd,A,Normal value,1.96,1.96
+IRL,Ireland,2004,1.93,oecd,A,Normal value,1.93,1.93
+IRL,Ireland,2005,1.86,oecd,A,Normal value,1.86,1.86
+IRL,Ireland,2006,1.92,oecd,A,Normal value,1.92,1.91
+IRL,Ireland,2007,2.01,oecd,A,Normal value,2.01,2.01
+IRL,Ireland,2008,2.06,oecd,A,Normal value,2.06,2.06
+IRL,Ireland,2009,2.06,oecd,A,Normal value,2.06,2.06
+IRL,Ireland,2010,2.05,oecd,A,Normal value,2.05,2.05
+IRL,Ireland,2011,2.03,oecd,A,Normal value,2.03,2.03
+IRL,Ireland,2012,1.98,oecd,A,Normal value,1.98,1.98
+IRL,Ireland,2013,1.94,oecd,A,Normal value,1.94,1.93
+IRL,Ireland,2014,1.9,oecd,A,Normal value,1.9,1.89
+IRL,Ireland,2015,1.86,oecd,A,Normal value,1.86,1.85
+IRL,Ireland,2016,1.82,oecd,A,Normal value,1.82,1.81
+IRL,Ireland,2017,1.77,oecd,A,Normal value,1.77,1.76
+IRL,Ireland,2018,1.75,oecd,A,Normal value,1.75,1.74
+IRL,Ireland,2019,1.69,oecd,A,Normal value,1.69,1.69
+IRL,Ireland,2020,1.6,oecd,A,Normal value,1.6,1.6
+IRL,Ireland,2021,1.72,oecd,A,Normal value,1.72,1.72
+IRL,Ireland,2022,1.51,oecd,A,Normal value,1.51,1.51
+IRL,Ireland,2023,1.5,oecd,A,Normal value,1.5,1.5
+IRL,Ireland,2024,1.47,oecd,A,Normal value,1.47,1.47
+ISL,Iceland,1996,2.12,oecd,A,Normal value,2.12,2.12
+ISL,Iceland,1997,2.04,oecd,A,Normal value,2.04,2.04
+ISL,Iceland,1998,2.05,oecd,A,Normal value,2.05,2.05
+ISL,Iceland,1999,1.99,oecd,A,Normal value,1.99,1.99
+ISL,Iceland,2000,2.08,oecd,A,Normal value,2.08,2.08
+ISL,Iceland,2001,1.95,oecd,A,Normal value,1.95,1.95
+ISL,Iceland,2002,1.93,oecd,A,Normal value,1.93,1.93
+ISL,Iceland,2003,1.99,oecd,A,Normal value,1.99,1.99
+ISL,Iceland,2004,2.04,oecd,A,Normal value,2.04,2.04
+ISL,Iceland,2005,2.05,oecd,A,Normal value,2.05,2.05
+ISL,Iceland,2006,2.08,oecd,A,Normal value,2.08,2.08
+ISL,Iceland,2007,2.09,oecd,A,Normal value,2.09,2.09
+ISL,Iceland,2008,2.15,oecd,A,Normal value,2.15,2.15
+ISL,Iceland,2009,2.23,oecd,A,Normal value,2.23,2.23
+ISL,Iceland,2010,2.2,oecd,A,Normal value,2.2,2.2
+ISL,Iceland,2011,2.02,oecd,A,Normal value,2.02,2.02
+ISL,Iceland,2012,2.04,oecd,A,Normal value,2.04,2.04
+ISL,Iceland,2013,1.93,oecd,A,Normal value,1.93,1.93
+ISL,Iceland,2014,1.93,oecd,A,Normal value,1.93,1.93
+ISL,Iceland,2015,1.81,oecd,A,Normal value,1.81,1.8
+ISL,Iceland,2016,1.75,oecd,A,Normal value,1.75,1.74
+ISL,Iceland,2017,1.71,oecd,A,Normal value,1.71,1.71
+ISL,Iceland,2018,1.71,oecd,A,Normal value,1.71,1.71
+ISL,Iceland,2019,1.75,oecd,A,Normal value,1.75,1.74
+ISL,Iceland,2020,1.73,oecd,A,Normal value,1.73,1.72
+ISL,Iceland,2021,1.83,oecd,A,Normal value,1.83,1.82
+ISL,Iceland,2022,1.6,oecd,A,Normal value,1.6,1.589
+ISL,Iceland,2023,1.56,oecd,A,Normal value,1.56,1.55
+ISL,Iceland,2024,1.57,oecd,A,Normal value,1.57,1.56
+ISR,Israel,1996,2.86,oecd,A,Normal value,2.86,2.9
+ISR,Israel,1997,2.88,oecd,A,Normal value,2.88,2.94
+ISR,Israel,1998,2.92,oecd,A,Normal value,2.92,2.98
+ISR,Israel,1999,2.89,oecd,A,Normal value,2.89,2.965
+ISR,Israel,2000,2.92,oecd,A,Normal value,2.92,2.95
+ISR,Israel,2001,2.87,oecd,A,Normal value,2.87,2.92
+ISR,Israel,2002,2.88,oecd,A,Normal value,2.88,2.89
+ISR,Israel,2003,2.92,oecd,A,Normal value,2.92,2.95
+ISR,Israel,2004,2.85,oecd,A,Normal value,2.85,2.9
+ISR,Israel,2005,2.79,oecd,A,Normal value,2.79,2.84
+ISR,Israel,2006,2.83,oecd,A,Normal value,2.83,2.88
+ISR,Israel,2007,2.85,oecd,A,Normal value,2.85,2.9
+ISR,Israel,2008,2.9,oecd,A,Normal value,2.9,2.96
+ISR,Israel,2009,2.94,oecd,A,Normal value,2.94,2.96
+ISR,Israel,2010,3.03,oecd,A,Normal value,3.03,3.03
+ISR,Israel,2011,3.01,oecd,A,Normal value,3.01,2.98
+ISR,Israel,2012,3.05,oecd,A,Normal value,3.05,3.05
+ISR,Israel,2013,3.04,oecd,A,Normal value,3.04,3.03
+ISR,Israel,2014,3.08,oecd,A,Normal value,3.08,3.08
+ISR,Israel,2015,3.09,oecd,A,Normal value,3.09,3.09
+ISR,Israel,2016,3.11,oecd,A,Normal value,3.11,3.11
+ISR,Israel,2017,3.12,oecd,A,Normal value,3.12,3.11
+ISR,Israel,2018,3.1,oecd,A,Normal value,3.1,3.09
+ISR,Israel,2019,3.03,oecd,A,Normal value,3.03,3.01
+ISR,Israel,2020,2.94,oecd,A,Normal value,2.94,2.9
+ISR,Israel,2021,3.02,oecd,A,Normal value,3.02,3.0
+ISR,Israel,2022,2.94,oecd,A,Normal value,2.94,2.89
+ISR,Israel,2023,2.83,oecd,A,Normal value,2.83,2.85
+ISR,Israel,2024,2.87,worldbank_gap,,,,2.87
+ITA,Italy,1996,1.2,oecd,A,Normal value,1.2,1.2
+ITA,Italy,1997,1.21,oecd,A,Normal value,1.21,1.22
+ITA,Italy,1998,1.21,oecd,A,Normal value,1.21,1.22
+ITA,Italy,1999,1.23,oecd,A,Normal value,1.23,1.23
+ITA,Italy,2000,1.26,oecd,A,Normal value,1.26,1.26
+ITA,Italy,2001,1.25,oecd,A,Normal value,1.25,1.25
+ITA,Italy,2002,1.27,oecd,A,Normal value,1.27,1.27
+ITA,Italy,2003,1.29,oecd,A,Normal value,1.29,1.29
+ITA,Italy,2004,1.34,oecd,A,Normal value,1.34,1.34
+ITA,Italy,2005,1.34,oecd,A,Normal value,1.34,1.33
+ITA,Italy,2006,1.37,oecd,A,Normal value,1.37,1.37
+ITA,Italy,2007,1.4,oecd,A,Normal value,1.4,1.39
+ITA,Italy,2008,1.45,oecd,A,Normal value,1.45,1.44
+ITA,Italy,2009,1.45,oecd,A,Normal value,1.45,1.44
+ITA,Italy,2010,1.46,oecd,A,Normal value,1.46,1.44
+ITA,Italy,2011,1.44,oecd,A,Normal value,1.44,1.42
+ITA,Italy,2012,1.43,oecd,A,Normal value,1.43,1.42
+ITA,Italy,2013,1.39,oecd,A,Normal value,1.39,1.39
+ITA,Italy,2014,1.38,oecd,A,Normal value,1.38,1.38
+ITA,Italy,2015,1.36,oecd,A,Normal value,1.36,1.36
+ITA,Italy,2016,1.35,oecd,A,Normal value,1.35,1.36
+ITA,Italy,2017,1.33,oecd,A,Normal value,1.33,1.34
+ITA,Italy,2018,1.3,oecd,B,Time series break,1.3,1.31
+ITA,Italy,2019,1.26,oecd,A,Normal value,1.26,1.27
+ITA,Italy,2020,1.24,oecd,A,Normal value,1.24,1.24
+ITA,Italy,2021,1.25,oecd,A,Normal value,1.25,1.25
+ITA,Italy,2022,1.24,oecd,A,Normal value,1.24,1.24
+ITA,Italy,2023,1.2,oecd,A,Normal value,1.2,1.21
+ITA,Italy,2024,1.18,oecd,A,Normal value,1.18,1.18
+JPN,Japan,1996,1.43,worldbank_gap,,,,1.43
+JPN,Japan,1997,1.39,worldbank_gap,,,,1.39
+JPN,Japan,1998,1.38,worldbank_gap,,,,1.38
+JPN,Japan,1999,1.34,worldbank_gap,,,,1.34
+JPN,Japan,2000,1.36,oecd,A,Normal value,1.36,1.36
+JPN,Japan,2001,1.33,oecd,A,Normal value,1.33,1.33
+JPN,Japan,2002,1.32,oecd,A,Normal value,1.32,1.32
+JPN,Japan,2003,1.29,oecd,A,Normal value,1.29,1.29
+JPN,Japan,2004,1.29,oecd,A,Normal value,1.29,1.29
+JPN,Japan,2005,1.26,oecd,A,Normal value,1.26,1.26
+JPN,Japan,2006,1.32,oecd,A,Normal value,1.32,1.32
+JPN,Japan,2007,1.34,oecd,A,Normal value,1.34,1.34
+JPN,Japan,2008,1.37,oecd,A,Normal value,1.37,1.37
+JPN,Japan,2009,1.37,oecd,A,Normal value,1.37,1.37
+JPN,Japan,2010,1.39,oecd,A,Normal value,1.39,1.39
+JPN,Japan,2011,1.39,oecd,A,Normal value,1.39,1.39
+JPN,Japan,2012,1.41,oecd,A,Normal value,1.41,1.41
+JPN,Japan,2013,1.43,oecd,A,Normal value,1.43,1.43
+JPN,Japan,2014,1.42,oecd,A,Normal value,1.42,1.42
+JPN,Japan,2015,1.45,oecd,A,Normal value,1.45,1.45
+JPN,Japan,2016,1.44,oecd,A,Normal value,1.44,1.44
+JPN,Japan,2017,1.43,oecd,A,Normal value,1.43,1.43
+JPN,Japan,2018,1.42,oecd,A,Normal value,1.42,1.42
+JPN,Japan,2019,1.36,oecd,A,Normal value,1.36,1.36
+JPN,Japan,2020,1.33,oecd,A,Normal value,1.33,1.33
+JPN,Japan,2021,1.3,oecd,A,Normal value,1.3,1.3
+JPN,Japan,2022,1.26,oecd,A,Normal value,1.26,1.26
+JPN,Japan,2023,1.2,oecd,A,Normal value,1.2,1.2
+JPN,Japan,2024,1.15,oecd,A,Normal value,1.15,1.15
+KOR,Korea,1996,1.574,worldbank_gap,,,,1.574
+KOR,Korea,1997,1.537,oecd,A,Normal value,1.537,1.537
+KOR,Korea,1998,1.464,oecd,A,Normal value,1.464,1.464
+KOR,Korea,1999,1.425,oecd,A,Normal value,1.425,1.425
+KOR,Korea,2000,1.48,oecd,A,Normal value,1.48,1.48
+KOR,Korea,2001,1.309,oecd,A,Normal value,1.309,1.309
+KOR,Korea,2002,1.178,oecd,A,Normal value,1.178,1.178
+KOR,Korea,2003,1.191,oecd,A,Normal value,1.191,1.191
+KOR,Korea,2004,1.164,oecd,A,Normal value,1.164,1.164
+KOR,Korea,2005,1.085,oecd,A,Normal value,1.085,1.085
+KOR,Korea,2006,1.132,oecd,A,Normal value,1.132,1.132
+KOR,Korea,2007,1.259,oecd,A,Normal value,1.259,1.259
+KOR,Korea,2008,1.192,oecd,A,Normal value,1.192,1.192
+KOR,Korea,2009,1.149,oecd,A,Normal value,1.149,1.149
+KOR,Korea,2010,1.226,oecd,A,Normal value,1.226,1.226
+KOR,Korea,2011,1.244,oecd,A,Normal value,1.244,1.244
+KOR,Korea,2012,1.297,oecd,A,Normal value,1.297,1.297
+KOR,Korea,2013,1.187,oecd,A,Normal value,1.187,1.187
+KOR,Korea,2014,1.205,oecd,A,Normal value,1.205,1.205
+KOR,Korea,2015,1.239,oecd,A,Normal value,1.239,1.239
+KOR,Korea,2016,1.172,oecd,A,Normal value,1.172,1.172
+KOR,Korea,2017,1.052,oecd,A,Normal value,1.052,1.052
+KOR,Korea,2018,0.977,oecd,A,Normal value,0.977,0.977
+KOR,Korea,2019,0.918,oecd,A,Normal value,0.918,0.918
+KOR,Korea,2020,0.837,oecd,A,Normal value,0.837,0.837
+KOR,Korea,2021,0.808,oecd,A,Normal value,0.808,0.808
+KOR,Korea,2022,0.778,oecd,A,Normal value,0.778,0.778
+KOR,Korea,2023,0.721,oecd,A,Normal value,0.721,0.721
+KOR,Korea,2024,0.748,oecd,A,Normal value,0.748,0.748
+LTU,Lithuania,1996,1.49,oecd,A,Normal value,1.49,1.49
+LTU,Lithuania,1997,1.47,oecd,A,Normal value,1.47,1.47
+LTU,Lithuania,1998,1.46,oecd,A,Normal value,1.46,1.46
+LTU,Lithuania,1999,1.46,oecd,A,Normal value,1.46,1.46
+LTU,Lithuania,2000,1.39,oecd,A,Normal value,1.39,1.39
+LTU,Lithuania,2001,1.29,oecd,A,Normal value,1.29,1.29
+LTU,Lithuania,2002,1.23,oecd,A,Normal value,1.23,1.23
+LTU,Lithuania,2003,1.26,oecd,A,Normal value,1.26,1.26
+LTU,Lithuania,2004,1.27,oecd,A,Normal value,1.27,1.27
+LTU,Lithuania,2005,1.29,oecd,A,Normal value,1.29,1.29
+LTU,Lithuania,2006,1.33,oecd,A,Normal value,1.33,1.33
+LTU,Lithuania,2007,1.36,oecd,A,Normal value,1.36,1.36
+LTU,Lithuania,2008,1.45,oecd,A,Normal value,1.45,1.45
+LTU,Lithuania,2009,1.5,oecd,A,Normal value,1.5,1.5
+LTU,Lithuania,2010,1.5,oecd,A,Normal value,1.5,1.5
+LTU,Lithuania,2011,1.55,oecd,A,Normal value,1.55,1.55
+LTU,Lithuania,2012,1.6,oecd,A,Normal value,1.6,1.6
+LTU,Lithuania,2013,1.59,oecd,A,Normal value,1.59,1.59
+LTU,Lithuania,2014,1.57,oecd,A,Normal value,1.57,1.57
+LTU,Lithuania,2015,1.63,oecd,A,Normal value,1.63,1.63
+LTU,Lithuania,2016,1.63,oecd,A,Normal value,1.63,1.63
+LTU,Lithuania,2017,1.57,oecd,A,Normal value,1.57,1.57
+LTU,Lithuania,2018,1.53,oecd,A,Normal value,1.53,1.53
+LTU,Lithuania,2019,1.44,oecd,A,Normal value,1.44,1.43
+LTU,Lithuania,2020,1.36,oecd,A,Normal value,1.36,1.36
+LTU,Lithuania,2021,1.37,oecd,A,Normal value,1.37,1.36
+LTU,Lithuania,2022,1.28,oecd,A,Normal value,1.28,1.27
+LTU,Lithuania,2023,1.19,oecd,A,Normal value,1.19,1.18
+LTU,Lithuania,2024,1.11,oecd,A,Normal value,1.11,1.11
+LUX,Luxembourg,1996,1.77,oecd,A,Normal value,1.77,1.77
+LUX,Luxembourg,1997,1.71,oecd,A,Normal value,1.71,1.71
+LUX,Luxembourg,1998,1.68,oecd,A,Normal value,1.68,1.68
+LUX,Luxembourg,1999,1.74,oecd,A,Normal value,1.74,1.74
+LUX,Luxembourg,2000,1.76,oecd,A,Normal value,1.76,1.76
+LUX,Luxembourg,2001,1.66,oecd,A,Normal value,1.66,1.66
+LUX,Luxembourg,2002,1.63,oecd,A,Normal value,1.63,1.63
+LUX,Luxembourg,2003,1.62,oecd,A,Normal value,1.62,1.62
+LUX,Luxembourg,2004,1.66,oecd,A,Normal value,1.66,1.66
+LUX,Luxembourg,2005,1.63,oecd,A,Normal value,1.63,1.63
+LUX,Luxembourg,2006,1.65,oecd,A,Normal value,1.65,1.65
+LUX,Luxembourg,2007,1.61,oecd,A,Normal value,1.61,1.61
+LUX,Luxembourg,2008,1.61,oecd,A,Normal value,1.61,1.61
+LUX,Luxembourg,2009,1.59,oecd,A,Normal value,1.59,1.59
+LUX,Luxembourg,2010,1.63,oecd,A,Normal value,1.63,1.63
+LUX,Luxembourg,2011,1.52,oecd,A,Normal value,1.52,1.52
+LUX,Luxembourg,2012,1.57,oecd,A,Normal value,1.57,1.57
+LUX,Luxembourg,2013,1.55,oecd,A,Normal value,1.55,1.55
+LUX,Luxembourg,2014,1.5,oecd,A,Normal value,1.5,1.5
+LUX,Luxembourg,2015,1.47,oecd,A,Normal value,1.47,1.47
+LUX,Luxembourg,2016,1.42,oecd,A,Normal value,1.42,1.41
+LUX,Luxembourg,2017,1.4,oecd,A,Normal value,1.4,1.39
+LUX,Luxembourg,2018,1.39,oecd,A,Normal value,1.39,1.38
+LUX,Luxembourg,2019,1.34,oecd,A,Normal value,1.34,1.34
+LUX,Luxembourg,2020,1.37,oecd,A,Normal value,1.37,1.36
+LUX,Luxembourg,2021,1.39,oecd,A,Normal value,1.39,1.38
+LUX,Luxembourg,2022,1.32,oecd,A,Normal value,1.32,1.31
+LUX,Luxembourg,2023,1.26,oecd,A,Normal value,1.26,1.25
+LUX,Luxembourg,2024,1.26,oecd,A,Normal value,1.26,1.25
+LVA,Latvia,1996,1.16,worldbank_gap,,,,1.16
+LVA,Latvia,1997,1.11,worldbank_gap,,,,1.11
+LVA,Latvia,1998,1.09,worldbank_gap,,,,1.09
+LVA,Latvia,1999,1.16,worldbank_gap,,,,1.16
+LVA,Latvia,2000,1.25,oecd,A,Normal value,1.25,1.25
+LVA,Latvia,2001,1.22,oecd,A,Normal value,1.22,1.22
+LVA,Latvia,2002,1.26,oecd,A,Normal value,1.26,1.26
+LVA,Latvia,2003,1.32,oecd,A,Normal value,1.32,1.32
+LVA,Latvia,2004,1.29,oecd,A,Normal value,1.29,1.29
+LVA,Latvia,2005,1.39,oecd,A,Normal value,1.39,1.39
+LVA,Latvia,2006,1.46,oecd,A,Normal value,1.46,1.46
+LVA,Latvia,2007,1.54,oecd,A,Normal value,1.54,1.54
+LVA,Latvia,2008,1.58,oecd,A,Normal value,1.58,1.58
+LVA,Latvia,2009,1.46,oecd,A,Normal value,1.46,1.46
+LVA,Latvia,2010,1.36,oecd,A,Normal value,1.36,1.36
+LVA,Latvia,2011,1.33,oecd,A,Normal value,1.33,1.33
+LVA,Latvia,2012,1.44,oecd,A,Normal value,1.44,1.44
+LVA,Latvia,2013,1.53,oecd,A,Normal value,1.53,1.52
+LVA,Latvia,2014,1.65,oecd,A,Normal value,1.65,1.65
+LVA,Latvia,2015,1.71,oecd,A,Normal value,1.71,1.7
+LVA,Latvia,2016,1.74,oecd,A,Normal value,1.74,1.74
+LVA,Latvia,2017,1.7,oecd,A,Normal value,1.7,1.69
+LVA,Latvia,2018,1.61,oecd,A,Normal value,1.61,1.6
+LVA,Latvia,2019,1.61,oecd,A,Normal value,1.61,1.61
+LVA,Latvia,2020,1.55,oecd,A,Normal value,1.55,1.55
+LVA,Latvia,2021,1.57,oecd,A,Normal value,1.57,1.57
+LVA,Latvia,2022,1.46,oecd,A,Normal value,1.46,1.47
+LVA,Latvia,2023,1.34,oecd,A,Normal value,1.34,1.36
+LVA,Latvia,2024,1.23,oecd,A,Normal value,1.23,1.24
+MEX,Mexico,1996,2.964,worldbank_gap,,,,2.964
+MEX,Mexico,1997,2.886,worldbank_gap,,,,2.886
+MEX,Mexico,1998,2.815,worldbank_gap,,,,2.815
+MEX,Mexico,1999,2.763,worldbank_gap,,,,2.763
+MEX,Mexico,2000,2.932,oecd,E,Estimated value,2.932,2.714
+MEX,Mexico,2001,2.827,oecd,E,Estimated value,2.827,2.671
+MEX,Mexico,2002,2.752,oecd,E,Estimated value,2.752,2.633
+MEX,Mexico,2003,2.663,oecd,E,Estimated value,2.663,2.579
+MEX,Mexico,2004,2.624,oecd,E,Estimated value,2.624,2.536
+MEX,Mexico,2005,2.587,oecd,E,Estimated value,2.587,2.495
+MEX,Mexico,2006,2.511,oecd,E,Estimated value,2.511,2.456
+MEX,Mexico,2007,2.621,oecd,E,Estimated value,2.621,2.421
+MEX,Mexico,2008,2.582,oecd,E,Estimated value,2.582,2.391
+MEX,Mexico,2009,2.511,oecd,E,Estimated value,2.511,2.364
+MEX,Mexico,2010,2.555,oecd,E,Estimated value,2.555,2.34
+MEX,Mexico,2011,2.47,oecd,E,Estimated value,2.47,2.317
+MEX,Mexico,2012,2.4,oecd,E,Estimated value,2.4,2.294
+MEX,Mexico,2013,2.374,oecd,E,Estimated value,2.374,2.269
+MEX,Mexico,2014,2.34,oecd,E,Estimated value,2.34,2.211
+MEX,Mexico,2015,2.232,oecd,E,Estimated value,2.232,2.137
+MEX,Mexico,2016,2.172,oecd,E,Estimated value,2.172,2.086
+MEX,Mexico,2017,2.11,oecd,E,Estimated value,2.11,2.041
+MEX,Mexico,2018,2.059,oecd,E,Estimated value,2.059,2.03
+MEX,Mexico,2019,2.0,oecd,E,Estimated value,2.0,2.02
+MEX,Mexico,2020,1.541,oecd,E,Estimated value,1.541,1.99
+MEX,Mexico,2021,1.787,oecd,E,Estimated value,1.787,1.97
+MEX,Mexico,2022,1.94,worldbank_gap,,,,1.94
+MEX,Mexico,2023,1.91,worldbank_gap,,,,1.91
+MEX,Mexico,2024,1.892,worldbank_gap,,,,1.892
+NLD,Netherlands,1996,1.53,oecd,A,Normal value,1.53,1.53
+NLD,Netherlands,1997,1.56,oecd,A,Normal value,1.56,1.56
+NLD,Netherlands,1998,1.63,oecd,A,Normal value,1.63,1.63
+NLD,Netherlands,1999,1.65,oecd,A,Normal value,1.65,1.65
+NLD,Netherlands,2000,1.72,oecd,A,Normal value,1.72,1.72
+NLD,Netherlands,2001,1.71,oecd,A,Normal value,1.71,1.71
+NLD,Netherlands,2002,1.73,oecd,A,Normal value,1.73,1.73
+NLD,Netherlands,2003,1.75,oecd,A,Normal value,1.75,1.75
+NLD,Netherlands,2004,1.72,oecd,A,Normal value,1.72,1.72
+NLD,Netherlands,2005,1.71,oecd,A,Normal value,1.71,1.71
+NLD,Netherlands,2006,1.72,oecd,A,Normal value,1.72,1.72
+NLD,Netherlands,2007,1.72,oecd,A,Normal value,1.72,1.72
+NLD,Netherlands,2008,1.77,oecd,A,Normal value,1.77,1.77
+NLD,Netherlands,2009,1.79,oecd,A,Normal value,1.79,1.79
+NLD,Netherlands,2010,1.79,oecd,A,Normal value,1.79,1.79
+NLD,Netherlands,2011,1.76,oecd,A,Normal value,1.76,1.76
+NLD,Netherlands,2012,1.72,oecd,A,Normal value,1.72,1.72
+NLD,Netherlands,2013,1.67,oecd,A,Normal value,1.67,1.68
+NLD,Netherlands,2014,1.71,oecd,A,Normal value,1.71,1.71
+NLD,Netherlands,2015,1.66,oecd,A,Normal value,1.66,1.66
+NLD,Netherlands,2016,1.66,oecd,A,Normal value,1.66,1.66
+NLD,Netherlands,2017,1.62,oecd,A,Normal value,1.62,1.62
+NLD,Netherlands,2018,1.59,oecd,A,Normal value,1.59,1.59
+NLD,Netherlands,2019,1.57,oecd,A,Normal value,1.57,1.57
+NLD,Netherlands,2020,1.55,oecd,A,Normal value,1.55,1.54
+NLD,Netherlands,2021,1.63,oecd,A,Normal value,1.63,1.62
+NLD,Netherlands,2022,1.49,oecd,A,Normal value,1.49,1.49
+NLD,Netherlands,2023,1.43,oecd,A,Normal value,1.43,1.43
+NLD,Netherlands,2024,1.43,oecd,A,Normal value,1.43,1.43
+NOR,Norway,1996,1.89,oecd,A,Normal value,1.89,1.89
+NOR,Norway,1997,1.86,oecd,A,Normal value,1.86,1.86
+NOR,Norway,1998,1.81,oecd,A,Normal value,1.81,1.81
+NOR,Norway,1999,1.85,oecd,A,Normal value,1.85,1.85
+NOR,Norway,2000,1.85,oecd,A,Normal value,1.85,1.85
+NOR,Norway,2001,1.78,oecd,A,Normal value,1.78,1.78
+NOR,Norway,2002,1.75,oecd,A,Normal value,1.75,1.75
+NOR,Norway,2003,1.8,oecd,A,Normal value,1.8,1.8
+NOR,Norway,2004,1.83,oecd,A,Normal value,1.83,1.83
+NOR,Norway,2005,1.84,oecd,A,Normal value,1.84,1.84
+NOR,Norway,2006,1.9,oecd,A,Normal value,1.9,1.9
+NOR,Norway,2007,1.9,oecd,A,Normal value,1.9,1.9
+NOR,Norway,2008,1.96,oecd,A,Normal value,1.96,1.96
+NOR,Norway,2009,1.98,oecd,A,Normal value,1.98,1.98
+NOR,Norway,2010,1.95,oecd,A,Normal value,1.95,1.95
+NOR,Norway,2011,1.88,oecd,A,Normal value,1.88,1.88
+NOR,Norway,2012,1.85,oecd,A,Normal value,1.85,1.85
+NOR,Norway,2013,1.78,oecd,A,Normal value,1.78,1.78
+NOR,Norway,2014,1.75,oecd,A,Normal value,1.75,1.75
+NOR,Norway,2015,1.73,oecd,A,Normal value,1.73,1.72
+NOR,Norway,2016,1.71,oecd,A,Normal value,1.71,1.71
+NOR,Norway,2017,1.63,oecd,A,Normal value,1.63,1.62
+NOR,Norway,2018,1.57,oecd,A,Normal value,1.57,1.56
+NOR,Norway,2019,1.54,oecd,A,Normal value,1.54,1.53
+NOR,Norway,2020,1.48,oecd,A,Normal value,1.48,1.48
+NOR,Norway,2021,1.56,oecd,A,Normal value,1.56,1.55
+NOR,Norway,2022,1.42,oecd,A,Normal value,1.42,1.41
+NOR,Norway,2023,1.41,oecd,A,Normal value,1.41,1.4
+NOR,Norway,2024,1.45,oecd,A,Normal value,1.45,1.45
+NZL,New Zealand,1996,1.94115,oecd,A,Normal value,1.94115,1.96
+NZL,New Zealand,1997,1.94486,oecd,A,Normal value,1.94486,1.96
+NZL,New Zealand,1998,1.87843,oecd,A,Normal value,1.87843,1.89
+NZL,New Zealand,1999,1.95386,oecd,A,Normal value,1.95386,1.97
+NZL,New Zealand,2000,1.98,oecd,A,Normal value,1.98,1.98
+NZL,New Zealand,2001,1.97,oecd,A,Normal value,1.97,1.97
+NZL,New Zealand,2002,1.89,oecd,A,Normal value,1.89,1.89
+NZL,New Zealand,2003,1.93,oecd,A,Normal value,1.93,1.93
+NZL,New Zealand,2004,1.98,oecd,A,Normal value,1.98,1.98
+NZL,New Zealand,2005,1.97,oecd,A,Normal value,1.97,1.97
+NZL,New Zealand,2006,2.01,oecd,A,Normal value,2.01,2.01
+NZL,New Zealand,2007,2.18,oecd,A,Normal value,2.18,2.18
+NZL,New Zealand,2008,2.19,oecd,A,Normal value,2.19,2.19
+NZL,New Zealand,2009,2.13,oecd,A,Normal value,2.13,2.13
+NZL,New Zealand,2010,2.17,oecd,A,Normal value,2.17,2.17
+NZL,New Zealand,2011,2.09,oecd,A,Normal value,2.09,2.09
+NZL,New Zealand,2012,2.1,oecd,A,Normal value,2.1,2.1
+NZL,New Zealand,2013,2.01,oecd,A,Normal value,2.01,2.01
+NZL,New Zealand,2014,1.92,oecd,A,Normal value,1.92,1.92
+NZL,New Zealand,2015,1.99,oecd,A,Normal value,1.99,1.99
+NZL,New Zealand,2016,1.87,oecd,A,Normal value,1.87,1.87
+NZL,New Zealand,2017,1.81,oecd,A,Normal value,1.81,1.81
+NZL,New Zealand,2018,1.71,oecd,A,Normal value,1.71,1.71
+NZL,New Zealand,2019,1.72,oecd,A,Normal value,1.72,1.72
+NZL,New Zealand,2020,1.62,oecd,A,Normal value,1.62,1.62
+NZL,New Zealand,2021,1.65,oecd,A,Normal value,1.65,1.65
+NZL,New Zealand,2022,1.67,oecd,A,Normal value,1.67,1.67
+NZL,New Zealand,2023,1.57,oecd,A,Normal value,1.57,1.57
+NZL,New Zealand,2024,1.57,oecd,A,Normal value,1.57,1.57
+POL,Poland,1996,1.59,oecd,A,Normal value,1.59,1.59
+POL,Poland,1997,1.51,oecd,A,Normal value,1.51,1.51
+POL,Poland,1998,1.44,oecd,A,Normal value,1.44,1.44
+POL,Poland,1999,1.37,oecd,A,Normal value,1.37,1.37
+POL,Poland,2000,1.37,oecd,A,Normal value,1.37,1.37
+POL,Poland,2001,1.31,oecd,A,Normal value,1.31,1.31
+POL,Poland,2002,1.25,oecd,A,Normal value,1.25,1.25
+POL,Poland,2003,1.22,oecd,A,Normal value,1.22,1.22
+POL,Poland,2004,1.23,oecd,A,Normal value,1.23,1.23
+POL,Poland,2005,1.24,oecd,A,Normal value,1.24,1.24
+POL,Poland,2006,1.27,oecd,A,Normal value,1.27,1.27
+POL,Poland,2007,1.31,oecd,A,Normal value,1.31,1.31
+POL,Poland,2008,1.39,oecd,A,Normal value,1.39,1.39
+POL,Poland,2009,1.4,oecd,A,Normal value,1.4,1.4
+POL,Poland,2010,1.38,oecd,A,Normal value,1.38,1.41
+POL,Poland,2011,1.3,oecd,A,Normal value,1.3,1.33
+POL,Poland,2012,1.3,oecd,A,Normal value,1.3,1.33
+POL,Poland,2013,1.3,oecd,A,Normal value,1.3,1.29
+POL,Poland,2014,1.33,oecd,A,Normal value,1.33,1.32
+POL,Poland,2015,1.33,oecd,A,Normal value,1.33,1.32
+POL,Poland,2016,1.39,oecd,A,Normal value,1.39,1.39
+POL,Poland,2017,1.49,oecd,A,Normal value,1.49,1.48
+POL,Poland,2018,1.46,oecd,A,Normal value,1.46,1.46
+POL,Poland,2019,1.44,oecd,A,Normal value,1.44,1.44
+POL,Poland,2020,1.4,oecd,E,Estimated value,1.4,1.39
+POL,Poland,2021,1.34,oecd,E,Estimated value,1.34,1.33
+POL,Poland,2022,1.29,oecd,B,Time series break,1.29,1.29
+POL,Poland,2023,1.2,oecd,E,Estimated value,1.2,1.2
+POL,Poland,2024,1.14,oecd,E,Estimated value,1.14,1.14
+PRT,Portugal,1996,1.44,oecd,A,Normal value,1.44,1.44
+PRT,Portugal,1997,1.47,oecd,A,Normal value,1.47,1.47
+PRT,Portugal,1998,1.47,oecd,A,Normal value,1.47,1.47
+PRT,Portugal,1999,1.5,oecd,A,Normal value,1.5,1.5
+PRT,Portugal,2000,1.55,oecd,A,Normal value,1.55,1.55
+PRT,Portugal,2001,1.45,oecd,A,Normal value,1.45,1.45
+PRT,Portugal,2002,1.46,oecd,A,Normal value,1.46,1.46
+PRT,Portugal,2003,1.44,oecd,A,Normal value,1.44,1.44
+PRT,Portugal,2004,1.4,oecd,A,Normal value,1.4,1.4
+PRT,Portugal,2005,1.41,oecd,A,Normal value,1.41,1.41
+PRT,Portugal,2006,1.37,oecd,A,Normal value,1.37,1.37
+PRT,Portugal,2007,1.35,oecd,A,Normal value,1.35,1.35
+PRT,Portugal,2008,1.39,oecd,A,Normal value,1.39,1.39
+PRT,Portugal,2009,1.34,oecd,A,Normal value,1.34,1.34
+PRT,Portugal,2010,1.39,oecd,A,Normal value,1.39,1.39
+PRT,Portugal,2011,1.35,oecd,A,Normal value,1.35,1.35
+PRT,Portugal,2012,1.28,oecd,A,Normal value,1.28,1.28
+PRT,Portugal,2013,1.21,oecd,A,Normal value,1.21,1.21
+PRT,Portugal,2014,1.23,oecd,A,Normal value,1.23,1.24
+PRT,Portugal,2015,1.31,oecd,A,Normal value,1.31,1.31
+PRT,Portugal,2016,1.36,oecd,A,Normal value,1.36,1.37
+PRT,Portugal,2017,1.38,oecd,A,Normal value,1.38,1.38
+PRT,Portugal,2018,1.42,oecd,A,Normal value,1.42,1.42
+PRT,Portugal,2019,1.43,oecd,A,Normal value,1.43,1.44
+PRT,Portugal,2020,1.41,oecd,A,Normal value,1.41,1.42
+PRT,Portugal,2021,1.35,oecd,A,Normal value,1.35,1.35
+PRT,Portugal,2022,1.42,oecd,A,Normal value,1.42,1.43
+PRT,Portugal,2023,1.44,oecd,A,Normal value,1.44,1.45
+PRT,Portugal,2024,1.4,oecd,A,Normal value,1.4,1.41
+SVK,Slovak Republic,1996,1.47,oecd,A,Normal value,1.47,1.47
+SVK,Slovak Republic,1997,1.43,oecd,A,Normal value,1.43,1.43
+SVK,Slovak Republic,1998,1.37,oecd,A,Normal value,1.37,1.37
+SVK,Slovak Republic,1999,1.33,oecd,A,Normal value,1.33,1.33
+SVK,Slovak Republic,2000,1.3,oecd,A,Normal value,1.3,1.3
+SVK,Slovak Republic,2001,1.2,oecd,A,Normal value,1.2,1.2
+SVK,Slovak Republic,2002,1.19,oecd,A,Normal value,1.19,1.19
+SVK,Slovak Republic,2003,1.2,oecd,A,Normal value,1.2,1.2
+SVK,Slovak Republic,2004,1.25,oecd,A,Normal value,1.25,1.25
+SVK,Slovak Republic,2005,1.27,oecd,A,Normal value,1.27,1.27
+SVK,Slovak Republic,2006,1.25,oecd,A,Normal value,1.25,1.25
+SVK,Slovak Republic,2007,1.27,oecd,A,Normal value,1.27,1.27
+SVK,Slovak Republic,2008,1.34,oecd,A,Normal value,1.34,1.34
+SVK,Slovak Republic,2009,1.44,oecd,A,Normal value,1.44,1.44
+SVK,Slovak Republic,2010,1.43,oecd,A,Normal value,1.43,1.43
+SVK,Slovak Republic,2011,1.45,oecd,A,Normal value,1.45,1.45
+SVK,Slovak Republic,2012,1.34,oecd,A,Normal value,1.34,1.34
+SVK,Slovak Republic,2013,1.35,oecd,A,Normal value,1.35,1.34
+SVK,Slovak Republic,2014,1.37,oecd,A,Normal value,1.37,1.37
+SVK,Slovak Republic,2015,1.41,oecd,A,Normal value,1.41,1.4
+SVK,Slovak Republic,2016,1.49,oecd,A,Normal value,1.49,1.48
+SVK,Slovak Republic,2017,1.53,oecd,A,Normal value,1.53,1.52
+SVK,Slovak Republic,2018,1.55,oecd,A,Normal value,1.55,1.54
+SVK,Slovak Republic,2019,1.57,oecd,A,Normal value,1.57,1.57
+SVK,Slovak Republic,2020,1.59,oecd,A,Normal value,1.59,1.59
+SVK,Slovak Republic,2021,1.63,oecd,A,Normal value,1.63,1.63
+SVK,Slovak Republic,2022,1.57,oecd,A,Normal value,1.57,1.57
+SVK,Slovak Republic,2023,1.49,oecd,A,Normal value,1.49,1.49
+SVK,Slovak Republic,2024,1.45,oecd,A,Normal value,1.45,1.46
+SVN,Slovenia,1996,1.28,oecd,A,Normal value,1.28,1.28
+SVN,Slovenia,1997,1.25,oecd,A,Normal value,1.25,1.25
+SVN,Slovenia,1998,1.23,oecd,A,Normal value,1.23,1.23
+SVN,Slovenia,1999,1.21,oecd,A,Normal value,1.21,1.21
+SVN,Slovenia,2000,1.26,oecd,A,Normal value,1.26,1.26
+SVN,Slovenia,2001,1.21,oecd,A,Normal value,1.21,1.21
+SVN,Slovenia,2002,1.21,oecd,A,Normal value,1.21,1.21
+SVN,Slovenia,2003,1.2,oecd,A,Normal value,1.2,1.2
+SVN,Slovenia,2004,1.25,oecd,A,Normal value,1.25,1.25
+SVN,Slovenia,2005,1.26,oecd,A,Normal value,1.26,1.26
+SVN,Slovenia,2006,1.31,oecd,A,Normal value,1.31,1.31
+SVN,Slovenia,2007,1.38,oecd,A,Normal value,1.38,1.38
+SVN,Slovenia,2008,1.53,oecd,A,Normal value,1.53,1.53
+SVN,Slovenia,2009,1.53,oecd,A,Normal value,1.53,1.53
+SVN,Slovenia,2010,1.57,oecd,A,Normal value,1.57,1.57
+SVN,Slovenia,2011,1.56,oecd,A,Normal value,1.56,1.56
+SVN,Slovenia,2012,1.58,oecd,A,Normal value,1.58,1.58
+SVN,Slovenia,2013,1.55,oecd,A,Normal value,1.55,1.55
+SVN,Slovenia,2014,1.58,oecd,A,Normal value,1.58,1.58
+SVN,Slovenia,2015,1.58,oecd,A,Normal value,1.58,1.57
+SVN,Slovenia,2016,1.59,oecd,A,Normal value,1.59,1.58
+SVN,Slovenia,2017,1.62,oecd,A,Normal value,1.62,1.62
+SVN,Slovenia,2018,1.61,oecd,A,Normal value,1.61,1.6
+SVN,Slovenia,2019,1.61,oecd,A,Normal value,1.61,1.61
+SVN,Slovenia,2020,1.59,oecd,A,Normal value,1.59,1.59
+SVN,Slovenia,2021,1.64,oecd,A,Normal value,1.64,1.64
+SVN,Slovenia,2022,1.54,oecd,A,Normal value,1.54,1.55
+SVN,Slovenia,2023,1.51,oecd,A,Normal value,1.51,1.51
+SVN,Slovenia,2024,1.52,oecd,A,Normal value,1.52,1.52
+SWE,Sweden,1996,1.6,oecd,A,Normal value,1.6,1.6
+SWE,Sweden,1997,1.52,oecd,A,Normal value,1.52,1.52
+SWE,Sweden,1998,1.5,oecd,A,Normal value,1.5,1.5
+SWE,Sweden,1999,1.5,oecd,A,Normal value,1.5,1.5
+SWE,Sweden,2000,1.54,oecd,A,Normal value,1.54,1.54
+SWE,Sweden,2001,1.57,oecd,A,Normal value,1.57,1.57
+SWE,Sweden,2002,1.65,oecd,A,Normal value,1.65,1.65
+SWE,Sweden,2003,1.71,oecd,A,Normal value,1.71,1.71
+SWE,Sweden,2004,1.75,oecd,A,Normal value,1.75,1.75
+SWE,Sweden,2005,1.77,oecd,A,Normal value,1.77,1.77
+SWE,Sweden,2006,1.85,oecd,A,Normal value,1.85,1.85
+SWE,Sweden,2007,1.88,oecd,A,Normal value,1.88,1.88
+SWE,Sweden,2008,1.91,oecd,A,Normal value,1.91,1.91
+SWE,Sweden,2009,1.94,oecd,A,Normal value,1.94,1.94
+SWE,Sweden,2010,1.98,oecd,A,Normal value,1.98,1.98
+SWE,Sweden,2011,1.9,oecd,A,Normal value,1.9,1.9
+SWE,Sweden,2012,1.91,oecd,A,Normal value,1.91,1.91
+SWE,Sweden,2013,1.88,oecd,A,Normal value,1.88,1.89
+SWE,Sweden,2014,1.88,oecd,A,Normal value,1.88,1.88
+SWE,Sweden,2015,1.85,oecd,A,Normal value,1.85,1.85
+SWE,Sweden,2016,1.86,oecd,A,Normal value,1.86,1.85
+SWE,Sweden,2017,1.79,oecd,A,Normal value,1.79,1.78
+SWE,Sweden,2018,1.76,oecd,A,Normal value,1.76,1.76
+SWE,Sweden,2019,1.72,oecd,A,Normal value,1.72,1.71
+SWE,Sweden,2020,1.68,oecd,A,Normal value,1.68,1.67
+SWE,Sweden,2021,1.69,oecd,A,Normal value,1.69,1.67
+SWE,Sweden,2022,1.54,oecd,A,Normal value,1.54,1.53
+SWE,Sweden,2023,1.46,oecd,A,Normal value,1.46,1.45
+SWE,Sweden,2024,1.44,oecd,A,Normal value,1.44,1.43
+TUR,Türkiye,1996,2.779,worldbank_gap,,,,2.779
+TUR,Türkiye,1997,2.744,worldbank_gap,,,,2.744
+TUR,Türkiye,1998,2.707,worldbank_gap,,,,2.707
+TUR,Türkiye,1999,2.63,worldbank_gap,,,,2.63
+TUR,Türkiye,2000,2.487,worldbank_gap,,,,2.487
+TUR,Türkiye,2001,2.392,worldbank_gap,,,,2.392
+TUR,Türkiye,2002,2.268,worldbank_gap,,,,2.268
+TUR,Türkiye,2003,2.202,worldbank_gap,,,,2.202
+TUR,Türkiye,2004,2.197,worldbank_gap,,,,2.197
+TUR,Türkiye,2005,2.197,worldbank_gap,,,,2.197
+TUR,Türkiye,2006,2.193,worldbank_gap,,,,2.193
+TUR,Türkiye,2007,2.16,worldbank_gap,,,,2.16
+TUR,Türkiye,2008,2.1,oecd,A,Normal value,2.1,2.15
+TUR,Türkiye,2009,2.0998985555903222,oecd,A,Normal value,2.0998985555903222,2.1
+TUR,Türkiye,2010,2.0801795493176245,oecd,A,Normal value,2.0801795493176245,2.08
+TUR,Türkiye,2011,2.047192294211247,oecd,A,Normal value,2.047192294211247,2.05
+TUR,Türkiye,2012,2.108610408590648,oecd,A,Normal value,2.108610408590648,2.11
+TUR,Türkiye,2013,2.10681139654783,oecd,A,Normal value,2.10681139654783,2.11
+TUR,Türkiye,2014,2.17,oecd,A,Normal value,2.17,2.19
+TUR,Türkiye,2015,2.14,oecd,A,Normal value,2.14,2.16
+TUR,Türkiye,2016,2.11,oecd,A,Normal value,2.11,2.11
+TUR,Türkiye,2017,2.07,oecd,A,Normal value,2.07,2.08
+TUR,Türkiye,2018,2.0,oecd,A,Normal value,2.0,2.0
+TUR,Türkiye,2019,1.88,oecd,A,Normal value,1.88,1.89
+TUR,Türkiye,2020,1.76,oecd,A,Normal value,1.76,1.77
+TUR,Türkiye,2021,1.7096390620045836,oecd,A,Normal value,1.7096390620045836,1.71
+TUR,Türkiye,2022,1.63,oecd,A,Normal value,1.63,1.63
+TUR,Türkiye,2023,1.509347084701664,oecd,A,Normal value,1.509347084701664,1.51
+TUR,Türkiye,2024,1.49,oecd,A,Normal value,1.49,1.48
+USA,United States,1996,1.976,worldbank_gap,,,,1.976
+USA,United States,1997,1.971,worldbank_gap,,,,1.971
+USA,United States,1998,1.999,worldbank_gap,,,,1.999
+USA,United States,1999,2.0075,worldbank_gap,,,,2.0075
+USA,United States,2000,2.056,worldbank_gap,,,,2.056
+USA,United States,2001,2.0305,oecd,A,Normal value,2.0305,2.0305
+USA,United States,2002,2.0205,oecd,A,Normal value,2.0205,2.0205
+USA,United States,2003,2.0475,oecd,A,Normal value,2.0475,2.0475
+USA,United States,2004,2.0515,oecd,A,Normal value,2.0515,2.0515
+USA,United States,2005,2.057,oecd,A,Normal value,2.057,2.057
+USA,United States,2006,2.108,oecd,A,Normal value,2.108,2.108
+USA,United States,2007,2.12,oecd,A,Normal value,2.12,2.12
+USA,United States,2008,2.072,oecd,A,Normal value,2.072,2.072
+USA,United States,2009,2.002,oecd,A,Normal value,2.002,2.002
+USA,United States,2010,1.931,oecd,A,Normal value,1.931,1.931
+USA,United States,2011,1.8945,oecd,A,Normal value,1.8945,1.8945
+USA,United States,2012,1.8805,oecd,A,Normal value,1.8805,1.8805
+USA,United States,2013,1.8575,oecd,A,Normal value,1.8575,1.8575
+USA,United States,2014,1.8625,oecd,A,Normal value,1.8625,1.8625
+USA,United States,2015,1.8435,oecd,A,Normal value,1.8435,1.8435
+USA,United States,2016,1.8205,oecd,A,Normal value,1.8205,1.8205
+USA,United States,2017,1.7655,oecd,A,Normal value,1.7655,1.7655
+USA,United States,2018,1.7295,oecd,A,Normal value,1.7295,1.7295
+USA,United States,2019,1.706,oecd,A,Normal value,1.706,1.706
+USA,United States,2020,1.6415,oecd,A,Normal value,1.6415,1.6415
+USA,United States,2021,1.664,oecd,A,Normal value,1.664,1.664
+USA,United States,2022,1.6565,oecd,A,Normal value,1.6565,1.6565
+USA,United States,2023,1.621,oecd,A,Normal value,1.621,1.6165
+USA,United States,2024,1.6265,worldbank_gap,,,,1.6265
