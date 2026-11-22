@@ -1,0 +1,953 @@
+country_code,country,year,family_spending_total_pct_gdp
+AUS,Australia,1996,2.841
+AUS,Australia,1997,2.743
+AUS,Australia,1998,2.645
+AUS,Australia,1999,2.668
+AUS,Australia,2000,2.897
+AUS,Australia,2001,2.937
+AUS,Australia,2002,2.787
+AUS,Australia,2003,3.188
+AUS,Australia,2004,2.865
+AUS,Australia,2005,2.738
+AUS,Australia,2006,2.58
+AUS,Australia,2007,2.437
+AUS,Australia,2008,3.277
+AUS,Australia,2009,2.666
+AUS,Australia,2010,2.56
+AUS,Australia,2011,2.577
+AUS,Australia,2012,2.757
+AUS,Australia,2013,2.715
+AUS,Australia,2014,2.765
+AUS,Australia,2015,2.691
+AUS,Australia,2016,2.435
+AUS,Australia,2017,2.331
+AUS,Australia,2018,2.244
+AUS,Australia,2019,2.357
+AUS,Australia,2020,2.391
+AUS,Australia,2021,1.992
+AUS,Australia,2022,1.889
+AUS,Australia,2023,1.889
+AUT,Austria,1996,3.166
+AUT,Austria,1997,2.96
+AUT,Austria,1998,2.713
+AUT,Austria,1999,2.822
+AUT,Austria,2000,2.946
+AUT,Austria,2001,2.872
+AUT,Austria,2002,2.917
+AUT,Austria,2003,3.03
+AUT,Austria,2004,2.986
+AUT,Austria,2005,2.908
+AUT,Austria,2006,2.795
+AUT,Austria,2007,2.664
+AUT,Austria,2008,2.731
+AUT,Austria,2009,2.94
+AUT,Austria,2010,2.971
+AUT,Austria,2011,2.714
+AUT,Austria,2012,2.664
+AUT,Austria,2013,2.683
+AUT,Austria,2014,2.645
+AUT,Austria,2015,2.678
+AUT,Austria,2016,2.665
+AUT,Austria,2017,2.622
+AUT,Austria,2018,2.562
+AUT,Austria,2019,2.524
+AUT,Austria,2020,2.877
+AUT,Austria,2021,2.59
+AUT,Austria,2022,2.59
+AUT,Austria,2023,2.59
+BEL,Belgium,1996,2.265
+BEL,Belgium,1997,2.374
+BEL,Belgium,1998,2.727
+BEL,Belgium,1999,2.679
+BEL,Belgium,2000,2.468
+BEL,Belgium,2001,2.569
+BEL,Belgium,2002,2.606
+BEL,Belgium,2003,2.661
+BEL,Belgium,2004,2.611
+BEL,Belgium,2005,2.586
+BEL,Belgium,2006,2.586
+BEL,Belgium,2007,2.642
+BEL,Belgium,2008,2.675
+BEL,Belgium,2009,2.836
+BEL,Belgium,2010,2.83
+BEL,Belgium,2011,2.843
+BEL,Belgium,2012,2.793
+BEL,Belgium,2013,2.832
+BEL,Belgium,2014,2.846
+BEL,Belgium,2015,2.785
+BEL,Belgium,2016,2.776
+BEL,Belgium,2017,2.754
+BEL,Belgium,2018,2.729
+BEL,Belgium,2019,2.733
+BEL,Belgium,2020,2.99
+BEL,Belgium,2021,2.803
+BEL,Belgium,2022,2.803
+BEL,Belgium,2023,2.803
+CAN,Canada,1996,0.842
+CAN,Canada,1997,0.813
+CAN,Canada,1998,0.826
+CAN,Canada,1999,0.84
+CAN,Canada,2000,0.883
+CAN,Canada,2001,1.019
+CAN,Canada,2002,1.05
+CAN,Canada,2003,1.056
+CAN,Canada,2004,1.07
+CAN,Canada,2005,1.062
+CAN,Canada,2006,1.186
+CAN,Canada,2007,1.22
+CAN,Canada,2008,1.218
+CAN,Canada,2009,1.311
+CAN,Canada,2010,1.263
+CAN,Canada,2011,1.224
+CAN,Canada,2012,1.231
+CAN,Canada,2013,1.197
+CAN,Canada,2014,1.171
+CAN,Canada,2015,1.555
+CAN,Canada,2016,1.717
+CAN,Canada,2017,1.658
+CAN,Canada,2018,1.655
+CAN,Canada,2019,1.758
+CAN,Canada,2020,1.735
+CAN,Canada,2021,1.571
+CAN,Canada,2022,1.567
+CAN,Canada,2023,1.567
+CHE,Switzerland,1996,1.267
+CHE,Switzerland,1997,1.276
+CHE,Switzerland,1998,1.376
+CHE,Switzerland,1999,1.374
+CHE,Switzerland,2000,1.328
+CHE,Switzerland,2001,1.348
+CHE,Switzerland,2002,1.43
+CHE,Switzerland,2003,1.433
+CHE,Switzerland,2004,1.394
+CHE,Switzerland,2005,1.407
+CHE,Switzerland,2006,1.393
+CHE,Switzerland,2007,1.337
+CHE,Switzerland,2008,1.267
+CHE,Switzerland,2009,1.381
+CHE,Switzerland,2010,1.391
+CHE,Switzerland,2011,1.38
+CHE,Switzerland,2012,1.412
+CHE,Switzerland,2013,1.423
+CHE,Switzerland,2014,1.483
+CHE,Switzerland,2015,1.628
+CHE,Switzerland,2016,1.611
+CHE,Switzerland,2017,1.624
+CHE,Switzerland,2018,1.596
+CHE,Switzerland,2019,1.642
+CHE,Switzerland,2020,1.745
+CHE,Switzerland,2021,1.675
+CHE,Switzerland,2022,1.675
+CHE,Switzerland,2023,1.675
+CHL,Chile,1996,0.438
+CHL,Chile,1997,0.452
+CHL,Chile,1998,0.493
+CHL,Chile,1999,0.709
+CHL,Chile,2000,1.133
+CHL,Chile,2001,1.004
+CHL,Chile,2002,1.014
+CHL,Chile,2003,0.985
+CHL,Chile,2004,0.978
+CHL,Chile,2005,0.841
+CHL,Chile,2006,0.824
+CHL,Chile,2007,0.954
+CHL,Chile,2008,1.15
+CHL,Chile,2009,1.683
+CHL,Chile,2010,1.49
+CHL,Chile,2011,1.31
+CHL,Chile,2012,1.367
+CHL,Chile,2013,1.415
+CHL,Chile,2014,1.533
+CHL,Chile,2015,1.712
+CHL,Chile,2016,1.794
+CHL,Chile,2017,1.776
+CHL,Chile,2018,1.74
+CHL,Chile,2019,1.747
+CHL,Chile,2020,3.217
+CHL,Chile,2021,8.192
+CHL,Chile,2022,1.576
+CHL,Chile,2023,1.768
+CZE,Czechia,1996,1.706
+CZE,Czechia,1997,1.642
+CZE,Czechia,1998,1.804
+CZE,Czechia,1999,1.807
+CZE,Czechia,2000,1.758
+CZE,Czechia,2001,1.691
+CZE,Czechia,2002,1.739
+CZE,Czechia,2003,1.661
+CZE,Czechia,2004,1.727
+CZE,Czechia,2005,1.98
+CZE,Czechia,2006,1.928
+CZE,Czechia,2007,2.162
+CZE,Czechia,2008,2.227
+CZE,Czechia,2009,2.345
+CZE,Czechia,2010,2.265
+CZE,Czechia,2011,2.098
+CZE,Czechia,2012,2.173
+CZE,Czechia,2013,2.167
+CZE,Czechia,2014,2.062
+CZE,Czechia,2015,2.001
+CZE,Czechia,2016,1.962
+CZE,Czechia,2017,1.963
+CZE,Czechia,2018,2.072
+CZE,Czechia,2019,2.063
+CZE,Czechia,2020,2.317
+CZE,Czechia,2021,2.209
+CZE,Czechia,2022,2.209
+CZE,Czechia,2023,2.209
+DEU,Germany,1996,1.99
+DEU,Germany,1997,2.036
+DEU,Germany,1998,2.024
+DEU,Germany,1999,2.056
+DEU,Germany,2000,2.035
+DEU,Germany,2001,1.988
+DEU,Germany,2002,2.057
+DEU,Germany,2003,2.06
+DEU,Germany,2004,2.02
+DEU,Germany,2005,2.013
+DEU,Germany,2006,1.707
+DEU,Germany,2007,1.783
+DEU,Germany,2008,1.866
+DEU,Germany,2009,2.126
+DEU,Germany,2010,2.136
+DEU,Germany,2011,2.091
+DEU,Germany,2012,2.115
+DEU,Germany,2013,2.161
+DEU,Germany,2014,2.173
+DEU,Germany,2015,2.21
+DEU,Germany,2016,2.261
+DEU,Germany,2017,2.272
+DEU,Germany,2018,2.32
+DEU,Germany,2019,2.37
+DEU,Germany,2020,2.745
+DEU,Germany,2021,2.645
+DEU,Germany,2022,2.645
+DEU,Germany,2023,2.645
+DNK,Denmark,1996,3.711
+DNK,Denmark,1997,3.642
+DNK,Denmark,1998,3.469
+DNK,Denmark,1999,3.484
+DNK,Denmark,2000,3.398
+DNK,Denmark,2001,3.461
+DNK,Denmark,2002,3.553
+DNK,Denmark,2003,3.666
+DNK,Denmark,2004,3.566
+DNK,Denmark,2005,3.491
+DNK,Denmark,2006,3.448
+DNK,Denmark,2007,3.666
+DNK,Denmark,2008,3.708
+DNK,Denmark,2009,4.042
+DNK,Denmark,2010,3.889
+DNK,Denmark,2011,3.918
+DNK,Denmark,2012,3.808
+DNK,Denmark,2013,3.721
+DNK,Denmark,2014,3.62
+DNK,Denmark,2015,3.53
+DNK,Denmark,2016,3.489
+DNK,Denmark,2017,3.404
+DNK,Denmark,2018,3.387
+DNK,Denmark,2019,3.323
+DNK,Denmark,2020,3.402
+DNK,Denmark,2021,3.146
+DNK,Denmark,2022,3.146
+DNK,Denmark,2023,3.146
+ESP,Spain,1996,0.472
+ESP,Spain,1997,0.455
+ESP,Spain,1998,0.803
+ESP,Spain,1999,0.791
+ESP,Spain,2000,0.887
+ESP,Spain,2001,0.849
+ESP,Spain,2002,0.861
+ESP,Spain,2003,1.01
+ESP,Spain,2004,1.035
+ESP,Spain,2005,1.111
+ESP,Spain,2006,1.136
+ESP,Spain,2007,1.185
+ESP,Spain,2008,1.283
+ESP,Spain,2009,1.432
+ESP,Spain,2010,1.42
+ESP,Spain,2011,1.335
+ESP,Spain,2012,1.299
+ESP,Spain,2013,1.306
+ESP,Spain,2014,1.268
+ESP,Spain,2015,1.227
+ESP,Spain,2016,1.198
+ESP,Spain,2017,1.215
+ESP,Spain,2018,1.228
+ESP,Spain,2019,1.281
+ESP,Spain,2020,1.524
+ESP,Spain,2021,1.482
+ESP,Spain,2022,1.482
+ESP,Spain,2023,1.482
+EST,Estonia,1996,1.738
+EST,Estonia,1997,1.738
+EST,Estonia,1998,1.738
+EST,Estonia,1999,1.738
+EST,Estonia,2000,1.746
+EST,Estonia,2001,1.605
+EST,Estonia,2002,1.575
+EST,Estonia,2003,1.422
+EST,Estonia,2004,1.837
+EST,Estonia,2005,1.738
+EST,Estonia,2006,3.115
+EST,Estonia,2007,1.611
+EST,Estonia,2008,2.103
+EST,Estonia,2009,2.56
+EST,Estonia,2010,2.557
+EST,Estonia,2011,2.223
+EST,Estonia,2012,2.02
+EST,Estonia,2013,1.829
+EST,Estonia,2014,2.257
+EST,Estonia,2015,2.736
+EST,Estonia,2016,2.845
+EST,Estonia,2017,2.767
+EST,Estonia,2018,3.058
+EST,Estonia,2019,3.128
+EST,Estonia,2020,3.286
+EST,Estonia,2021,2.995
+EST,Estonia,2022,2.995
+EST,Estonia,2023,2.995
+FIN,Finland,1996,3.679
+FIN,Finland,1997,3.441
+FIN,Finland,1998,3.246
+FIN,Finland,1999,3.13
+FIN,Finland,2000,2.931
+FIN,Finland,2001,2.819
+FIN,Finland,2002,2.8
+FIN,Finland,2003,2.812
+FIN,Finland,2004,2.821
+FIN,Finland,2005,2.835
+FIN,Finland,2006,2.805
+FIN,Finland,2007,2.717
+FIN,Finland,2008,2.781
+FIN,Finland,2009,3.124
+FIN,Finland,2010,3.102
+FIN,Finland,2011,3.079
+FIN,Finland,2012,3.184
+FIN,Finland,2013,3.211
+FIN,Finland,2014,3.18
+FIN,Finland,2015,3.103
+FIN,Finland,2016,3.028
+FIN,Finland,2017,2.885
+FIN,Finland,2018,2.889
+FIN,Finland,2019,2.906
+FIN,Finland,2020,3.019
+FIN,Finland,2021,3.09
+FIN,Finland,2022,3.09
+FIN,Finland,2023,3.09
+FRA,France,1996,2.677
+FRA,France,1997,2.73
+FRA,France,1998,3.303
+FRA,France,1999,3.283
+FRA,France,2000,3.016
+FRA,France,2001,2.945
+FRA,France,2002,2.934
+FRA,France,2003,2.988
+FRA,France,2004,3.017
+FRA,France,2005,2.941
+FRA,France,2006,2.852
+FRA,France,2007,2.827
+FRA,France,2008,2.81
+FRA,France,2009,3.002
+FRA,France,2010,2.92
+FRA,France,2011,2.861
+FRA,France,2012,2.911
+FRA,France,2013,2.974
+FRA,France,2014,2.979
+FRA,France,2015,2.924
+FRA,France,2016,2.891
+FRA,France,2017,2.864
+FRA,France,2018,2.797
+FRA,France,2019,2.719
+FRA,France,2020,2.912
+FRA,France,2021,2.655
+FRA,France,2022,2.628
+FRA,France,2023,2.628
+GBR,United Kingdom,1996,1.987
+GBR,United Kingdom,1997,1.933
+GBR,United Kingdom,1998,2.421
+GBR,United Kingdom,1999,2.272
+GBR,United Kingdom,2000,2.385
+GBR,United Kingdom,2001,2.473
+GBR,United Kingdom,2002,2.531
+GBR,United Kingdom,2003,2.794
+GBR,United Kingdom,2004,2.875
+GBR,United Kingdom,2005,2.838
+GBR,United Kingdom,2006,2.836
+GBR,United Kingdom,2007,3.111
+GBR,United Kingdom,2008,3.332
+GBR,United Kingdom,2009,3.681
+GBR,United Kingdom,2010,3.927
+GBR,United Kingdom,2011,3.848
+GBR,United Kingdom,2012,3.885
+GBR,United Kingdom,2013,3.654
+GBR,United Kingdom,2014,3.485
+GBR,United Kingdom,2015,3.439
+GBR,United Kingdom,2016,3.319
+GBR,United Kingdom,2017,3.218
+GBR,United Kingdom,2018,3.012
+GBR,United Kingdom,2019,2.435
+GBR,United Kingdom,2020,2.385
+GBR,United Kingdom,2021,2.027
+GBR,United Kingdom,2022,1.854
+GBR,United Kingdom,2023,1.854
+GRC,Greece,1996,1.001
+GRC,Greece,1997,0.955
+GRC,Greece,1998,0.999
+GRC,Greece,1999,0.947
+GRC,Greece,2000,0.849
+GRC,Greece,2001,0.782
+GRC,Greece,2002,0.747
+GRC,Greece,2003,0.778
+GRC,Greece,2004,0.797
+GRC,Greece,2005,0.797
+GRC,Greece,2006,0.752
+GRC,Greece,2007,0.853
+GRC,Greece,2008,0.851
+GRC,Greece,2009,0.967
+GRC,Greece,2010,0.981
+GRC,Greece,2011,1.021
+GRC,Greece,2012,1.193
+GRC,Greece,2013,1.342
+GRC,Greece,2014,1.384
+GRC,Greece,2015,1.287
+GRC,Greece,2016,1.265
+GRC,Greece,2017,1.645
+GRC,Greece,2018,1.867
+GRC,Greece,2019,1.562
+GRC,Greece,2020,1.664
+GRC,Greece,2021,1.687
+GRC,Greece,2022,1.687
+GRC,Greece,2023,1.687
+HUN,Hungary,1996,3.123
+HUN,Hungary,1997,3.123
+HUN,Hungary,1998,3.123
+HUN,Hungary,1999,3.123
+HUN,Hungary,2000,2.99
+HUN,Hungary,2001,2.874
+HUN,Hungary,2002,2.945
+HUN,Hungary,2003,3.213
+HUN,Hungary,2004,2.951
+HUN,Hungary,2005,2.997
+HUN,Hungary,2006,3.262
+HUN,Hungary,2007,3.219
+HUN,Hungary,2008,3.243
+HUN,Hungary,2009,3.394
+HUN,Hungary,2010,3.367
+HUN,Hungary,2011,3.168
+HUN,Hungary,2012,3.068
+HUN,Hungary,2013,2.971
+HUN,Hungary,2014,2.873
+HUN,Hungary,2015,2.712
+HUN,Hungary,2016,2.654
+HUN,Hungary,2017,2.584
+HUN,Hungary,2018,2.495
+HUN,Hungary,2019,2.372
+HUN,Hungary,2020,2.495
+HUN,Hungary,2021,2.321
+HUN,Hungary,2022,2.321
+HUN,Hungary,2023,2.321
+IRL,Ireland,1996,2.158
+IRL,Ireland,1997,2.066
+IRL,Ireland,1998,2.096
+IRL,Ireland,1999,2.052
+IRL,Ireland,2000,1.95
+IRL,Ireland,2001,2.192
+IRL,Ireland,2002,2.545
+IRL,Ireland,2003,2.66
+IRL,Ireland,2004,2.637
+IRL,Ireland,2005,2.555
+IRL,Ireland,2006,2.593
+IRL,Ireland,2007,2.703
+IRL,Ireland,2008,3.182
+IRL,Ireland,2009,3.686
+IRL,Ireland,2010,3.428
+IRL,Ireland,2011,3.201
+IRL,Ireland,2012,3.137
+IRL,Ireland,2013,2.871
+IRL,Ireland,2014,2.584
+IRL,Ireland,2015,1.923
+IRL,Ireland,2016,1.94
+IRL,Ireland,2017,1.784
+IRL,Ireland,2018,1.699
+IRL,Ireland,2019,1.609
+IRL,Ireland,2020,1.511
+IRL,Ireland,2021,1.334
+IRL,Ireland,2022,1.334
+IRL,Ireland,2023,1.334
+ISL,Iceland,1996,2.433
+ISL,Iceland,1997,2.32
+ISL,Iceland,1998,2.209
+ISL,Iceland,1999,2.182
+ISL,Iceland,2000,2.123
+ISL,Iceland,2001,2.386
+ISL,Iceland,2002,2.58
+ISL,Iceland,2003,2.945
+ISL,Iceland,2004,2.984
+ISL,Iceland,2005,2.857
+ISL,Iceland,2006,2.963
+ISL,Iceland,2007,3.33
+ISL,Iceland,2008,3.422
+ISL,Iceland,2009,3.645
+ISL,Iceland,2010,3.521
+ISL,Iceland,2011,3.272
+ISL,Iceland,2012,3.352
+ISL,Iceland,2013,3.429
+ISL,Iceland,2014,3.518
+ISL,Iceland,2015,3.285
+ISL,Iceland,2016,3.194
+ISL,Iceland,2017,3.222
+ISL,Iceland,2018,3.313
+ISL,Iceland,2019,3.362
+ISL,Iceland,2020,3.936
+ISL,Iceland,2021,3.82
+ISL,Iceland,2022,3.82
+ISL,Iceland,2023,3.82
+ISR,Israel,1996,2.493
+ISR,Israel,1997,2.436
+ISR,Israel,1998,2.402
+ISR,Israel,1999,2.443
+ISR,Israel,2000,2.331
+ISR,Israel,2001,2.489
+ISR,Israel,2002,2.34
+ISR,Israel,2003,2.14
+ISR,Israel,2004,1.892
+ISR,Israel,2005,1.758
+ISR,Israel,2006,1.799
+ISR,Israel,2007,1.735
+ISR,Israel,2008,1.799
+ISR,Israel,2009,1.88
+ISR,Israel,2010,1.968
+ISR,Israel,2011,1.902
+ISR,Israel,2012,1.943
+ISR,Israel,2013,1.948
+ISR,Israel,2014,1.798
+ISR,Israel,2015,1.842
+ISR,Israel,2016,1.893
+ISR,Israel,2017,2.226
+ISR,Israel,2018,2.103
+ISR,Israel,2019,2.089
+ISR,Israel,2020,2.044
+ISR,Israel,2021,1.897
+ISR,Israel,2022,1.802
+ISR,Israel,2023,1.886
+ITA,Italy,1996,0.618
+ITA,Italy,1997,0.665
+ITA,Italy,1998,1.072
+ITA,Italy,1999,1.163
+ITA,Italy,2000,1.166
+ITA,Italy,2001,1.212
+ITA,Italy,2002,1.113
+ITA,Italy,2003,1.196
+ITA,Italy,2004,1.213
+ITA,Italy,2005,1.2
+ITA,Italy,2006,1.28
+ITA,Italy,2007,1.267
+ITA,Italy,2008,1.316
+ITA,Italy,2009,1.468
+ITA,Italy,2010,1.315
+ITA,Italy,2011,1.313
+ITA,Italy,2012,1.37
+ITA,Italy,2013,1.405
+ITA,Italy,2014,1.396
+ITA,Italy,2015,1.386
+ITA,Italy,2016,1.37
+ITA,Italy,2017,1.402
+ITA,Italy,2018,1.404
+ITA,Italy,2019,1.407
+ITA,Italy,2020,1.514
+ITA,Italy,2021,1.425
+ITA,Italy,2022,1.425
+ITA,Italy,2023,1.425
+JPN,Japan,1996,0.455
+JPN,Japan,1997,0.451
+JPN,Japan,1998,0.466
+JPN,Japan,1999,0.528
+JPN,Japan,2000,0.539
+JPN,Japan,2001,0.594
+JPN,Japan,2002,0.627
+JPN,Japan,2003,0.63
+JPN,Japan,2004,0.673
+JPN,Japan,2005,0.704
+JPN,Japan,2006,0.686
+JPN,Japan,2007,0.686
+JPN,Japan,2008,0.737
+JPN,Japan,2009,0.803
+JPN,Japan,2010,1.127
+JPN,Japan,2011,1.185
+JPN,Japan,2012,1.134
+JPN,Japan,2013,1.13
+JPN,Japan,2014,1.177
+JPN,Japan,2015,1.409
+JPN,Japan,2016,1.471
+JPN,Japan,2017,1.561
+JPN,Japan,2018,1.626
+JPN,Japan,2019,1.748
+JPN,Japan,2020,1.98
+JPN,Japan,2021,2.235
+JPN,Japan,2022,1.975
+JPN,Japan,2023,1.975
+LTU,Lithuania,1996,0.814
+LTU,Lithuania,1997,0.987
+LTU,Lithuania,1998,1.264
+LTU,Lithuania,1999,1.391
+LTU,Lithuania,2000,1.324
+LTU,Lithuania,2001,1.169
+LTU,Lithuania,2002,1.096
+LTU,Lithuania,2003,1.011
+LTU,Lithuania,2004,1.121
+LTU,Lithuania,2005,1.722
+LTU,Lithuania,2006,1.66
+LTU,Lithuania,2007,1.658
+LTU,Lithuania,2008,2.316
+LTU,Lithuania,2009,3.451
+LTU,Lithuania,2010,2.695
+LTU,Lithuania,2011,2.184
+LTU,Lithuania,2012,1.802
+LTU,Lithuania,2013,1.588
+LTU,Lithuania,2014,1.581
+LTU,Lithuania,2015,1.624
+LTU,Lithuania,2016,1.714
+LTU,Lithuania,2017,1.779
+LTU,Lithuania,2018,2.248
+LTU,Lithuania,2019,2.441
+LTU,Lithuania,2020,3.006
+LTU,Lithuania,2021,2.815
+LTU,Lithuania,2022,2.815
+LTU,Lithuania,2023,2.815
+LUX,Luxembourg,1996,2.621
+LUX,Luxembourg,1997,2.54
+LUX,Luxembourg,1998,2.835
+LUX,Luxembourg,1999,2.987
+LUX,Luxembourg,2000,2.983
+LUX,Luxembourg,2001,3.057
+LUX,Luxembourg,2002,3.366
+LUX,Luxembourg,2003,3.74
+LUX,Luxembourg,2004,3.657
+LUX,Luxembourg,2005,3.569
+LUX,Luxembourg,2006,3.347
+LUX,Luxembourg,2007,2.929
+LUX,Luxembourg,2008,3.532
+LUX,Luxembourg,2009,3.766
+LUX,Luxembourg,2010,3.615
+LUX,Luxembourg,2011,3.382
+LUX,Luxembourg,2012,3.39
+LUX,Luxembourg,2013,3.312
+LUX,Luxembourg,2014,3.233
+LUX,Luxembourg,2015,3.167
+LUX,Luxembourg,2016,3.06
+LUX,Luxembourg,2017,3.145
+LUX,Luxembourg,2018,3.267
+LUX,Luxembourg,2019,3.329
+LUX,Luxembourg,2020,3.756
+LUX,Luxembourg,2021,3.194
+LUX,Luxembourg,2022,3.194
+LUX,Luxembourg,2023,3.194
+LVA,Latvia,1996,0.0
+LVA,Latvia,1997,1.506
+LVA,Latvia,1998,1.54
+LVA,Latvia,1999,1.627
+LVA,Latvia,2000,1.525
+LVA,Latvia,2001,1.469
+LVA,Latvia,2002,1.386
+LVA,Latvia,2003,1.394
+LVA,Latvia,2004,1.287
+LVA,Latvia,2005,1.289
+LVA,Latvia,2006,1.179
+LVA,Latvia,2007,1.145
+LVA,Latvia,2008,1.98
+LVA,Latvia,2009,2.478
+LVA,Latvia,2010,2.198
+LVA,Latvia,2011,1.877
+LVA,Latvia,2012,1.681
+LVA,Latvia,2013,1.883
+LVA,Latvia,2014,2.024
+LVA,Latvia,2015,2.263
+LVA,Latvia,2016,2.328
+LVA,Latvia,2017,2.328
+LVA,Latvia,2018,2.32
+LVA,Latvia,2019,2.337
+LVA,Latvia,2020,2.491
+LVA,Latvia,2021,2.882
+LVA,Latvia,2022,2.882
+LVA,Latvia,2023,2.882
+MEX,Mexico,1996,0.127
+MEX,Mexico,1997,0.12
+MEX,Mexico,1998,0.401
+MEX,Mexico,1999,0.523
+MEX,Mexico,2000,0.573
+MEX,Mexico,2001,0.608
+MEX,Mexico,2002,0.703
+MEX,Mexico,2003,0.888
+MEX,Mexico,2004,0.781
+MEX,Mexico,2005,0.859
+MEX,Mexico,2006,0.871
+MEX,Mexico,2007,0.873
+MEX,Mexico,2008,0.973
+MEX,Mexico,2009,0.944
+MEX,Mexico,2010,0.995
+MEX,Mexico,2011,0.962
+MEX,Mexico,2012,0.946
+MEX,Mexico,2013,0.949
+MEX,Mexico,2014,0.933
+MEX,Mexico,2015,0.992
+MEX,Mexico,2016,0.997
+MEX,Mexico,2017,0.854
+MEX,Mexico,2018,0.792
+MEX,Mexico,2019,0.61
+MEX,Mexico,2020,0.643
+MEX,Mexico,2021,0.612
+MEX,Mexico,2022,0.577
+MEX,Mexico,2023,0.548
+NLD,Netherlands,1996,1.173
+NLD,Netherlands,1997,1.194
+NLD,Netherlands,1998,1.472
+NLD,Netherlands,1999,1.443
+NLD,Netherlands,2000,1.494
+NLD,Netherlands,2001,1.49
+NLD,Netherlands,2002,1.577
+NLD,Netherlands,2003,1.659
+NLD,Netherlands,2004,1.63
+NLD,Netherlands,2005,1.589
+NLD,Netherlands,2006,1.801
+NLD,Netherlands,2007,1.288
+NLD,Netherlands,2008,1.498
+NLD,Netherlands,2009,1.634
+NLD,Netherlands,2010,1.597
+NLD,Netherlands,2011,1.564
+NLD,Netherlands,2012,1.456
+NLD,Netherlands,2013,1.388
+NLD,Netherlands,2014,1.324
+NLD,Netherlands,2015,1.438
+NLD,Netherlands,2016,1.476
+NLD,Netherlands,2017,1.466
+NLD,Netherlands,2018,1.467
+NLD,Netherlands,2019,1.543
+NLD,Netherlands,2020,1.665
+NLD,Netherlands,2021,1.62
+NLD,Netherlands,2022,1.62
+NLD,Netherlands,2023,1.62
+NOR,Norway,1996,3.394
+NOR,Norway,1997,3.264
+NOR,Norway,1998,3.44
+NOR,Norway,1999,3.42
+NOR,Norway,2000,2.992
+NOR,Norway,2001,3.123
+NOR,Norway,2002,3.018
+NOR,Norway,2003,3.065
+NOR,Norway,2004,2.96
+NOR,Norway,2005,2.78
+NOR,Norway,2006,2.68
+NOR,Norway,2007,2.733
+NOR,Norway,2008,2.712
+NOR,Norway,2009,3.17
+NOR,Norway,2010,3.132
+NOR,Norway,2011,3.09
+NOR,Norway,2012,3.027
+NOR,Norway,2013,3.069
+NOR,Norway,2014,3.14
+NOR,Norway,2015,3.246
+NOR,Norway,2016,3.345
+NOR,Norway,2017,3.215
+NOR,Norway,2018,3.052
+NOR,Norway,2019,3.157
+NOR,Norway,2020,3.384
+NOR,Norway,2021,2.78
+NOR,Norway,2022,2.78
+NOR,Norway,2023,2.78
+NZL,New Zealand,1996,2.319
+NZL,New Zealand,1997,2.723
+NZL,New Zealand,1998,3.007
+NZL,New Zealand,1999,2.854
+NZL,New Zealand,2000,2.712
+NZL,New Zealand,2001,2.579
+NZL,New Zealand,2002,2.532
+NZL,New Zealand,2003,2.442
+NZL,New Zealand,2004,2.336
+NZL,New Zealand,2005,2.788
+NZL,New Zealand,2006,3.111
+NZL,New Zealand,2007,3.154
+NZL,New Zealand,2008,3.379
+NZL,New Zealand,2009,3.607
+NZL,New Zealand,2010,3.496
+NZL,New Zealand,2011,3.344
+NZL,New Zealand,2012,3.262
+NZL,New Zealand,2013,2.868
+NZL,New Zealand,2014,2.736
+NZL,New Zealand,2015,2.63
+NZL,New Zealand,2016,2.556
+NZL,New Zealand,2017,2.417
+NZL,New Zealand,2018,2.586
+NZL,New Zealand,2019,2.55
+NZL,New Zealand,2020,2.665
+NZL,New Zealand,2021,2.583
+NZL,New Zealand,2022,2.523
+NZL,New Zealand,2023,2.523
+POL,Poland,1996,0.921
+POL,Poland,1997,0.875
+POL,Poland,1998,1.063
+POL,Poland,1999,1.058
+POL,Poland,2000,1.173
+POL,Poland,2001,1.177
+POL,Poland,2002,1.17
+POL,Poland,2003,1.12
+POL,Poland,2004,1.225
+POL,Poland,2005,1.205
+POL,Poland,2006,1.186
+POL,Poland,2007,1.154
+POL,Poland,2008,1.242
+POL,Poland,2009,1.285
+POL,Poland,2010,1.339
+POL,Poland,2011,1.291
+POL,Poland,2012,1.344
+POL,Poland,2013,1.424
+POL,Poland,2014,1.398
+POL,Poland,2015,1.508
+POL,Poland,2016,2.537
+POL,Poland,2017,2.606
+POL,Poland,2018,2.47
+POL,Poland,2019,2.992
+POL,Poland,2020,3.72
+POL,Poland,2021,3.329
+POL,Poland,2022,3.329
+POL,Poland,2023,3.329
+PRT,Portugal,1996,0.692
+PRT,Portugal,1997,0.69
+PRT,Portugal,1998,0.886
+PRT,Portugal,1999,0.921
+PRT,Portugal,2000,0.974
+PRT,Portugal,2001,1.009
+PRT,Portugal,2002,1.307
+PRT,Portugal,2003,1.41
+PRT,Portugal,2004,1.164
+PRT,Portugal,2005,1.182
+PRT,Portugal,2006,1.163
+PRT,Portugal,2007,1.153
+PRT,Portugal,2008,1.234
+PRT,Portugal,2009,1.446
+PRT,Portugal,2010,1.386
+PRT,Portugal,2011,1.206
+PRT,Portugal,2012,1.235
+PRT,Portugal,2013,1.237
+PRT,Portugal,2014,1.228
+PRT,Portugal,2015,1.201
+PRT,Portugal,2016,1.213
+PRT,Portugal,2017,1.208
+PRT,Portugal,2018,1.187
+PRT,Portugal,2019,1.208
+PRT,Portugal,2020,1.383
+PRT,Portugal,2021,1.317
+PRT,Portugal,2022,1.317
+PRT,Portugal,2023,1.317
+SVK,Slovak Republic,1996,2.197
+SVK,Slovak Republic,1997,2.04
+SVK,Slovak Republic,1998,2.037
+SVK,Slovak Republic,1999,2.25
+SVK,Slovak Republic,2000,1.967
+SVK,Slovak Republic,2001,1.816
+SVK,Slovak Republic,2002,1.794
+SVK,Slovak Republic,2003,1.775
+SVK,Slovak Republic,2004,1.957
+SVK,Slovak Republic,2005,1.519
+SVK,Slovak Republic,2006,1.418
+SVK,Slovak Republic,2007,1.352
+SVK,Slovak Republic,2008,1.308
+SVK,Slovak Republic,2009,1.566
+SVK,Slovak Republic,2010,1.575
+SVK,Slovak Republic,2011,1.627
+SVK,Slovak Republic,2012,1.658
+SVK,Slovak Republic,2013,1.685
+SVK,Slovak Republic,2014,1.679
+SVK,Slovak Republic,2015,1.615
+SVK,Slovak Republic,2016,1.649
+SVK,Slovak Republic,2017,1.695
+SVK,Slovak Republic,2018,1.642
+SVK,Slovak Republic,2019,1.781
+SVK,Slovak Republic,2020,1.988
+SVK,Slovak Republic,2021,2.08
+SVK,Slovak Republic,2022,2.08
+SVK,Slovak Republic,2023,2.08
+SVN,Slovenia,1996,1.901
+SVN,Slovenia,1997,1.946
+SVN,Slovenia,1998,1.892
+SVN,Slovenia,1999,2.008
+SVN,Slovenia,2000,2.147
+SVN,Slovenia,2001,2.106
+SVN,Slovenia,2002,2.023
+SVN,Slovenia,2003,1.977
+SVN,Slovenia,2004,1.949
+SVN,Slovenia,2005,1.925
+SVN,Slovenia,2006,1.884
+SVN,Slovenia,2007,1.71
+SVN,Slovenia,2008,1.754
+SVN,Slovenia,2009,2.075
+SVN,Slovenia,2010,2.134
+SVN,Slovenia,2011,2.146
+SVN,Slovenia,2012,2.077
+SVN,Slovenia,2013,1.95
+SVN,Slovenia,2014,1.865
+SVN,Slovenia,2015,1.798
+SVN,Slovenia,2016,1.741
+SVN,Slovenia,2017,1.861
+SVN,Slovenia,2018,1.827
+SVN,Slovenia,2019,1.827
+SVN,Slovenia,2020,1.94
+SVN,Slovenia,2021,1.87
+SVN,Slovenia,2022,1.87
+SVN,Slovenia,2023,1.87
+SWE,Sweden,1996,3.303
+SWE,Sweden,1997,3.083
+SWE,Sweden,1998,3.074
+SWE,Sweden,1999,3.002
+SWE,Sweden,2000,2.775
+SWE,Sweden,2001,2.908
+SWE,Sweden,2002,3.051
+SWE,Sweden,2003,3.114
+SWE,Sweden,2004,3.105
+SWE,Sweden,2005,3.133
+SWE,Sweden,2006,3.222
+SWE,Sweden,2007,3.183
+SWE,Sweden,2008,3.322
+SWE,Sweden,2009,3.499
+SWE,Sweden,2010,3.395
+SWE,Sweden,2011,3.393
+SWE,Sweden,2012,3.509
+SWE,Sweden,2013,3.56
+SWE,Sweden,2014,3.565
+SWE,Sweden,2015,3.48
+SWE,Sweden,2016,3.505
+SWE,Sweden,2017,3.494
+SWE,Sweden,2018,3.569
+SWE,Sweden,2019,3.512
+SWE,Sweden,2020,3.54
+SWE,Sweden,2021,3.32
+SWE,Sweden,2022,3.32
+SWE,Sweden,2023,3.32
+USA,United States,1996,0.543
+USA,United States,1997,0.408
+USA,United States,1998,0.789
+USA,United States,1999,0.779
+USA,United States,2000,0.792
+USA,United States,2001,0.831
+USA,United States,2002,0.846
+USA,United States,2003,0.797
+USA,United States,2004,0.745
+USA,United States,2005,0.706
+USA,United States,2006,0.709
+USA,United States,2007,0.702
+USA,United States,2008,0.701
+USA,United States,2009,0.736
+USA,United States,2010,0.75
+USA,United States,2011,0.719
+USA,United States,2012,0.684
+USA,United States,2013,0.664
+USA,United States,2014,0.642
+USA,United States,2015,0.64
+USA,United States,2016,0.636
+USA,United States,2017,0.627
+USA,United States,2018,0.617
+USA,United States,2019,0.616
+USA,United States,2020,0.659
+USA,United States,2021,0.622
+USA,United States,2022,0.658
+USA,United States,2023,0.604
