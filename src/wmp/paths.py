@@ -20,6 +20,8 @@ INTERIM = DATA / "interim"
 PROCESSED = DATA / "processed"
 PROCESSED_KLOWF = PROCESSED / "klowf"
 PROCESSED_OECD = PROCESSED / "oecd"
+CLEANED_OECD = PROCESSED_OECD / "cleaned_tables"
+OECD_MERGED = PROCESSED_OECD / "oecd_merged.csv"
 
 REPORTS = ROOT / "reports"
 FIGURES = REPORTS / "figures"
