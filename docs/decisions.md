@@ -33,6 +33,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-020](#d-020--family-type-and-household-size-follow-the-klowf-household-member-definition) | Family type and household size follow the KLoWF household-member definition | Accepted | 2026-11-15 |
 | [D-021](#d-021--clean-oecd-gdp-table-long-status-per-value-one-extrapolated-gap) | Clean OECD GDP table: long, status per value, one extrapolated gap | Accepted | 2026-11-18 |
 | [D-022](#d-022--clean-oecd-education-table-tertiary-share-by-age-group) | Clean OECD education table: tertiary share by age group | Accepted | 2026-11-20 |
+| [D-024](#d-024--oecd-clean-tables-four-columns-one-series-per-file-short-gaps-filled) | OECD clean tables: four columns, one series per file, short gaps filled | Proposed | 2026-11-23 |
 
 ---
 
@@ -244,6 +245,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** Exception to the "raw files are untouched downloads" rule: the USA rows are appended unchanged (byte for byte, sorted by sex and year) to `03b_weekly_hours_oecd.csv`, and `03b_weekly_hours_usa_employees_oecd.csv` is deleted. `03a` (annual actual hours) is a different measure and stays a separate file.
 - **Consequences:** `03b` covers 38/38 countries in one file; the USA rows are told apart by `WORKER_STATUS` and must be labelled "employees". The two original downloads remain in the git history. No other raw file is combined: gaps (e.g. Colombia's fertility) are filled from the World Bank in the cleaning phase.
 - **Source:** commit `6ae58cc`, `data/README.md`.
+
+## D-024 — OECD clean tables: four columns, one series per file, short gaps filled
+
+- **Date:** 2026-11-23
+- **Status:** Proposed
+- **Context:** The clean OECD tables came from different downloads, with different columns and different rules for gaps.
+- **Decision:** One CSV per series in `data/processed/oecd/cleaned_tables/` with `country_code`, `country`, `year` and the value, 1996–2025 (fertility to 2024, SOCX to 2023: last year in the file). Gaps are filled from the World Bank (it only has fertility). Other gaps of up to 5 years in a row: linear interpolation inside a series, nearest value repeated at its ends. Gaps of 6 years or more (weekly hours, wage gap, education; all at the start of a series) keep the country's difference from the average of the complete countries in its first real year. Gaps in leave entitlements stay NaN (Latvia, Lithuania, Slovenia 1996–2013), except Estonia 1996–2003, which repeats its 2004 value. The UK fertility values of 1.48 are treated as missing (wrong in the source). Canada is removed from weekly hours (only zeros in the source). All of them are merged in `data/processed/oecd/oecd_merged.csv` (outer join on country and year). Education: only women aged 25–64. Leave entitlements: the three indicators of the old table. Korea, Colombia, Costa Rica and Türkiye are removed from every clean table (34 countries; weekly hours 33).
+- **Consequences:** Filled values have no flag, unlike D-021 and D-022, and SOCX 2022–2023 are mostly repeated values. Weekly hours do not mark the USA rows (employees only). The earlier clean tables are in `data/processed/oecd/old data/`; the older notebooks and `wmp.fertility` still write to `data/processed/oecd/`. If accepted, it replaces the fill rules of D-021 and D-022, and the 25–34 column of D-022 is dropped. With 34 countries and without Korea it conflicts with D-001 (all 38 countries, Korea as the extreme case), so the team has to decide between them. The gaps left are listed in `reports/tables/OECD_missing_data_left.xlsx`.
+- **Source:** `notebooks/oecd/`, `src/wmp/gaps.py`.
 
 ---
 
