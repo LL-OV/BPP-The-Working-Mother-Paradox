@@ -2,7 +2,7 @@
 
 Overview of `data/raw/oecd/05_tertiary_attainment_oecd.csv`, the source of the "university education"
 indicator of D-001. The figures below were read from the file itself; the step-by-step profile, tables
-and charts are in `notebooks/03_oecd_female_education_cleaning.ipynb`. Statements about the source are
+and charts are in `notebooks/oecd/old_notes/03_oecd_female_education_cleaning.ipynb`. Statements about the source are
 taken from the OECD and from the pages linked in each section. Download details (exact query URL) are in
 `data/README.md`.
 
@@ -171,7 +171,7 @@ group), `B_gaps_per_country.svg` and `C_status_per_year.svg`.
 ## 10. Clean table (`data/processed/oecd/`, in git)
 
 `oecd_female_education_attainment_1996_2025.csv`, built by
-`notebooks/03_oecd_female_education_cleaning.ipynb` (decisions in D-022). One row per country-year:
+`notebooks/oecd/old_notes/03_oecd_female_education_cleaning.ipynb` (decisions in D-022). One row per country-year:
 38 countries × 30 years = 1,140 rows.
 
 | Column | Content |

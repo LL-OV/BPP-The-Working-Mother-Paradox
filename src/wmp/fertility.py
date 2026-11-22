@@ -12,7 +12,7 @@ Rules:
   raw download), so those 1.48 values are treated as invalid and replaced too.
 
 Run `python -m wmp.fertility` to write `data/processed/oecd/oecd_fertility_rate_1996_2024.csv`
-(this replaces the unfilled table that `notebooks/05_fertility-rate-cleaning.ipynb` saves).
+(this replaces the unfilled table that `notebooks/oecd/old_notes/05_fertility-rate-cleaning.ipynb` saves).
 """
 
 import pandas as pd

@@ -132,7 +132,7 @@ number into two datasets. `_chart` marks a single-chart CSV export of a Family D
     are identical to the earlier download.
   - The label columns are empty: country names come from `src/wmp/countries.py`.
   - Clean table: `processed/oecd/oecd_female_education_attainment_1996_2025.csv`, one column per age
-    group (`notebooks/03_oecd_female_education_cleaning.ipynb`, D-022).
+    group (`notebooks/oecd/old_notes/03_oecd_female_education_cleaning.ipynb`, D-022).
 
 ### `06b_family_spending_socx_oecd.csv` — public family spending (SOCX)
 - **Source / dataset**: `OECD.ELS.SPD:DSD_SOCX_AGG@DF_SOCX_AGG(1.0)`
@@ -165,7 +165,7 @@ number into two datasets. `_chart` marks a single-chart CSV export of a Family D
 - **Use**: for now, this file is the source for leave entitlements; the `family_database/` files are
   not used. If more detail is needed, the Family Database has it: `07a` (the full workbook),
   `07b` (parental leave systems, latest year only) and `13` (use of childbirth leave).
-  `notebooks/06_leave_entitlements_data_cleaning.ipynb` still reads the `07a` workbook (same values).
+  `notebooks/oecd/old_notes/06_leave_entitlements_data_cleaning.ipynb` still reads the `07a` workbook (same values).
 
 ### `08_gdp_per_capita_oecd.csv` — GDP per capita
 - **Source / dataset**: `OECD.SDD.NAD:DSD_NAMAIN10@DF_TABLE1_EXPENDITURE_HCPC(2.0)`
