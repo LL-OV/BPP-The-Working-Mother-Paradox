@@ -29,11 +29,12 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-016](#d-016--use-the-stata-version-of-the-klowf-job-history) | Use the STATA version of the KLoWF job history | Accepted | 2026-11-11 |
 | [D-017](#d-017--clean-oecd-education-table-wide-no-imputation-status-per-value) | Clean OECD education table: wide, no imputation, status per value | Superseded by D-022 | 2026-11-15 |
 | [D-018](#d-018--one-clean-klowf-woman--wave-panel-saved-as-parquet) | One clean KLoWF woman × wave panel, saved as Parquet | Accepted | 2026-11-15 |
-| [D-019](#d-019--children-ever-born-from-the-birth-history-extended-with-births-reported-each-wave) | Children ever born from the birth history, extended with births reported each wave | Accepted | 2026-11-15 |
+| [D-019](#d-019--children-ever-born-from-the-birth-history-extended-with-births-reported-each-wave) | Children ever born from the birth history, extended with births reported each wave | Superseded by D-025 | 2026-11-15 |
 | [D-020](#d-020--family-type-and-household-size-follow-the-klowf-household-member-definition) | Family type and household size follow the KLoWF household-member definition | Accepted | 2026-11-15 |
 | [D-021](#d-021--clean-oecd-gdp-table-long-status-per-value-one-extrapolated-gap) | Clean OECD GDP table: long, status per value, one extrapolated gap | Accepted | 2026-11-18 |
 | [D-022](#d-022--clean-oecd-education-table-tertiary-share-by-age-group) | Clean OECD education table: tertiary share by age group | Accepted | 2026-11-20 |
 | [D-024](#d-024--oecd-clean-tables-four-columns-one-series-per-file-short-gaps-filled) | OECD clean tables: four columns, one series per file, short gaps filled | Proposed | 2026-11-23 |
+| [D-025](#d-025--reported-births-pregnancies-without-a-live-birth-count-as-zero) | Reported births: pregnancies without a live birth count as zero | Accepted | 2026-11-23 |
 
 ---
 
@@ -202,7 +203,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 ## D-019 — Children ever born from the birth history, extended with births reported each wave
 
 - **Date:** 2026-11-15
-- **Status:** Accepted
+- **Status:** Superseded by [D-025](#d-025--reported-births-pregnancies-without-a-live-birth-count-as-zero)
 - **Context:** The birth history stops at wave 8. The created variable `PP15CN` (waves 7–10) differs from it in 13% of the rows, and adding up its increases between waves inflates the count (1.82 → 2.04 children in two waves for women aged 54 on average).
 - **Decision:** Waves 1–8: births in the birth history dated on or before the interview. Waves 9–10: the previous count plus the births reported since the last interview (`P15PG01`, `PP15PG02`), which match the birth-history increase in 99.9% of the cases in waves 2–8. At a woman's first interview (her first row, not `ROUNDF`) these questions give lifetime births. `PP15CN` is kept only for comparison.
 - **Consequences:** `children` never decreases within a woman and is missing for 0.7% of rows. The count is a stock (all women, all ages), not a fertility rate.
@@ -254,6 +255,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** One CSV per series in `data/processed/oecd/cleaned_tables/` with `country_code`, `country`, `year` and the value, 1996–2025 (fertility to 2024, SOCX to 2023: last year in the file). Gaps are filled from the World Bank (it only has fertility). Other gaps of up to 5 years in a row: linear interpolation inside a series, nearest value repeated at its ends. Gaps of 6 years or more (weekly hours, wage gap, education; all at the start of a series) keep the country's difference from the average of the complete countries in its first real year. Gaps in leave entitlements stay NaN (Latvia, Lithuania, Slovenia 1996–2013), except Estonia 1996–2003, which repeats its 2004 value. The UK fertility values of 1.48 are treated as missing (wrong in the source). Canada is removed from weekly hours (only zeros in the source). All of them are merged in `data/processed/oecd/oecd_merged.csv` (outer join on country and year). Education: only women aged 25–64. Leave entitlements: the three indicators of the old table. Korea, Colombia, Costa Rica and Türkiye are removed from every clean table (34 countries; weekly hours 33).
 - **Consequences:** Filled values have no flag, unlike D-021 and D-022, and SOCX 2022–2023 are mostly repeated values. Weekly hours do not mark the USA rows (employees only). The earlier clean tables are in `data/processed/oecd/old data/`; the older notebooks and `wmp.fertility` still write to `data/processed/oecd/`. If accepted, it replaces the fill rules of D-021 and D-022, and the 25–34 column of D-022 is dropped. With 34 countries and without Korea it conflicts with D-001 (all 38 countries, Korea as the extreme case), so the team has to decide between them. The gaps left are listed in `reports/tables/OECD_missing_data_left.xlsx`.
 - **Source:** `notebooks/oecd/`, `src/wmp/gaps.py`.
+
+## D-025 — Reported births: pregnancies without a live birth count as zero
+
+- **Date:** 2026-11-23
+- **Status:** Accepted
+- **Context:** Replaces [D-019](#d-019--children-ever-born-from-the-birth-history-extended-with-births-reported-each-wave). In the follow-up waves `P15PG01` asks whether the woman has been *pregnant* since the last survey, not whether she gave birth. `PP15PG02` counts the live births and is empty (0 in wave 10) when the pregnancy ended otherwise or was ongoing (`P15PG05A`–`E`). D-019 read an empty count as unknown, so these women got `children` = NaN, carried into every later wave; a woman pregnant at wave 9 lost her birth at wave 10. Women with no birth history who had only reported a pregnancy were also NaN in waves 1–8.
+- **Decision:** Births reported in a wave (`wmp.klowf.reported_births`) are 0 if there was no pregnancy, `PP15PG02` if it is positive, otherwise the number of pregnancy results that are a live birth; they are NaN only when `P15PG01` is missing or a birth is reported with no count and no result (10 first interviews in wave 8). In waves 1–8 a woman without a birth history is NaN only if she reported a live birth in those waves. The rest of D-019 is unchanged: waves 1–8 from the dated birth history, waves 9–10 as the previous count plus the reported births.
+- **Consequences:** 449 panel rows go from NaN to a count (NaN rows per wave fall from about 60 to about 15). The panel gains two columns (24 in total): `pregnancy_reported` (`P15PG01`) and `births_reported`, so the counts can be checked and used without reading the raw person file again. Among the 998 women reporting a live birth in waves 2–8, the birth-history count rises by that number in 95.7% of the cases (the 99.9% of D-019 was over all rows, mostly zeros). Very few births are observed in the transitions 8→9 and 9→10: reported pregnancies fall in the source data (16% of married women aged 25–39 in wave 7, 5% in wave 10) and married young women leave the panel.
+- **Source:** `src/wmp/klowf.py` (`reported_births`, `children_ever_born`), `notebooks/klowf/04_klowf_panel.ipynb`.
 
 ---
 

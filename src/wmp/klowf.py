@@ -173,10 +173,15 @@ REGION = {1: "Seoul", 2: "Busan", 3: "Daegu", 4: "Incheon", 5: "Gwangju", 6: "Da
           7: "Ulsan", 8: "Gyeonggi", 9: "Gangwon", 10: "Chungbuk", 11: "Chungnam", 12: "Jeonbuk",
           13: "Jeonnam", 14: "Gyeongbuk", 15: "Gyeongnam", 16: "Jeju", 17: "Sejong"}
 LAST_HISTORY_WAVE = 8   # the birth history stops at wave 8
+# Result of each pregnancy reported since the last survey (pregnancies 1-5): 1 = childbirth,
+# 2 = stillbirth, 3 = miscarriage, 4 = abortion, 5 = still pregnant at the interview
+PREGNANCY_RESULTS = [f"P15PG05{s}" for s in "ABCDE"]
+LIVE_BIRTH = 1
+REPORTED_BIRTH_COLUMNS = ["P15PG01", "PP15PG02", *PREGNANCY_RESULTS]   # read by reported_births
 
 PANEL_PERSON_COLUMNS = (["OPID", "Pwave", "PDAY", "P99AG", "PGUBUN", "PP02ED01", "PP07ML02B",
-                         "P10LA01", "P10LA02", "ECST02", "ECST03", "JOBWH", "P15PG01",
-                         "PP15PG02", "PP15CN",
+                         "P10LA01", "P10LA02", "ECST02", "ECST03", "JOBWH",
+                         *REPORTED_BIRTH_COLUMNS, "PP15CN",
                          "PweiC", "PweiCA", "PweiL"]
                         + [f"H{w:02d}HHID" for w in WAVES])
 
@@ -233,46 +238,81 @@ def coresident_size(household):
                      index=household.index)
 
 
+def reported_births(person):
+    """Live births a woman reports in each wave (since the last survey; lifetime at her first
+    interview).
+
+    `P15PG01` does not mean "has given birth": in the follow-up waves it asks whether she has
+    been **pregnant** since the last survey. `PP15PG02` counts the live births among those
+    pregnancies and is empty (0 in wave 10) when none ended in a birth: still pregnant,
+    miscarriage, abortion or stillbirth (`P15PG05A`-`E`). Rules:
+
+    - `P15PG01` = 2 (no pregnancy): 0;
+    - `P15PG01` = 1 and `PP15PG02` > 0: `PP15PG02`;
+    - `P15PG01` = 1, `PP15PG02` empty or 0 and a pregnancy result recorded: the number of
+      results that are a live birth (usually 0);
+    - otherwise NaN (unknown): `P15PG01` missing, or a birth reported with no count and no
+      result, which only happens at a first interview (10 women in wave 8).
+
+    Where both are recorded, `PP15PG02` equals the number of live-birth results in 99.8% of
+    the reports (1,266 of 1,268).
+    """
+    no_pregnancy = person["P15PG01"] == 2
+    pregnancy = person["P15PG01"] == 1
+    count = person["PP15PG02"]
+    results = person[PREGNANCY_RESULTS]
+    live = (results == LIVE_BIRTH).sum(axis=1)
+    births = np.select(
+        [no_pregnancy, pregnancy & (count > 0), pregnancy & results.notna().any(axis=1)],
+        [0.0, count, live], default=np.nan)
+    return pd.Series(births, index=person.index)
+
+
 def children_ever_born(person, births):
     """Number of children each woman has given birth to by her interview, per wave.
 
     Waves 1-8: births in the birth history dated on or before the interview date (`person` needs an
-    `interview_date` column, see `interview_dates`; see `birth_dates` for how births are dated). A woman with no row in the birth history has 0
-    children unless she ever answered `P15PG01` = 1 (has given birth), and women with an undated
-    birth get NaN in waves 1-8.
-    Waves 9-10 (after the birth history): the count of her previous wave plus the births she
-    reports since then (`P15PG01` = 1 has given birth, `PP15PG02` how many; 0 if `P15PG01` = 2).
-    In waves 2-8 these new births match the increase of the birth-history count in 99.9% of the
-    cases. In her first interview the same questions give her lifetime births (99.5-99.9% match
-    with the birth history in waves 2-8). The first interview is her first row in the person
-    file, not `ROUNDF`, which is the wave she entered the sample and often precedes it.
-    Returns `OPID`, `Pwave`, `children`, `children_source` and `children_pp15cn` (`PP15CN` as is;
-    it differs from the birth history in 13% of the cases and is not used for `children`).
+    `interview_date` column, see `interview_dates`; see `birth_dates` for how births are dated).
+    A woman with no row in the birth history has 0 children unless she reported a live birth in
+    waves 1-8 (`reported_births` > 0; the history should then have it, so her count is NaN), and
+    women with an undated birth get NaN in waves 1-8.
+    Waves 9-10 (after the birth history): the count of her previous wave plus the live births
+    she reports since then (`reported_births`). In waves 2-8, among the 998 women who report a
+    live birth since the previous wave, the birth-history count increases by exactly that number
+    in 95.7% of the cases (by at least one in 96.5%); among those who report none, it stays the
+    same in 99.8%. In her first interview the same questions give her lifetime births. The first
+    interview is her first row in the person file, not `ROUNDF`, which is the wave she entered
+    the sample and often precedes it.
+    Returns `OPID`, `Pwave`, `children`, `children_source`, `births_reported` (the
+    `reported_births` of the wave) and `children_pp15cn` (`PP15CN` as is; it differs from the
+    birth-history count in 13-16% of the rows and is not used for `children`).
     """
     dated = birth_dates(births)
     in_history = set(births["OPID"])
     undated = set(births.loc[births["BTY"].isna(), "OPID"])
-    reported_birth = set(person.loc[person["P15PG01"] == 1, "OPID"])
+    reported = reported_births(person)
+    in_history_waves = person["Pwave"] <= LAST_HISTORY_WAVE
+    reported_live_birth = set(person.loc[in_history_waves & (reported > 0), "OPID"])
 
-    early = person.loc[person["Pwave"] <= LAST_HISTORY_WAVE, ["OPID", "Pwave", "interview_date"]]
+    early = person.loc[in_history_waves, ["OPID", "Pwave", "interview_date"]]
     pairs = early.merge(dated[["OPID", "birth_date"]], on="OPID", how="inner")
     born = pairs["birth_date"] <= pairs["interview_date"]
     count = born.groupby([pairs["OPID"], pairs["Pwave"]]).sum().rename("history_count")
     early = early.join(count, on=["OPID", "Pwave"])
     no_history = ~early["OPID"].isin(in_history)
     early.loc[no_history, "history_count"] = 0
-    no_births_known = no_history & early["OPID"].isin(reported_birth)
+    no_births_known = no_history & early["OPID"].isin(reported_live_birth)
     early.loc[no_births_known | early["OPID"].isin(undated), "history_count"] = np.nan
 
-    out = (person[["OPID", "Pwave", "P15PG01", "PP15PG02", "PP15CN"]]
+    # Live births reported in this wave: since the previous wave, or lifetime in her first interview
+    out = (person[["OPID", "Pwave", "PP15CN"]]
+           .assign(births_reported=reported)
            .merge(early[["OPID", "Pwave", "history_count"]], on=["OPID", "Pwave"], how="left")
            .sort_values(["OPID", "Pwave"]))
-    # Births reported in this wave: since the previous wave, or lifetime births in her first interview
-    reported = out["PP15PG02"].where(out["P15PG01"] == 1, 0.0).where(out["P15PG01"].isin([1, 2]))
     first_interview = out.groupby("OPID")["Pwave"].transform("min")
     previous, children = {}, []
     for opid, wave, first, history, new in zip(out["OPID"], out["Pwave"], first_interview,
-                                               out["history_count"], reported):
+                                               out["history_count"], out["births_reported"]):
         if wave <= LAST_HISTORY_WAVE:
             value = history
         elif wave == first:
@@ -285,7 +325,8 @@ def children_ever_born(person, births):
     out["children_source"] = np.where(out["Pwave"] <= LAST_HISTORY_WAVE,
                                       "birth history", "previous wave + new births")
     return (out.rename(columns={"PP15CN": "children_pp15cn"})
-               [["OPID", "Pwave", "children", "children_source", "children_pp15cn"]])
+               [["OPID", "Pwave", "children", "children_source", "births_reported",
+                 "children_pp15cn"]])
 
 
 def spousal_arrangement(person):
@@ -341,6 +382,9 @@ def build_panel():
         "region": _labelled(person["H00CI01"], REGION, ordered=False),
         "children": person["children"],
         "children_source": person["children_source"].astype("category"),
+        # P15PG01: pregnant since the last survey (lifetime "has given birth" at a first interview)
+        "pregnancy_reported": person["P15PG01"].map({1: True, 2: False}).astype("boolean"),
+        "births_reported": person["births_reported"],
         "children_pp15cn": person["children_pp15cn"],
         "employment_status": _labelled(person["ECST02"], EMPLOYMENT_STATUS),
         "employed": person["ECST03"].map({1: True, 2: False}).astype("boolean"),
