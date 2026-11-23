@@ -72,7 +72,7 @@ names are kept as they come out of the KWDI zips, spaces and brackets included.
   2 temporarily lives apart (reason `H01LA02C*`: work, study, medical treatment…), 3 moved out
   (reason `H01MO03*`: marriage, divorce, economic independence, other), 4 died (date `H01PA01*`).
   A woman who answered wave `w` but not `w+1` can be looked up in the roster of `w+1` this way
-  (see `notebooks/02_klowf_attrition.ipynb`).
+  (see `notebooks/klowf/02_klowf_attrition.ipynb`).
 - **Household follow-up:** the household file only contains households that were surveyed in that
   wave. A row of wave `w+1` carries the household's earlier IDs (`H00HHID{w}`), so the household of a
   woman seen in wave `w` can be looked up in wave `w+1`; if it is not there, the whole household was
@@ -218,13 +218,17 @@ are in Korean** (despite `_eng_` in the name); the variable labels are in Englis
 
 The codebook labels the `Pwei*` variables "household weight", but they are stored at person level.
 
+**The cross-sectional weights are not comparable between waves 2–3 and 4–5:** weighted series
+step there while the unweighted ones stay flat. See the D-013 note for the rule and
+`notebooks/klowf/04_klowf_panel.ipynb` (section 4.2) for the evidence.
+
 ## 9. Variables most relevant to this project
 
 | Concept | Variable(s) | Waves |
 |---|---|---|
-| Ever given birth / number of children born | `P15PG01`, `P15PG02`, `PP15PG02` | asked at panel entry (wave 1, and wave 6 for the additional panel); few cases in other waves |
+| Pregnancy since the last survey / live births / result of each pregnancy | `P15PG01`, `PP15PG02`, `P15PG05A`–`E` (1 birth, 2 stillbirth, 3 miscarriage, 4 abortion, 5 still pregnant) | 1–10, all women. Follow-up waves: **pregnancy** since the last survey, not "has given birth"; first interview: lifetime births. Use `wmp.klowf.reported_births` (D-025) |
 | Number of children (created) | `PP15CN`; living with her / apart: `PP15CN14`, `P15CN13` | 7–10 |
-| Number of preschool children at home | `P18CN02` | 1–10 |
+| Number of preschool children at home | `P18CN02` | 1–10. Waves 1–9: asked only to mothers of preschool children (empty = none); wave 10: everyone (0 = none). `P18CN02` ≥ 1 means "has a preschool child" in every wave |
 | Childcare arrangements (who cares for the child) | `PP18CA07A`… | some waves only |
 | Employment status | `ECST02` (1-month basis), `ECST03`/`ECST04` (employed yes/no) | 1–10 |
 | Weekly working hours (main job) | `JOBWH` | 1–10 |
@@ -252,7 +256,10 @@ The codebook labels the `Pwei*` variables "household weight", but they are store
 | Reason for quitting a job (incl. pregnancy, childbirth, childcare) | `WRED01`, `WRED02` (waves 1–5); `JOBRED`, `JOBRED01`–`03` (waves 6–8) (job history) | 1–8 |
 
 `JOBWH` and `JOBSAL` are labelled "(1st–7th wave)", but the file has valid values in all 10 waves
-(about 4,000–5,600 per wave). Check comparability across waves before pooling them.
+(about 4,000–5,600 per wave). `JOBWH` was checked against the OECD series for Korea (usual weekly
+hours of employed women aged 25–54, main job): the weighted means stay within 2.2 hours of it in
+every wave, so it is used in all 10 waves (`notebooks/klowf/04_klowf_panel.ipynb`, section 4.1).
+`JOBSAL` has not been checked yet.
 
 There is no ready-made family-type variable. `H00TYPEww` is the household *panel* type (original
 or split-off household), not the family type. Family type has to be derived from the household roster.
@@ -260,7 +267,7 @@ or split-off household), not the family type. Family type has to be derived from
 ## 10. Clean woman × wave panel
 
 `wmp.klowf.build_panel()` combines the person file, the household file and the birth history
-into one row per woman and wave (89,680 rows, 22 columns). `notebooks/04_klowf_panel.ipynb`
+into one row per woman and wave (89,680 rows, 24 columns). `notebooks/klowf/04_klowf_panel.ipynb`
 builds it, checks it and saves it as `data/processed/klowf/klowf_panel.parquet` (`KLOWF_PANEL`,
 about 2.5 MB, git-ignored: it is person-level data). The job history is not used yet.
 
@@ -268,7 +275,8 @@ about 2.5 MB, git-ignored: it is person-level data). The job history is not used
 |---|---|
 | `OPID`, `Pwave`, `interview_date` | Keys and interview date (`PDAY`, format `YYYY-MM-DD`) |
 | `age`, `panel`, `education`, `region` | `P99AG`; `PGUBUN` (exists from wave 6; earlier rows are all the existing panel); `PP02ED01`; `H00CI01` |
-| `children` | Children ever born by the interview. Waves 1–8: birth history (births dated on or before the interview). Waves 9–10: previous count + births reported since then (`P15PG01`, `PP15PG02`); in the first interview these questions give lifetime births |
+| `children` | Children ever born by the interview. Waves 1–8: birth history (births dated on or before the interview). Waves 9–10: previous count + live births reported since then (`births_reported`, D-025); in the first interview these questions give lifetime births |
+| `pregnancy_reported`, `births_reported` | `P15PG01` (pregnant since the last survey; lifetime births at a first interview) and the live births reported in the wave (`reported_births`: 0 for a pregnancy not ended in a birth) |
 | `children_pp15cn` | `PP15CN` as is (waves 7–10); differs from the birth history in 13–16% of rows and is not used for `children` |
 | `employment_status`, `employed` | `ECST02` (employed / unemployed / inactive), `ECST03` (employed yes/no) |
 | `weekly_hours` | `JOBWH`, employed women only (`ECST03` = 1) |
@@ -306,7 +314,7 @@ results per wave, the table is enough; nothing needs to be run.
 2. Unzip them into `data/raw/klowf/`, keeping the folder names of the zips (section 2).
 3. Install the environment from the repository root (`README.md` → Setup):
    `py -m pip install -r requirements.txt` and `py -m pip install -e .`
-4. Run `notebooks/04_klowf_panel.ipynb` from top to bottom (about 3–6 minutes, mostly reading the
+4. Run `notebooks/klowf/04_klowf_panel.ipynb` from top to bottom (about 3–6 minutes, mostly reading the
    4.7 GB person file). Its checks stop it if anything differs, and it writes
    `data/processed/klowf/klowf_panel.parquet`.
 5. Load it in any notebook:
@@ -320,6 +328,10 @@ results per wave, the table is enough; nothing needs to be run.
 
 ## 11. Caveats
 
+- **Few births in the late waves.** Between waves 8 and 10 the panel sees very few births: young
+  married women leave the panel, and fewer of those who stay report a pregnancy (14.1–21.3% of
+  women aged 25–39 living with a spouse in waves 3–8, 4.2% in wave 10). Analyses of births report
+  how many each wave contributes (`notebooks/klowf/04_klowf_panel.ipynb`, section 3.1).
 - **Uneven coverage:** only 690 of the 2,584 person variables have responses in all 10 waves. 445 appear in a single wave, and 229 have no counted responses in the codebook. Before using a variable, check its per-wave frequency in the codebook.
 - **Panel change in wave 6:** the jump in sample size is the additional panel. Use `PweiCA` for
   cross-sections that pool both panels, and `PGUBUN` to separate them.
@@ -335,3 +347,23 @@ results per wave, the table is enough; nothing needs to be run.
 - **Licence:** the raw data and codebook are distributed under KWDI terms. Do not commit them, or any
   person-level data derived from them. `data/raw/klowf/`, `data/interim/` and `data/processed/klowf/`
   are git-ignored.
+
+## 12. Glossary
+
+Plain-language meaning of the terms used in the KLoWF notebooks.
+
+| Term | Meaning |
+|---|---|
+| Wave | One round of the survey. KLoWF interviews the same women about every two years; wave 1 is 2007–08 and wave 10 is 2024–25. |
+| Panel | A survey that follows the same people over time, instead of asking new people each time. |
+| Balanced / unbalanced panel | Balanced: only the women who answer every wave. Unbalanced: everyone, with however many waves they answered (the choice of this project, D-013). |
+| Attrition | Women leaving the survey between waves. If those who leave differ from those who stay, results can be biased (attrition bias). |
+| Weight (cross-sectional / longitudinal) | How many women in Korea each answer stands for, so that the sample looks like the population. Cross-sectional weights are for one wave at a time; longitudinal weights are for following the same women over several waves. |
+| Transition | One step from a wave to the next for one woman (e.g. wave 3 → wave 4): what changed, or whether she left. |
+| Standardised mean difference (SMD) | The difference between two groups divided by how spread out the values are. Above 0.1 (in absolute value) is usually read as a meaningful difference. Unlike a p-value, it does not grow with the sample size. |
+| Children ever born vs fertility rate | Children ever born counts all the children a woman has had so far. The total fertility rate (TFR, used by the OECD) is the number a woman would have over her life at the birth rates of one year. They are not the same thing. |
+| Fertility intention | Whether a woman says she plans to have a(nother) child (`P15FP01`). |
+| Fixed effects (wave) | A separate starting level for each wave in a model, so that changes that affect everyone in a wave (or a change in the questionnaire or the weights) do not drive the result. |
+| Linear probability model | A regression whose outcome is yes/no (e.g. a birth before the next wave); each coefficient is a change in the probability, in percentage points. |
+| Confidence interval | The range of values compatible with the data (95%: the method captures the true value 95 times in 100). A wide interval means the data cannot tell. |
+| Clustered standard error | An uncertainty measure that accounts for the same woman appearing in several waves, so her answers are not counted as independent. |
