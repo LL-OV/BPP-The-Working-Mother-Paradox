@@ -404,7 +404,11 @@ def build_panel():
 
 def cross_section_weight(panel):
     """Cross-sectional weight of each panel row (D-013): `weight_cross` in waves 1-5 and
-    `weight_cross_pooled` (existing + additional panel) in waves 6-10."""
+    `weight_cross_pooled` (existing + additional panel) in waves 6-10.
+
+    Weighted series step between waves 2-3 and 4-5 because the weights change, not the sample
+    (`notebooks/klowf/04_klowf_panel.ipynb`, section 4.2): do not read those steps as change.
+    """
     return panel["weight_cross"].where(panel["Pwave"] <= 5, panel["weight_cross_pooled"])
 
 
