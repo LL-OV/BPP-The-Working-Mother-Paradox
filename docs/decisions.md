@@ -144,7 +144,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Context:** The KLoWF person file is 4.7 GB with 2,584 columns; loading it whole is slow and memory-hungry.
 - **Decision:** Read it with `pyreadstat.read_sav(..., usecols=[...])`, loading only the columns each analysis needs. The codes `-9` (don't know / no response) and `-8` (refused) are converted to missing values.
 - **Consequences:** `pyreadstat` is pinned in `requirements.txt`. Each analysis declares its column list explicitly.
-- **Source:** commit `1ab2c82`, `notebooks/01_klowf_balanced_panel.ipynb` (section 1).
+- **Source:** commit `1ab2c82`, `notebooks/klowf/01_klowf_balanced_panel.ipynb` (section 1).
 
 ## D-013 — Use the unbalanced KLoWF panel with survey weights
 
@@ -155,7 +155,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Consequences:** Every KLoWF result states which weight and which waves it uses, and the main result is rerun on the balanced panel.
 - **Correction (2026-11-23):** the "about 8 percentage points" in the context compared the weighted full sample with the unweighted balanced panel, mixing two effects. Compared like for like (both unweighted), the balanced panel overstates employment by 4.5–6.4 points in waves 1–5 (selection); the weights lower the full-sample rate by a further 2–4 points. The decision stands. Evidence: `notebooks/klowf/01_klowf_balanced_panel.ipynb`, section 6.1.
 - **Note (2026-11-23):** the cross-sectional weights change between waves 2–3 and 4–5: weighted series step there while unweighted ones stay flat (wave 5: the total of the weights rises by 7.7% and younger women get more weight). A weighted change across those waves is not read as real change; pooled analyses use wave fixed effects and also show the main results unweighted. Evidence: `notebooks/klowf/04_klowf_panel.ipynb`, section 4.2.
-- **Source:** `notebooks/01_klowf_balanced_panel.ipynb` (section 9, Verdict).
+- **Source:** `notebooks/klowf/01_klowf_balanced_panel.ipynb` (section 9, Verdict).
 
 ## D-014 — Define panel exits as transitions and classify them with the next household roster
 
@@ -164,7 +164,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Context:** KLoWF has no variable that says why a woman leaves the survey, but the household roster of the next wave records what happened to each member.
 - **Decision:** An exit is a transition: the woman answers wave `w` and not `w+1` (w = 1–9; permanent if she never answers again). Each exit is classified with the roster of wave `w+1`: household not surveyed, lives there but not interviewed, temporarily apart, moved out (with reason) or died (`H01LT02C*`, `H01LA02C*`, `H01MO03*`). The helpers live in `src/wmp/klowf.py`.
 - **Consequences:** Attrition analyses use these definitions (`transitions`, `roster_status`). For 88% of the exits (lost household or not interviewed) the reason stays unknown.
-- **Source:** `notebooks/02_klowf_attrition.ipynb`.
+- **Source:** `notebooks/klowf/02_klowf_attrition.ipynb`.
 
 ## D-015 — Figures in one SVG folder per notebook, committed to git
 
@@ -173,7 +173,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Context:** Notebook charts were only visible inside the executed notebook, and running the KLoWF notebooks needs the licensed raw files and several minutes.
 - **Decision:** Each notebook saves its figures in `reports/figures/<notebook name>/` (e.g. `reports/figures/02_klowf_attrition/`), as SVG, with `wmp.plots.save_figure`, and the figures are committed. They only show aggregates. The SVG output is deterministic (no date, fixed ids), so a figure only changes in git when its data changes.
 - **Consequences:** The team and the report can use the figures without running the notebooks. Charts share the style and palette in `src/wmp/plots.py`.
-- **Source:** `AGENTS.md` → Project structure, `notebooks/02_klowf_attrition.ipynb`.
+- **Source:** `AGENTS.md` → Project structure, `notebooks/klowf/02_klowf_attrition.ipynb`.
 
 ## D-016 — Use the STATA version of the KLoWF job history
 
@@ -200,7 +200,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Context:** Each notebook read and cleaned its own columns from the four KLoWF files (5.3 GB). Merging every column of every file would give a multi-GB table, mostly empty, and the files have different units (woman, household, birth, job).
 - **Decision:** `wmp.klowf.build_panel()` builds one row per woman and wave (89,680 rows, 22 columns: keys, context, weights and the six analysis parameters) from the person file, household file and birth history. It is saved as `data/processed/klowf/klowf_panel.parquet` (`KLOWF_PANEL`, about 2.5 MB); `pyarrow` is added to `requirements.txt`.
 - **Consequences:** Later KLoWF analyses start from the panel instead of the raw files. It is person-level data: git-ignored like the rest of `data/processed/klowf/` (D-005), with `*.parquet` ignored as a safety net. Published tables hide shares based on fewer than 10 women.
-- **Source:** `notebooks/04_klowf_panel.ipynb`, `docs/datasets/klowf_overview.md` (section 10).
+- **Source:** `notebooks/klowf/04_klowf_panel.ipynb`, `docs/datasets/klowf_overview.md` (section 10).
 
 ## D-019 — Children ever born from the birth history, extended with births reported each wave
 
@@ -209,7 +209,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Context:** The birth history stops at wave 8. The created variable `PP15CN` (waves 7–10) differs from it in 13% of the rows, and adding up its increases between waves inflates the count (1.82 → 2.04 children in two waves for women aged 54 on average).
 - **Decision:** Waves 1–8: births in the birth history dated on or before the interview. Waves 9–10: the previous count plus the births reported since the last interview (`P15PG01`, `PP15PG02`), which match the birth-history increase in 99.9% of the cases in waves 2–8. At a woman's first interview (her first row, not `ROUNDF`) these questions give lifetime births. `PP15CN` is kept only for comparison.
 - **Consequences:** `children` never decreases within a woman and is missing for 0.7% of rows. The count is a stock (all women, all ages), not a fertility rate.
-- **Source:** `src/wmp/klowf.py` (`children_ever_born`), `notebooks/04_klowf_panel.ipynb` (sections 2–3).
+- **Source:** `src/wmp/klowf.py` (`children_ever_born`), `notebooks/klowf/04_klowf_panel.ipynb` (sections 2–3).
 
 ## D-020 — Family type and household size follow the KLoWF household-member definition
 
