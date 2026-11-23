@@ -402,14 +402,21 @@ def build_panel():
     return panel.sort_values(["OPID", "Pwave"]).reset_index(drop=True)
 
 
-def cross_section_weight(panel):
-    """Cross-sectional weight of each panel row (D-013): `weight_cross` in waves 1-5 and
-    `weight_cross_pooled` (existing + additional panel) in waves 6-10.
+def cross_section_weight(data, cross="weight_cross", pooled="weight_cross_pooled"):
+    """Cross-sectional weight of each row (D-013): `cross` in waves 1-5 and `pooled` (existing +
+    additional panel) in waves 6-10. The defaults are the panel's column names; on the raw
+    person file pass `cross="PweiC", pooled="PweiCA"`.
 
     Weighted series step between waves 2-3 and 4-5 because the weights change, not the sample
     (`notebooks/klowf/04_klowf_panel.ipynb`, section 4.2): do not read those steps as change.
     """
-    return panel["weight_cross"].where(panel["Pwave"] <= 5, panel["weight_cross_pooled"])
+    return data[cross].where(data["Pwave"] <= 5, data[pooled])
+
+
+def weighted_mean(data, var, weight="w"):
+    """Weighted mean of `var`, ignoring rows where `var` or `weight` is missing (NaN if none)."""
+    ok = data[var].notna() & data[weight].notna()
+    return np.average(data.loc[ok, var], weights=data.loc[ok, weight]) if ok.any() else np.nan
 
 
 def smd(data, var, group):
