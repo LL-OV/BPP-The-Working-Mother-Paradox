@@ -257,8 +257,9 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 
 `JOBWH` and `JOBSAL` are labelled "(1st–7th wave)", but the file has valid values in all 10 waves
 (about 4,000–5,600 per wave). `JOBWH` was checked against the OECD series for Korea (usual weekly
-hours of employed women aged 25–54, main job): the weighted means stay within 2.2 hours of it in
-every wave, so it is used in all 10 waves (`notebooks/klowf/04_klowf_panel.ipynb`, section 4.1).
+hours of employed women aged 25–54, main job): the weighted means differ from it by 2.2 hours at
+most and by less than 1 hour in 7 of the 10 waves, so it is used in all 10 waves
+(`notebooks/klowf/04_klowf_panel.ipynb`, section 4.1).
 `JOBSAL` has not been checked yet.
 
 There is no ready-made family-type variable. `H00TYPEww` is the household *panel* type (original
