@@ -36,6 +36,8 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-023](#d-023--weekly-hours-one-raw-file-for-the-37-country-and-the-usa-downloads) | Weekly hours: one raw file for the 37-country and the USA downloads | Accepted | 2026-11-21 |
 | [D-024](#d-024--oecd-clean-tables-four-columns-one-series-per-file-short-gaps-filled) | OECD clean tables: four columns, one series per file, short gaps filled | Proposed | 2026-11-23 |
 | [D-025](#d-025--reported-births-pregnancies-without-a-live-birth-count-as-zero) | Reported births: pregnancies without a live birth count as zero | Accepted | 2026-11-23 |
+| [D-026](#d-026--klowf-fertility-analysis-hypothesis-map-written-before-the-results) | KLoWF fertility analysis: hypothesis map written before the results | Accepted | 2026-11-24 |
+| [D-027](#d-027--klowf-fertility-analysis-primary-estimates-and-verdict-rules) | KLoWF fertility analysis: primary estimates and verdict rules | Accepted | 2026-11-24 |
 
 ---
 
@@ -267,6 +269,77 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** Births reported in a wave (`wmp.klowf.reported_births`) are 0 if there was no pregnancy, `PP15PG02` if it is positive, otherwise the number of pregnancy results that are a live birth; they are NaN only when `P15PG01` is missing or a birth is reported with no count and no result (10 first interviews in wave 8). In waves 1–8 a woman without a birth history is NaN only if she reported a live birth in those waves. The rest of D-019 is unchanged: waves 1–8 from the dated birth history, waves 9–10 as the previous count plus the reported births.
 - **Consequences:** 449 panel rows go from NaN to a count (NaN rows per wave fall from about 60 to about 15). The panel gains two columns: `pregnancy_reported` (`P15PG01`) and `births_reported`, so the counts can be checked and used without reading the raw person file again. Among the 998 women reporting a live birth in waves 2–8, the birth-history count rises by that number in 95.7% of the cases (the 99.9% of D-019 was over all rows, mostly zeros). Very few births are observed in the transitions 8→9 and 9→10: fewer women report a pregnancy in the source data and married young women leave the panel (figures in `notebooks/klowf/04_klowf_panel.ipynb`, section 3.1).
 - **Source:** `src/wmp/klowf.py` (`reported_births`, `children_ever_born`), `notebooks/klowf/04_klowf_panel.ipynb`.
+
+## D-026 — KLoWF fertility analysis: hypothesis map written before the results
+
+- **Date:** 2026-11-24
+- **Status:** Accepted
+- **Context:** The project hypothesis is that female employment alone does not lower fertility, but does when it comes with long hours, a large wage gap and little childcare support. KLoWF can test its pieces within Korea, but births are few (838 in 26,765 transitions of married women aged 25–49, counted before D-025), and a result read after the fact can be bent to fit. So each piece gets a measure, a prediction and the result that would contradict it before any model is run.
+- **Decision:**
+  - **Outcomes:** children ever born (descriptive) and, in the main model, a birth between waves w and w+1.
+  - **Samples:** labour descriptives use women aged 25–54 (as the OECD); the samples of the models are in D-027.
+  - **Work status:** not employed, or employed working under 35 h, 35–40 h, 41–52 h or over 52 h a week (`JOBWH`). 52 h is Korea's legal weekly maximum (40 normal hours plus 12 of overtime), phased in by firm size from 2018 to 2021. Employed women with no hours (67 rows of the model sample) are dropped and counted.
+  - **Pieces**, in the table below. The last column gives only the opposite direction; the verdict rules are in D-027.
+
+| Piece | OECD factor | KLoWF measure | Prediction if the hypothesis is true | Opposite result |
+|---|---|---|---|---|
+| H1 Work in itself | Female employment | Working 35–40 h vs not employed | No lower birth probability than non-employed women with the same intention and birth history | A birth penalty for employed women with the same intention |
+| H2 Long hours | Annual hours | Own hours over 52 h; husband's hours over 52 h (`P09WH07`); "my working hours affect my family life" (`W05WF05`) | Fewer births and intentions with long hours, and more reported conflict | More births or intentions with long hours |
+| H3 Wage gap (indirect) | Gender wage gap | Temporary contract (`WCSEL01`); her share of the couple's earnings, `JOBSAL / (JOBSAL + P09IN02)` | A temporary job lowers the birth probability. For the earnings share there are two opposite predictions: a large gap discourages births (the hypothesis), or women who earn less have more children (specialisation theory); the result says which one wins | More births with a temporary contract |
+| H4 Childcare support | Public spending on early childhood education and care | Employer maternity leave or childcare support (`WCBE071`, `WCBE141`, `WCBE151`); daycare use for a preschool child (`P18CC01A`); grandparents living with her or within 30 minutes (`P22LT03`/`P23LT04`, `P22HF06`/`P23HF07`); husband's housework (`PP08HW17FF`) | More support goes with more births, above all second births, and with fewer job exits at a birth | Fewer births with more support |
+| H5 Work as a barrier | — (mechanism) | Leaving the job in the year around a birth (`WSTAT`, `WCONS`, `WCHNG`; reason `WSR`) by contract (`WES`); wanting a child at w and not having one by w+1; reasons for not planning a child (`P15FP05`) | Mothers on temporary contracts leave their job more often; employed women who want a child have it less often than non-employed women with the same intention | Temporary mothers leave less, or employed women fulfil their intention more |
+
+- **Limits checked before the results:** values (`P27FV05`) and intention (`P15FP01`) are used from wave 2 only: in wave 1 values were not asked and intention was asked with a filter the documentation does not describe. Intention is asked only of married women in most waves. Public daycare (`P18NP02A`, 31–126 users per wave) is descriptive only. The husband's hours and income (and so her earnings share) and the grandparents' distance exist from wave 3 only.
+- **Figures already seen while planning** (declared here; computed before D-025):
+  - the next-wave birth rate is 4.4% for non-employed and about 2% for employed married women, which goes against H1 before any control;
+  - agreement with `W05WF05` rises from 21% (under 35 h) to 46% (over 52 h);
+  - "worried about my career" is the reason for not planning a child for only 3.0% of employed married women aged 25–39 ("already have enough": 57%; economic reasons: 22–26%), so this measure gives H5 little support;
+  - among employed women in the model sample, the share working over 52 h falls from 29% in wave 1 to 7% in wave 9, so H2 rests mostly on the early waves.
+- **Consequences:** The KLoWF notebooks 05–09 report these pieces as their primary results (D-027 lists which estimates are primary). Each KLoWF result is linked to an OECD factor, so the two parts of the project can be read together.
+- **Source:** this entry, committed before notebooks 05–09 exist.
+
+## D-027 — KLoWF fertility analysis: primary estimates and verdict rules
+
+- **Date:** 2026-11-24
+- **Status:** Accepted
+- **Context:** The pieces of D-026 need rules fixed in advance to become verdicts; otherwise a null or mixed result can be read as support. Births are few, so the models also need a minimum number of events.
+- **Decision:**
+  - **Models.**
+    - A (cross-section): `children ~ work_status + C(age5) + education + marital_status + panel + C(Pwave)`, women aged 25–49, cross-sectional weight (D-013). It shows an association only: causality runs both ways.
+    - B (main): `birth_next ~ work_status + C(parity) + recent_birth + age + age² + education + panel + C(Pwave)`, with parity 0 / 1 / 2+ and `recent_birth` = a birth in the 24 months before w. Married women living with their husband, aged 25–49 and not pregnant at w, in transitions between consecutive waves (D-014), with the longitudinal weight of w+1. Where pregnancy at w is unknown (a woman's first interview), births in the 9 months after w are not counted.
+    - "B + intention" adds `C(fertility_intention)` (yes / no / don't know) on transitions starting in waves 2–9. B without intention is also fitted on that same sample, only to compare the two.
+    - C (employees in the B sample): temporary contract, part time, employer family support (maternity leave or childcare support), log monthly wage, parity, recent birth, age, age², education and three periods (waves 1–3, 4–6, 7–9).
+    - D (the couple, transitions starting in waves 3–9): B plus husband over 52 h, husband does any weekday housework and grandparents nearby.
+    - In every model, education has three levels (high school or less / 2–3 year college / university or more).
+  - **Eight primary estimates**, all reported whatever the result. Each is a difference between two categories of one linear probability model, in percentage points, with a 95% CI and standard errors clustered by woman.
+    1. B + intention: 35–40 h vs not employed (H1). Intention is controlled because the question is whether work penalises women who want a child just as much.
+    2. B without intention, on all its transitions (waves 1–9): over 52 h vs 35–40 h (H2). Intention is not controlled: lower intention is part of the way long hours would act.
+    3. D: husband over 52 h (H2).
+    4. D: husband does housework (H4).
+    5. D: grandparents nearby (H4).
+    6. C: temporary vs regular contract (H3).
+    7. Women in the B + intention sample who want a child at w: a birth by w+1, employed vs not employed (H5).
+    8. Birth history (births since 1990 to mothers employed before the birth; unweighted, controlling for the mother's age at the birth and birth order): leaving the job around the birth, temporary vs regular contract (H5).
+  - **Verdict of each estimate.** Each estimate is compared with a threshold: −1 point for H1 (the base rate is 3.1% per interval, before D-025) and 0 for H2–H5. A 95% CI entirely on the predicted side of the threshold means it holds, entirely on the other side means it contradicts, and a CI that includes the threshold means inconclusive.
+  - **Verdict of a piece with two estimates** (H2, H4, H5). It holds if at least one estimate holds and the other does not contradict it; it is contradicted if at least one contradicts and none holds; otherwise it is inconclusive.
+  - **Overall verdict.**
+    - Support at the individual level: H1 holds and at least two of H2, H4 and H5 hold.
+    - Contradiction: H1 is contradicted robustly, that is, in the main estimate and also with a negative estimate and a CI excluding 0 in the logit (average marginal effect) and unweighted versions.
+    - Anything else is partial evidence, explained piece by piece.
+    - H3 does not count towards the overall verdict (two opposite predictions, indirect measure) and is described apart.
+  - **Power rule.** A model is fitted only with at least 10 events per parameter, controls included. If C, or the model of estimate 7, fails the rule, estimate 6 or 7 becomes a difference in rates with a 95% CI.
+  - **Fixed robustness checks**, for the models behind estimates 1–5 (B + intention, B and D), wherever they apply:
+    - logit;
+    - unweighted;
+    - balanced panel;
+    - all women (B only; on intention, see the limits in D-026);
+    - continuous hours capped at 84;
+    - values (`P27FV05`) added to B + intention;
+    - without the transitions 8→9 and 9→10;
+    - including women who return after an absence, with `log(months_between)`;
+    - dated outcome: only births conceived after interview w, in every transition.
+- **Consequences:** Everything not listed here is exploratory, including second births by daycare use. There is no correction for multiple testing: with eight independent estimates, the chance that at least one excludes 0 by chance alone is about one in three (1 − 0.95⁸ = 0.34), and the synthesis notebook says so. A change to these rules after the results needs a new entry that says what had been seen first.
+- **Source:** D-026; this entry, committed before notebooks 05–09 exist.
 
 ---
 
