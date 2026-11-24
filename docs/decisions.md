@@ -33,6 +33,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-020](#d-020--family-type-and-household-size-follow-the-klowf-household-member-definition) | Family type and household size follow the KLoWF household-member definition | Accepted | 2026-11-15 |
 | [D-021](#d-021--clean-oecd-gdp-table-long-status-per-value-one-extrapolated-gap) | Clean OECD GDP table: long, status per value, one extrapolated gap | Accepted | 2026-11-18 |
 | [D-022](#d-022--clean-oecd-education-table-tertiary-share-by-age-group) | Clean OECD education table: tertiary share by age group | Accepted | 2026-11-20 |
+| [D-023](#d-023--weekly-hours-one-raw-file-for-the-37-country-and-the-usa-downloads) | Weekly hours: one raw file for the 37-country and the USA downloads | Accepted | 2026-11-21 |
 | [D-024](#d-024--oecd-clean-tables-four-columns-one-series-per-file-short-gaps-filled) | OECD clean tables: four columns, one series per file, short gaps filled | Proposed | 2026-11-23 |
 | [D-025](#d-025--reported-births-pregnancies-without-a-live-birth-count-as-zero) | Reported births: pregnancies without a live birth count as zero | Accepted | 2026-11-23 |
 
