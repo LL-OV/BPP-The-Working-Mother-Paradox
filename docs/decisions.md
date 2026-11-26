@@ -203,6 +203,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** `wmp.klowf.build_panel()` builds one row per woman and wave (89,680 rows, 22 columns: keys, context, weights and the six analysis parameters) from the person file, household file and birth history. It is saved as `data/processed/klowf/klowf_panel.parquet` (`KLOWF_PANEL`, about 2.5 MB); `pyarrow` is added to `requirements.txt`.
 - **Consequences:** Later KLoWF analyses start from the panel instead of the raw files. It is person-level data: git-ignored like the rest of `data/processed/klowf/` (D-005), with `*.parquet` ignored as a safety net. Published tables hide shares based on fewer than 10 women.
 - **Source:** `notebooks/klowf/04_klowf_panel.ipynb`, `docs/datasets/klowf_overview.md` (section 10).
+- **Correction (2026-11-26):** the small-cell rule, as every KLoWF notebook applies it (`wmp.reporting`). A count of 1–9 is shown as "<10" (0 stays 0). A share is also hidden when its events, its non-events or its base number 1–9, because any of them would reveal such a count. There is no secondary suppression: a published count stays even if a hidden one can be worked out by subtracting two published counts.
 
 ## D-019 — Children ever born from the birth history, extended with births reported each wave
 
