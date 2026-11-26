@@ -358,6 +358,35 @@ pregnancy (`dated_births`). Columns: `OPID`, `birth_date` (the 15th of the birth
 `data/processed/klowf/klowf_births.parquet` (`KLOWF_BIRTHS`, about 0.1 MB, git-ignored like the
 panel) and the models read that file.
 
+### The sample of the birth models
+
+`wmp.klowf.model_frame(panel, mechanisms, births)` gives one row per woman and wave w = 1–9
+after which she answers again, with the outcome of D-027 (`birth_next`), the variables at w and
+the longitudinal weight of her next interview (`weight_next`). It adds the model variables:
+`work_status` (not employed, or employed under 35 / 35–40 / 41–52 / over 52 hours a week, D-026),
+`education_level` (three levels, D-027), `parity` (0 / 1 / 2 or more children), `period` (waves
+1–3, 4–6, 7–9), `husband_long_hours` (over 52 hours a week; no job counts as no, from wave 3) and
+`husband_does_housework`. Each sample rule of model B is a True/False column, and
+`wmp.klowf.sample_flow` applies them in order (`B_SAMPLE`) and counts the rows, women and births
+left and dropped at each step:
+
+| Step | Rows | Births |
+|---|---|---|
+| All transitions (w = 1–9, she answers again) | 74,361 | 683 |
+| Next interview at w + 1 | 71,777 | 520 |
+| Married, living with her husband at w | 52,305 | 420 |
+| Aged 25–49 at w | 26,765 | 413 |
+| Not pregnant at w | 26,196 | 397 |
+| Positive longitudinal weight at w + 1 (D-027) | 26,028 | 386 |
+| Work status known (employed women with hours) | 25,967 | 383 |
+| Intention known (waves 2–9) | 25,951 | 383 |
+| Controls known | 25,937 | 383 |
+
+The models fit with `wmp.regression` (`fit_linear`, `fit_logit`, `marginal_effects`): probability
+weights and standard errors clustered by woman, as Stata's `[pweight], vce(cluster)`. The fits
+refuse missing or zero weights, so a weighted model and its unweighted check use the same rows,
+and they refuse a model under the power rule of D-027 (10 events per parameter).
+
 ### Why the panel file is not shared
 
 The panel, the mechanisms table and the births table are not in git and must not be sent to

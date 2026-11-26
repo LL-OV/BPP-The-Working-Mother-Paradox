@@ -178,7 +178,8 @@ EDUCATION = {1: "no schooling", 2: "primary school", 3: "middle school", 4: "hig
 SPOUSE_APART_REASON = {1: "husband's job", 2: "own job", 3: "children's education",
                        4: "caring for family", 5: "study", 6: "financial difficulties",
                        7: "health", 8: "military service", 9: "other"}
-SPOUSAL_ARRANGEMENTS = ["lives with spouse", "lives apart from spouse", "separated", "no spouse"]
+LIVES_WITH_SPOUSE = "lives with spouse"
+SPOUSAL_ARRANGEMENTS = [LIVES_WITH_SPOUSE, "lives apart from spouse", "separated", "no spouse"]
 REGION = {1: "Seoul", 2: "Busan", 3: "Daegu", 4: "Incheon", 5: "Gwangju", 6: "Daejeon",
           7: "Ulsan", 8: "Gyeonggi", 9: "Gangwon", 10: "Chungbuk", 11: "Chungnam", 12: "Jeonbuk",
           13: "Jeonnam", 14: "Gyeongbuk", 15: "Gyeongnam", 16: "Jeju", 17: "Sejong"}
@@ -462,6 +463,7 @@ def build_panel():
 # (checked in notebook 03); waves 1-2 ask his weekly hours by type of job instead, which do not
 # give the same share over 52 hours (D-026), so they are not used.
 DISTANCE_FROM_WAVE = 3
+HUSBAND_JOB_FROM_WAVE = 3
 # Intention (P15FP01) and the reason for not planning a child (P15FP05) are used from wave 2: in
 # wave 1 they were asked with a filter the documentation does not describe (D-026)
 INTENTION_FROM_WAVE = 2
@@ -749,6 +751,119 @@ def next_wave_births(panel, births):
         "pregnant_w": out["pregnant"].fillna(False).astype(bool) | out["birth_within_9m"],
         "birth_next": out["birth_next"], "recent_birth_w": out["recent_birth_w"],
     }).sort_values(["OPID", "Pwave"]).reset_index(drop=True)
+
+
+# --- Model variables (D-026, D-027) ---------------------------------------------------------------
+NOT_EMPLOYED = "not employed"
+WORK_STATUS = [NOT_EMPLOYED, "under 35 h", "35-40 h", "41-52 h", "over 52 h"]   # category order
+LEGAL_MAX_HOURS = 52   # Korea's weekly maximum: 40 normal hours plus 12 of overtime (D-026)
+EDUCATION_LEVELS = {"high school or less": ["no schooling", "primary school", "middle school",
+                                            "high school"],
+                    "2-3 year college": ["2-3 year college"],
+                    "university or more": ["university", "graduate school"]}
+
+
+def _grouped(values, groups, ordered=True):
+    """Values -> categorical of the group they belong to (`groups`: name -> members, in category
+    order); values in no group become NaN."""
+    return _labelled(values, {m: name for name, members in groups.items() for m in members},
+                     ordered)
+
+
+def work_status(panel):
+    """Work status of D-026: not employed, or employed by weekly hours (`weekly_hours`): under 35,
+    35-40, over 40 up to 52 (labelled 41-52; hours can have decimals) and over 52. Missing for
+    employed women with no hours (missing or 0): leave them out and count them."""
+    employed = panel["employed"].eq(True).fillna(False)
+    not_employed = panel["employed"].eq(False).fillna(False)
+    hours = panel["weekly_hours"].where(employed)
+    status = np.select([not_employed, (hours > 0) & (hours < 35), (hours >= 35) & (hours <= 40),
+                        (hours > 40) & (hours <= LEGAL_MAX_HOURS), hours > LEGAL_MAX_HOURS],
+                       WORK_STATUS, default=None)
+    return pd.Series(pd.Categorical(status, categories=WORK_STATUS, ordered=True),
+                     index=panel.index)
+
+
+def education_level(panel):
+    """The three education levels of every model (D-027), from `education`."""
+    return pd.Series(_grouped(panel["education"], EDUCATION_LEVELS), index=panel.index)
+
+
+B_AGES = (25, 49)
+PARITY = ["0", "1", "2+"]   # children ever born at w
+PERIODS = {"waves 1-3": [1, 2, 3], "waves 4-6": [4, 5, 6], "waves 7-9": [7, 8, 9]}   # model C
+# The sample rules of model B (D-027), in the order `sample_flow` applies them
+B_SAMPLE = [("next interview at w + 1", "consecutive"),
+            ("married, living with her husband at w", "married_with_husband"),
+            ("aged 25-49 at w", "aged_25_49"),
+            ("not pregnant at w", "not_pregnant"),
+            ("positive longitudinal weight at w + 1", "weight_positive"),
+            ("work status known (employed women with hours)", "status_known"),
+            ("intention known (waves 2-9)", "intention_known"),
+            ("controls known", "controls_known")]
+
+
+def model_frame(panel, mechanisms, births):
+    """One row per woman and wave w = 1..9 after which she answers again (`next_wave_births`),
+    for the birth models of D-027: the panel and mechanisms variables at w, the outcome
+    `birth_next`, the longitudinal weight of her next interview (`weight_next`) and one
+    True/False column per sample rule of `B_SAMPLE` (apply them with `sample_flow`).
+
+    Derived columns: `work_status`, `education_level`, `parity` (0 / 1 / 2+ children at w),
+    `period` (`PERIODS`), `husband_long_hours` (over 52 h a week, False when he has no job,
+    from wave 3; D-027) and `husband_does_housework` (any weekday minutes). `births` is
+    `dated_births` (saved as `KLOWF_BIRTHS`).
+    """
+    key = ["OPID", "Pwave"]
+    weight_next = panel[[*key, "weight_long"]].rename(
+        columns={"Pwave": "next_wave", "weight_long": "weight_next"})
+    frame = (next_wave_births(panel, births)
+             .merge(panel.merge(mechanisms, on=key, validate="one_to_one"), on=key,
+                    validate="one_to_one")
+             .merge(weight_next, on=["OPID", "next_wave"], validate="one_to_one"))
+
+    children = frame["children"]
+    hours = frame["husband_weekly_hours"]
+    no_job = frame["husband_employed"].eq(False).fillna(False)
+    housework = frame["husband_housework_min"]
+    frame = frame.assign(
+        work_status=work_status(frame),
+        education_level=education_level(frame),
+        parity=pd.Categorical(np.select([children == 0, children == 1, children >= 2], PARITY,
+                                        default=None), categories=PARITY, ordered=True),
+        period=_grouped(frame["Pwave"], PERIODS, ordered=False),
+        husband_long_hours=_known(hours > LEGAL_MAX_HOURS, no_job | hours.notna())
+                           .where(frame["Pwave"] >= HUSBAND_JOB_FROM_WAVE),
+        husband_does_housework=_known(housework > 0, housework == 0),
+    )
+    return frame.assign(
+        married_with_husband=frame["spousal_arrangement"].eq(LIVES_WITH_SPOUSE),
+        aged_25_49=frame["age"].between(*B_AGES),
+        not_pregnant=~frame["pregnant_w"],
+        weight_positive=frame["weight_next"] > 0,
+        status_known=frame["work_status"].notna(),
+        # intention is not used in wave 1 (D-026), so it is only required from wave 2
+        intention_known=frame["fertility_intention"].notna() | (frame["Pwave"] < INTENTION_FROM_WAVE),
+        controls_known=frame[["parity", "education_level", "age", "panel"]].notna().all(axis=1),
+    )
+
+
+def sample_flow(frame, steps=B_SAMPLE, outcome="birth_next"):
+    """Keep the rows of `frame` that pass every step (label, True/False column), in order, and
+    count the rows, women and events (`outcome`) left after each step and dropped by it: the
+    sample-flow table of a model. Returns the kept rows and the table."""
+    keep = pd.Series(True, index=frame.index)
+    women, events = frame["OPID"], frame[outcome]
+    rows = []
+    for label, column in [("all transitions", None), *steps]:
+        if column is not None:
+            keep &= frame[column]
+        rows.append({"step": label, "rows": int(keep.sum()), "women": women[keep].nunique(),
+                     "events": int(events[keep].sum())})
+    flow = pd.DataFrame(rows)
+    for count in ("rows", "events"):
+        flow[f"{count}_dropped"] = flow[count].shift() - flow[count]
+    return frame[keep], flow
 
 
 # --- Weights and balance statistics ---------------------------------------------------------------
