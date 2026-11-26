@@ -204,9 +204,11 @@ pregnancies 1–3, `P15CB01DA`/`P15CB02DA` and `P15CB01EA`/`P15CB02EA` for 4–5
 1,243 dated reports fall in the same month as a birth of the same woman in the history.
 `P15CB01A`–`E` (child 1–5 birth dates) are almost all lifetime answers at a first interview (waves 1
 and 6) and are not used. `dated_births()` joins the history and the reports of waves 9–10 (47 more
-births), and `next_wave_births()` gives one row per woman and wave with the births between two
-interviews for model B (D-027): a birth within 9 months of the interview comes from a pregnancy
-under way at it, and one after 9 months is `birth_next`.
+births), each put on the right side of the interviews around it (`align_to_record`: `WBOD` for the
+history, the wave of the report for waves 9–10; 2 of the 47 move), and `next_wave_births()` gives
+one row per woman and wave with the births between two interviews for model B (D-027): a birth
+within 9 months of the interview comes from a pregnancy under way at it, and one after 9 months is
+`birth_next`.
 
 ### Job history (`JOB_HISTORY_DTA`)
 
@@ -354,7 +356,8 @@ each question and saves it as `data/processed/klowf/klowf_mechanisms.parquet`
 
 `wmp.klowf.build_births()` gives one row per dated birth (24,051 rows): the 24,004 births of the
 birth history (waves 1–8) and the 47 live births reported in waves 9–10 with the end date of the
-pregnancy (`dated_births`). Columns: `OPID`, `birth_date` (the 15th of the birth month) and
+pregnancy (`dated_births`). Columns: `OPID`, `birth_date` (the 15th of the birth month, except 23
+births in the month of an interview, moved to its right side by `align_to_record`) and
 `month_known` (19 births have no month). It needs the person file, so
 `notebooks/klowf/06_klowf_fertility_models.ipynb` saves it once as
 `data/processed/klowf/klowf_births.parquet` (`KLOWF_BIRTHS`, about 0.1 MB, git-ignored like the
@@ -439,7 +442,7 @@ per wave, these tables are enough; nothing needs to be run.
   women aged 25–39 living with a spouse in waves 3–8, 4.2% in wave 10). Analyses of births report
   how many each wave contributes (`notebooks/klowf/04_klowf_panel.ipynb`, section 3.1).
 - **Pregnancy at the interview is under-reported.** Of the births dated less than 9 months after a
-  follow-up interview (waves 1–7), only 37% were flagged as "still in pregnancy" (`P15PG05*` = 5)
+  follow-up interview (waves 1–7), only 38% were flagged as "still in pregnancy" (`P15PG05*` = 5)
   at it, and half of the flagged women report a birth at the next interview. Analyses of births
   must also use the birth dates to tell who was already pregnant (`notebooks/klowf/04_klowf_panel.ipynb`,
   section 3.2).

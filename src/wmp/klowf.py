@@ -372,7 +372,7 @@ def pregnant_at_interview(person):
     additional panel in wave 6 and 2,612 women who start in other waves.
 
     It misses many pregnancies (`notebooks/klowf/04_klowf_panel.ipynb`, section 3.2): of the
-    births dated less than 9 months after a follow-up interview in waves 1-7, 37% were flagged
+    births dated less than 9 months after a follow-up interview in waves 1-7, 38% were flagged
     at it, and 51.5% of the flagged women report a birth at their next interview.
     """
     follow_up = person["Pwave"] > first_interview_wave(person)
@@ -773,28 +773,40 @@ RECENT_BIRTH_MONTHS = 24   # `recent_birth_w`: calendar months, as in notebook 0
 
 def reported_birth_dates(person):
     """One row per live birth reported in each wave (a pregnancy result `P15PG05A`-`E` = 1), dated
-    by the end of that pregnancy (`PREGNANCY_END`) with `birth_dates`. The 4 reported live births
-    with no end date are dropped. In waves 2-8 every dated report falls in the same month as a
-    birth of the same woman in the birth history (1,243 of 1,243)."""
+    by the end of that pregnancy (`PREGNANCY_END`) with `birth_dates` and put on the right side of
+    the interviews around it (`align_to_record`): a report belongs to the interview of its wave,
+    and is retrospective at her first interview. The 4 reported live births with no end date are
+    dropped. In waves 2-8 every dated report falls in the same month as a birth of the same woman
+    in the birth history (1,243 of 1,243).
+
+    `person` needs `REPORTED_BIRTH_DATE_COLUMNS` and `interview_date` (`interview_dates`), for all
+    waves."""
+    first_interview = person["Pwave"] == first_interview_wave(person)
     rows = []
     for result, (s, (year, month)) in zip(PREGNANCY_RESULTS, PREGNANCY_END.items()):
         live = person[person[result] == LIVE_BIRTH]
         rows.append(pd.DataFrame({"OPID": live["OPID"], "Pwave": live["Pwave"], "pregnancy": s,
-                                  "BTY": live[year], "BTM": live[month]}))
-    return birth_dates(pd.concat(rows, ignore_index=True)).reset_index(drop=True)
+                                  "BTY": live[year], "BTM": live[month],
+                                  "retrospective": first_interview[live.index]}))
+    dated = birth_dates(pd.concat(rows, ignore_index=True)).reset_index(drop=True)
+    retrospective = dated.pop("retrospective")
+    return align_to_record(dated, person, dated["Pwave"], retrospective)
 
 
-def dated_births(reported, history=None):
-    """One row per dated birth: the birth history (waves 1-8) and the births reported in waves
-    9-10 (`reported_birth_dates`). The two do not overlap: the reports of waves 9-10 cover the
-    time after a woman's last interview up to wave 8, which the history ends with.
+def dated_births(person, history=None):
+    """One row per dated birth: the birth history (waves 1-8, `history_birth_dates`) and the
+    births reported in waves 9-10 (`reported_birth_dates`). The two do not overlap: the reports of
+    waves 9-10 cover the time after a woman's last interview up to wave 8, which the history ends
+    with.
 
-    `history` is the birth history with `OPID`, `BTY` and `BTM`; it is read if not given."""
+    `person` needs `REPORTED_BIRTH_DATE_COLUMNS` and `interview_date` (`interview_dates`), for all
+    waves; `history` is the birth history with `OPID`, `BTY`, `BTM` and `WBOD`, read if not given."""
     if history is None:
-        history = load_birth_history(["OPID", "BTY", "BTM"])
+        history = load_birth_history(["OPID", "BTY", "BTM", "WBOD"])
     columns = ["OPID", "birth_date", "month_known"]
+    reported = reported_birth_dates(person)
     later = reported.loc[reported["Pwave"] > LAST_HISTORY_WAVE, columns]
-    births = pd.concat([birth_dates(history)[columns], later], ignore_index=True)
+    births = pd.concat([history_birth_dates(history, person)[columns], later], ignore_index=True)
     births["OPID"] = births["OPID"].astype(int)
     return births
 
@@ -802,7 +814,9 @@ def dated_births(reported, history=None):
 def build_births():
     """Dated births of every woman (`dated_births`), saved as `KLOWF_BIRTHS` by notebook 06 so
     that the models do not read the person file (4.7 GB) each time."""
-    return dated_births(reported_birth_dates(load_person(REPORTED_BIRTH_DATE_COLUMNS)))
+    person = load_person([*REPORTED_BIRTH_DATE_COLUMNS, "PDAY"])
+    person["interview_date"] = interview_dates(person)
+    return dated_births(person)
 
 
 def next_wave_births(panel, births):
@@ -819,7 +833,8 @@ def next_wave_births(panel, births):
     - `recent_birth_w`: a birth in the 24 calendar months up to the interview at w.
 
     `panel` needs `OPID`, `Pwave`, `interview_date` and `pregnant` (`build_panel`); `births` is
-    `dated_births`. Births are dated on the 15th of their month; the 9-month windows count a
+    `dated_births`. Births are dated on the 15th of their month, or on the edge of the window of
+    the interview that recorded them (`align_to_record`); the 9-month windows count a
     month as `DAYS_PER_MONTH` days. A birth with no month (dated mid-year) in any window raises an
     error, because its window would be a guess (none does today).
     """
