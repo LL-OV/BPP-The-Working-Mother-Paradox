@@ -196,6 +196,16 @@ not say), whether she quit, the reason in four groups, whether the job was a wag
 non-regular one (as the panel's `non_regular`), the birth order, year and five-year period, and
 her age at the birth (D-026, correction of 2026-11-25).
 
+The birth history stops at wave 8. For births after it, `wmp.klowf.reported_birth_dates()` dates
+each live birth reported in a wave by the end of that pregnancy (`P15PG10*`/`P15PG11*` for
+pregnancies 1–3, `P15CB01DA`/`P15CB02DA` and `P15CB01EA`/`P15CB02EA` for 4–5). In waves 2–8 all
+1,243 dated reports fall in the same month as a birth of the same woman in the history.
+`P15CB01A`–`E` (child 1–5 birth dates) are almost all lifetime answers at a first interview (waves 1
+and 6) and are not used. `dated_births()` joins the history and the reports of waves 9–10 (47 more
+births), and `next_wave_births()` gives one row per woman and wave with the births between two
+interviews for model B (D-027): a birth within 9 months of the interview comes from a pregnancy
+under way at it, and one after 9 months is `birth_next`.
+
 ### Job history (`JOB_HISTORY_DTA`)
 
 One row per job and wave (45,322 rows, 9,657 women): every job held at the survey, or held at the

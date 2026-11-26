@@ -651,6 +651,100 @@ def childbirth_job_change(births=None):
     return change.sort_values(["OPID", "birth_order"]).reset_index(drop=True)
 
 
+# --- Births between two interviews (model B, D-027) -----------------------------------------------
+# End of each pregnancy reported since the last survey (year, month): pregnancies 1-3 and 4-5 use
+# different variable names
+PREGNANCY_END = {"A": ("P15PG10A", "P15PG11A"), "B": ("P15PG10B", "P15PG11B"),
+                 "C": ("P15PG10C", "P15PG11C"), "D": ("P15CB01DA", "P15CB02DA"),
+                 "E": ("P15CB01EA", "P15CB02EA")}
+REPORTED_BIRTH_DATE_COLUMNS = ["OPID", "Pwave", *PREGNANCY_RESULTS,
+                               *[c for pair in PREGNANCY_END.values() for c in pair]]
+DAYS_PER_MONTH = 30.44
+PREGNANT_MONTHS = 9        # a birth this soon after an interview comes from a pregnancy before it
+RECENT_BIRTH_MONTHS = 24   # `recent_birth_w`: calendar months, as in notebook 02
+
+
+def reported_birth_dates(person):
+    """One row per live birth reported in each wave (a pregnancy result `P15PG05A`-`E` = 1), dated
+    by the end of that pregnancy (`PREGNANCY_END`) with `birth_dates`. The 4 reported live births
+    with no end date are dropped. In waves 2-8 every dated report falls in the same month as a
+    birth of the same woman in the birth history (1,243 of 1,243)."""
+    rows = []
+    for result, (s, (year, month)) in zip(PREGNANCY_RESULTS, PREGNANCY_END.items()):
+        live = person[person[result] == LIVE_BIRTH]
+        rows.append(pd.DataFrame({"OPID": live["OPID"], "Pwave": live["Pwave"], "pregnancy": s,
+                                  "BTY": live[year], "BTM": live[month]}))
+    return birth_dates(pd.concat(rows, ignore_index=True)).reset_index(drop=True)
+
+
+def dated_births(reported, history=None):
+    """One row per dated birth: the birth history (waves 1-8) and the births reported in waves
+    9-10 (`reported_birth_dates`). The two do not overlap: the reports of waves 9-10 cover the
+    time after a woman's last interview up to wave 8, which the history ends with.
+
+    `history` is the birth history with `OPID`, `BTY` and `BTM`; it is read if not given."""
+    if history is None:
+        history = load_birth_history(["OPID", "BTY", "BTM"])
+    columns = ["OPID", "birth_date", "month_known"]
+    later = reported.loc[reported["Pwave"] > LAST_HISTORY_WAVE, columns]
+    births = pd.concat([birth_dates(history)[columns], later], ignore_index=True)
+    births["OPID"] = births["OPID"].astype(int)
+    return births
+
+
+def next_wave_births(panel, births):
+    """One row per woman and wave w = 1..9 after which she answers again (D-014), with the births
+    between the interview at w and her next one (D-027, model B).
+
+    - `next_wave` (w + 1, or later after an absence), `consecutive` (`next_wave` = w + 1) and
+      `months_between` the two interviews;
+    - `birth_within_9m`: a birth at most 9 months after the interview, from a pregnancy that
+      began before it;
+    - `pregnant_w`: flagged as pregnant at w (`pregnant`, missing at first interviews, counted as
+      not flagged) or `birth_within_9m`;
+    - `birth_next`: a birth more than 9 months after the interview at w and by the next one;
+    - `recent_birth_w`: a birth in the 24 calendar months up to the interview at w.
+
+    `panel` needs `OPID`, `Pwave`, `interview_date` and `pregnant` (`build_panel`); `births` is
+    `dated_births`. Births are dated on the 15th of their month; the 9-month windows count a
+    month as `DAYS_PER_MONTH` days. A birth with no month (dated mid-year) in any window raises an
+    error, because its window would be a guess (none does today).
+    """
+    trans = transitions(presence_matrix(panel))
+    trans = trans[~trans["permanent"]]
+    trans["next_wave"] = (trans["Pwave"] + 1 + trans["waves_absent"].fillna(0)).astype(int)
+    spells = (trans[["OPID", "Pwave", "next_wave"]]
+              .merge(panel[["OPID", "Pwave", "interview_date", "pregnant"]], on=["OPID", "Pwave"],
+                     validate="one_to_one")
+              .merge(panel[["OPID", "Pwave", "interview_date"]].rename(
+                         columns={"Pwave": "next_wave", "interview_date": "next_interview"}),
+                     on=["OPID", "next_wave"], validate="one_to_one"))
+
+    pairs = spells[["OPID", "Pwave", "interview_date", "next_interview"]].merge(births, on="OPID")
+    months = (pairs["birth_date"] - pairs["interview_date"]).dt.days / DAYS_PER_MONTH
+    after = pairs["birth_date"] > pairs["interview_date"]
+    within_9m = after & (months <= PREGNANT_MONTHS)
+    next_ = after & (months > PREGNANT_MONTHS) & (pairs["birth_date"] <= pairs["next_interview"])
+    recent = ~after & (pairs["birth_date"]
+                       > pairs["interview_date"] - pd.DateOffset(months=RECENT_BIRTH_MONTHS))
+    if ((within_9m | next_ | recent) & ~pairs["month_known"]).any():
+        raise ValueError("a birth with no month falls in a window: date it before using it")
+    flags = (pd.DataFrame({"birth_within_9m": within_9m, "birth_next": next_,
+                           "recent_birth_w": recent})
+             .groupby([pairs["OPID"], pairs["Pwave"]]).any())
+
+    out = spells.join(flags, on=["OPID", "Pwave"])
+    out[flags.columns] = out[flags.columns].fillna(False).astype(bool)
+    return pd.DataFrame({
+        "OPID": out["OPID"], "Pwave": out["Pwave"], "next_wave": out["next_wave"],
+        "consecutive": out["next_wave"] == out["Pwave"] + 1,
+        "months_between": (out["next_interview"] - out["interview_date"]).dt.days / DAYS_PER_MONTH,
+        "birth_within_9m": out["birth_within_9m"],
+        "pregnant_w": out["pregnant"].fillna(False).astype(bool) | out["birth_within_9m"],
+        "birth_next": out["birth_next"], "recent_birth_w": out["recent_birth_w"],
+    }).sort_values(["OPID", "Pwave"]).reset_index(drop=True)
+
+
 # --- Weights and balance statistics ---------------------------------------------------------------
 def cross_section_weight(data, cross="weight_cross", pooled="weight_cross_pooled"):
     """Cross-sectional weight of each row (D-013): `cross` in waves 1-5 and `pooled` (existing +
