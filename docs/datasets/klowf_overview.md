@@ -76,7 +76,9 @@ names are kept as they come out of the KWDI zips, spaces and brackets included.
 - **Household follow-up:** the household file only contains households that were surveyed in that
   wave. A row of wave `w+1` carries the household's earlier IDs (`H00HHID{w}`), so the household of a
   woman seen in wave `w` can be looked up in wave `w+1`; if it is not there, the whole household was
-  not surveyed. `H00ANww` (1 = Success, 2 = Non-success) records the household's response history.
+  not surveyed. A household that split carries the same earlier ID in two or more rows of wave `w+1`
+  (4 to 63 such IDs per transition): look her up in all of them, as `wmp.klowf.roster_status`
+  does (D-014). `H00ANww` (1 = Success, 2 = Non-success) records the household's response history.
 - **Response flags:** `WAVE1` … `WAVE10` record whether the woman responded in each wave.
   `ROUNDF` = wave in which she entered the sample. It is not always her first interview: in 12% of
   the person rows her first row in the file is a later wave (e.g. women listed in a wave-1
@@ -180,7 +182,7 @@ median 2). Read with `pyreadstat.read_sav`; labels are in English.
 | Block | Variables |
 |---|---|
 | Survey info | `OPID`, `ENTERW` (wave of first entry), `PwaveB_1`…`_8` (new/existing response by wave), `FIRST` / `LAST` (first / last birth) |
-| Birth | `BTNUM` (birth order), `BTY` / `BTM` (year / month, 1958–2021), `BTSEX`; `WBOD` = where the birth was recorded: 1–8 = retrospective record at entry in that wave, `w1`…`w4` (e.g. 21, 84) = new birth reported in wave `w` |
+| Birth | `BTNUM` (birth order), `BTY` / `BTM` (year / month, 1958–2021), `BTSEX`; `WBOD` = where the birth was recorded: 1–8 = retrospective record at her first interview, in that wave; `w1`…`w4` (e.g. 21, 84) = new birth reported in wave `w`, so after her previous interview. `wmp.klowf.history_birth_dates` uses it to put the births dated on the 15th on the right side of an interview (D-025) |
 | After the birth | breastfeeding `LACTA`, child's and mother's health `HTHBABY` / `HTHMOM` (wave 6+), postnatal depression `HTHDEP` (wave 7+) — few cases (≤ 1,243) |
 | Mother | birth year/month `MOMBTY` / `MOMBTM`, death `MOMDTY` / `MOMDTM`, first marriage `MLY` / `MLM` |
 | **Job around the birth** | `WSTAT` job changed in the year before/after the birth (1 = yes, 2 = no); if not, `WCONS` (kept the same job / stayed jobless); if yes, `WCHNG` (got a new job / quit); start of new job `WNY` / `WNM`; quit date `WSY` / `WSM`; **`WSR` main reason for quitting** (15 codes, e.g. "to devote myself to childcare", "no one to take care of the child"); job held: occupation `WCJ`, wage/non-wage `WRJ`, regular/non-regular `WES`, contract length `WET`; `WORKW` = wave the job information comes from |
@@ -223,7 +225,7 @@ are in Korean** (despite `_eng_` in the name); the variable labels are in Englis
 | Wage workers | regular/non-regular `WCSEL01`, full/part-time `WCSEL03`, contract (`WCT*`), company type and size `WCKD` / `WCEMP`, union `WCUNI*`, **benefits `WCBE*`** (maternity leave `WCBE05*`, parental leave `WCBE07*`, father's parental leave `WCBE08*`, childbirth subsidy, childcare cost support, workplace childcare, shorter hours for childcare…; suffix 1 = provided, 2 = received, 3 = days used) |
 | Non-wage / special-type | `NC*`, `NF*`, `SC*` |
 | Intentions | keep or change the job (`JOBMCH*` waves 6–8; `WM*`, `NM*`, `SM*` waves 1–5) |
-| **Reasons for quitting** | waves 1–5: `WRED01` (employer's demand / own will), `WRED02` (21 reasons, incl. pregnancy or childbirth, no one to look after the children, children's education, housework); waves 6–8: `JOBRED` (workplace / personal / work–family reconciliation), with details in `JOBRED01`, `JOBRED02` and `JOBRED03` (no childcare, marriage, pregnancy or childbirth, childcare, children's education…); severance and unemployment benefit (`WROUT*`, `JOBROUT*`) |
+| **Reasons for quitting** | waves 1–5, one question per kind of job (a quit job answers at most one): wage jobs `WRED01` (employer's demand / own will) and `WRED02` (21 reasons, incl. pregnancy or childbirth, no one to look after the children, children's education, housework), special-type jobs `SRED01` (employer's decision / contract not renewed / own will) and `SRED02` (the 21 codes of `WRED02`), own business `NRED01`, unpaid family work `NRED02`; `wmp.klowf.quit_reasons` groups them all; waves 6–8: `JOBRED` (workplace / personal / work–family reconciliation), with details in `JOBRED01`, `JOBRED02` and `JOBRED03` (no childcare, marriage, pregnancy or childbirth, childcare, children's education…); severance and unemployment benefit (`WROUT*`, `JOBROUT*`) |
 
 ## 8. Weights
 
@@ -246,7 +248,7 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 |---|---|---|
 | Pregnancy since the last survey / live births / result of each pregnancy | `P15PG01`, `PP15PG02`, `P15PG05A`–`E` (1 birth, 2 stillbirth, 3 miscarriage, 4 abortion, 5 still pregnant) | 1–10, all women. Follow-up waves: **pregnancy** since the last survey, not "has given birth"; first interview: lifetime births. Use `wmp.klowf.reported_births` (D-025) |
 | Number of children (created) | `PP15CN`; living with her / apart: `PP15CN14`, `P15CN13` | 7–10 |
-| Number of preschool children at home | `P18CN02` | 1–10. Waves 1–9: asked only to mothers of preschool children (empty = none); wave 10: everyone (0 = none). `P18CN02` ≥ 1 means "has a preschool child" in every wave |
+| Number of preschool children living with her | `P18CN02`; preschool child 1: relationship `P18RCA` (1 her own child, 2 grandchild, labelled "paternal grandmother", 3 relative or other), child's parents in the household `P18LT05A` (1 yes, 2 no; asked when the child is not hers) | 1–10 (`P18RCA`, `P18LT05A`: 2–10). The children who **live with her**, not only her own: in waves 2–10, child 1 is her own child in 7,905 of the 8,671 rows with `P18CN02` ≥ 1, a grandchild in 652 and a relative or other child in 113. Waves 1–9: filled only when a preschool child lives with her (empty = none); wave 10: everyone (0 = none). `P18CN02` ≥ 1 means "a preschool child lives with her" in every wave. The childcare-service questions (`P18CC01A`…) are not asked when the child's parents live in the household (`P18LT05A` = 1, 687 rows); for a child that is not hers they are answered only when its parents live elsewhere (59 rows) |
 | Childcare arrangements (who cares for the child) | `PP18CA07A`… | some waves only |
 | Employment status | `ECST02` (1-month basis), `ECST03`/`ECST04` (employed yes/no) | 1–10 |
 | Type of job | `JOBTYPE` (wage worker / own business / unpaid family worker / special-type worker) | 1–10, employed women |
@@ -278,7 +280,7 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 | Job change around each birth and reason for quitting | `WSTAT`, `WCONS`, `WCHNG`, `WSY`, **`WSR`** (birth history) | 1–8 |
 | Job held at the birth | `WCJ`, `WRJ`, `WES`, `WET` (birth history) | 1–8 |
 | Start and end date of every job | `JOBSTARTY`/`M`, `JOBENDY`/`M` (job history) | 1–8 |
-| Reason for quitting a job (incl. pregnancy, childbirth, childcare) | `WRED01`, `WRED02` (waves 1–5); `JOBRED`, `JOBRED01`–`03` (waves 6–8) (job history) | 1–8 |
+| Reason for quitting a job (incl. pregnancy, childbirth, childcare) | `WRED01`, `WRED02`, `SRED02`, `NRED01`, `NRED02` (waves 1–5, by kind of job); `JOBRED`, `JOBRED01`–`03` (waves 6–8) (job history) | 1–8 |
 
 `JOBWH` and `JOBSAL` are labelled "(1st–7th wave)", but the file has valid values in all 10 waves
 (about 4,000–5,600 per wave). `JOBWH` was checked against the OECD series for Korea (usual weekly
@@ -444,7 +446,7 @@ per wave, these tables are enough; nothing needs to be run.
 - **Uneven coverage:** only 690 of the 2,584 person variables have responses in all 10 waves. 445 appear in a single wave, and 229 have no counted responses in the codebook. Before using a variable, check its per-wave frequency in the codebook.
 - **Panel change in wave 6:** the jump in sample size is the additional panel. Use `PweiCA` for
   cross-sections that pool both panels, and `PGUBUN` to separate them.
-- **Skip logic:** many sections only apply to subgroups (married, mothers of preschool children, wage
+- **Skip logic:** many sections only apply to subgroups (married, women living with preschool children, wage
   workers…). An empty value usually means "not asked", not missing at random.
 - **History files stop at wave 8.** Births and job spells after 2021 are only in the main files
   (e.g. `PP15CN`, `ECST03`), and the 2022 release may differ slightly from the 2026 release of the

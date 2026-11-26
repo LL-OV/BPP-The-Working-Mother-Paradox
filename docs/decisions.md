@@ -38,6 +38,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-025](#d-025--reported-births-pregnancies-without-a-live-birth-count-as-zero) | Reported births: pregnancies without a live birth count as zero | Accepted | 2026-11-23 |
 | [D-026](#d-026--klowf-fertility-analysis-hypothesis-map-written-before-the-results) | KLoWF fertility analysis: hypothesis map written before the results | Accepted | 2026-11-24 |
 | [D-027](#d-027--klowf-fertility-analysis-primary-estimates-and-verdict-rules) | KLoWF fertility analysis: primary estimates and verdict rules | Accepted | 2026-11-24 |
+| [D-028](#d-028--quit-reasons-four-families-read-from-every-job-question) | Quit reasons: four families read from every job question | Accepted | 2026-11-26 |
 
 ---
 
@@ -168,6 +169,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** An exit is a transition: the woman answers wave `w` and not `w+1` (w = 1–9; permanent if she never answers again). Each exit is classified with the roster of wave `w+1`: household not surveyed, lives there but not interviewed, temporarily apart, moved out (with reason) or died (`H01LT02C*`, `H01LA02C*`, `H01MO03*`). The helpers live in `src/wmp/klowf.py`.
 - **Consequences:** Attrition analyses use these definitions (`transitions`, `roster_status`). For 88% of the exits (lost household or not interviewed) the reason stays unknown.
 - **Source:** `notebooks/klowf/02_klowf_attrition.ipynb`.
+- **Correction (2026-11-26, audit of the KLoWF pipeline):** a household that split between `w` and `w+1` has several wave-`w+1` rows with the same wave-`w` ID, and only the first one in the file was searched. She is now looked up in all of them, and the one used is one that lists her as a member (lives there or temporarily apart), then one that lists her at all, then the first in the file (`wmp.klowf.roster_status`). This affects 546 transitions. Of the 540 women who stay, 279 were either not found or listed as moved out in the other household; the women who stay listed as living there go from 99.37% to 99.75%. Of the 8,879 exits, 4 change class: 3 from "not in the roster" to "moved out" and 1 to "lives there, not interviewed".
 
 ## D-015 — Figures in one SVG folder per notebook, committed to git
 
@@ -270,6 +272,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** Births reported in a wave (`wmp.klowf.reported_births`) are 0 if there was no pregnancy, `PP15PG02` if it is positive, otherwise the number of pregnancy results that are a live birth; they are NaN only when `P15PG01` is missing or a birth is reported with no count and no result (10 first interviews in wave 8). In waves 1–8 a woman without a birth history is NaN only if she reported a live birth in those waves. The rest of D-019 is unchanged: waves 1–8 from the dated birth history, waves 9–10 as the previous count plus the reported births.
 - **Consequences:** 449 panel rows go from NaN to a count (NaN rows per wave fall from about 60 to about 15). The panel gains two columns: `pregnancy_reported` (`P15PG01`) and `births_reported`, so the counts can be checked and used without reading the raw person file again. Among the 998 women reporting a live birth in waves 2–8, the birth-history count rises by that number in 95.7% of the cases (the 99.9% of D-019 was over all rows, mostly zeros). Very few births are observed in the transitions 8→9 and 9→10: fewer women report a pregnancy in the source data and married young women leave the panel (figures in `notebooks/klowf/04_klowf_panel.ipynb`, section 3.1).
 - **Source:** `src/wmp/klowf.py` (`reported_births`, `children_ever_born`), `notebooks/klowf/04_klowf_panel.ipynb`.
+- **Correction (2026-11-26, audit of the KLoWF pipeline):** births are dated on the 15th of their month, so a birth in the same month as an interview could fall on the wrong side of it. The birth history says which interview recorded each birth (`WBOD`: her first interview for a retrospective record, or the interval since her previous interview for a new birth; it matches her own report in 1,263 of 1,263 new births). 44 births are dated outside that window: 21 only because of the 15th (they are in the same month as the interview at the edge of the window), and 23 with their month itself outside it (up to three years), where the date and the record disagree. The 21 are now moved to the edge of their window (by 14 days at most) and the 23 are left as dated (`wmp.klowf.history_birth_dates`). Of the 46 births in the same month as an interview that she also reported, 46 are now on the side her report gives (25 before). Among the 998 women reporting a live birth in waves 2–8, the birth-history count now rises by that number in 97.8% of the cases (95.7% before).
 
 ## D-026 — KLoWF fertility analysis: hypothesis map written before the results
 
@@ -368,6 +371,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
   - The H1 threshold uses the unweighted base rate, like every figure of this entry: 332 births in 21,569 transitions (1.54%), so −0.51 points. The weighted rate (2.67%) would give −0.89. Estimate 1 (−0.76 points, CI −1.77 to +0.25) is inconclusive with both.
   - Model C fails the power rule (7.3 events per parameter), so estimate 6 is the weighted difference in rates on the rows model C would have used (7,432 transitions, 102 births). On every wage worker with a known contract (8,014 transitions, 108 births) it would be −2.11 points (CI −3.23 to −0.99) instead of −2.15 (CI −3.35 to −0.96), and it holds with both.
   - The 3.1% given above for the outcome before the correction of 2026-11-24 does not follow that rule as written: it matches every birth by the next interview with no woman left out (849 of 26,765 transitions now). The robustness check applies the rule as written (478 births in 21,715 transitions, 2.20%).
+
+## D-028 — Quit reasons: four families read from every job question
+
+- **Date:** 2026-11-26
+- **Status:** Accepted
+- **Context:** Notebook 02 (section 5.2) compares exit rates by the reason for quitting a job. In waves 1–5 the job history asks the reason in a different question for each kind of job (`WRED02` wage jobs, `SRED02` special-type jobs, `NRED01` own business, `NRED02` unpaid family work); in waves 6–8 one question covers every job (`JOBRED`, with `JOBRED02` detailing personal reasons). The first version read only `WRED02` and `JOBRED`, so the 852 quit jobs that answered one of the other questions counted as "reason not given".
+- **Decision:** `wmp.klowf.quit_reasons` gives each quit job (`JOBCENS` 2 or 4) one family, from whichever question it answers (`QUIT_REASON_CODES`): family and children, health or age, workplace or other; "reason not given" if it answers none. `SRED02` has the same 21 codes as `WRED02`. The codes of `NRED01` and `NRED02` were matched to the families by their Korean value labels. A code that is not listed is "other".
+- **Consequences:** Of the 7,132 quit jobs, 357 are left with no reason (1,209 before). No quit job answers more than one question. Exit rates are 9.6–12.8% for every family, against 10.8% for women who did not quit (notebook 02, section 5.2). Any later analysis that groups quit reasons calls this function instead of its own copy.
+- **Source:** `src/wmp/klowf.py` (`QUIT_REASON_CODES`, `quit_reasons`), `notebooks/klowf/02_klowf_attrition.ipynb` (section 5.2), `docs/datasets/klowf_overview.md` (sections 7 and 9), commit `9b2d1bc`.
 
 ---
 

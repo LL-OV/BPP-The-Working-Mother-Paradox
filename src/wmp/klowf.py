@@ -56,12 +56,50 @@ def load_job_history(columns):
     return _read(pyreadstat.read_dta, JOB_HISTORY_DTA, columns)
 
 
+# Reason for quitting a job (job history), grouped into families that mean the same in all waves;
+# the codes were read from the Korean value labels. A quit job answers one question at most:
+# in waves 1-5 the one of its kind of job, in waves 6-8 `JOBRED`. A code not listed is "other".
+_WAGE_QUIT_CODES = {"family and children": [6, 7, 8, 9, 16, 19], "health or age": [11, 18],
+                    "workplace": [1, 2, 3, 4, 5, 12, 13, 14, 20]}
+QUIT_REASON_CODES = {
+    "WRED02": _WAGE_QUIT_CODES,   # wage workers
+    "SRED02": _WAGE_QUIT_CODES,   # special-type workers: the same 21 codes
+    # own business: 4 housework and childcare; 5 health, 6 old age; 1 no profit, 3 rent,
+    # 11 trouble managing staff
+    "NRED01": {"family and children": [4], "health or age": [5, 6], "workplace": [1, 3, 11]},
+    # unpaid family worker: 4 housework and childcare, 9 family conflict; 3 health, 5 old age;
+    # 1 no income
+    "NRED02": {"family and children": [4, 9], "health or age": [3, 5], "workplace": [1]},
+    # waves 6-8: 1 workplace, 2 personal, 3 work-family reconciliation and family conflict;
+    # JOBRED02 details "personal" (it is answered exactly when JOBRED = 2), so it comes after
+    "JOBRED": {"workplace": [1], "family and children": [3]},
+    "JOBRED02": {"health or age": [5, 6]},
+}
+_QUIT_CENS = [2, 4]   # JOBCENS: the job (held at the last wave or started since) was quit
+QUIT_REASON_COLUMNS = ["JOBCENS", *QUIT_REASON_CODES]
+
+
+def quit_reasons(jobs):
+    """Reason family of each quit job (`QUIT_REASON_CODES`): "family and children",
+    "health or age", "workplace", "other" or "reason not given"; NaN if the job was not quit.
+    Needs `QUIT_REASON_COLUMNS`.
+    """
+    out = pd.Series("reason not given", index=jobs.index, dtype="str")
+    for column, families in QUIT_REASON_CODES.items():
+        code = jobs[column]
+        out[code.notna()] = "other"
+        for family, codes in families.items():
+            out[code.isin(codes)] = family
+    return out.where(jobs["JOBCENS"].isin(_QUIT_CENS))
+
+
 def birth_dates(births):
     """Add `birth_date` and `month_known` to the birth history.
 
     The day of birth is not recorded, so every birth is dated on the 15th of its month. When the
     month is unknown (`BTM` missing) the birth is dated mid-year (15 July). Births without a year
-    are dropped.
+    are dropped. For the birth history use `history_birth_dates`, which also puts the births in
+    the month of an interview on the right side of it.
     """
     b = births.dropna(subset=["BTY"]).copy()
     b["month_known"] = b["BTM"].between(1, 12)
@@ -69,6 +107,56 @@ def birth_dates(births):
     b["birth_date"] = pd.to_datetime(pd.DataFrame({"year": b["BTY"].astype(int),
                                                    "month": month, "day": 15}))
     return b
+
+
+# WBOD (birth history): the wave whose interview recorded each birth. 1-8 = a retrospective record
+# at her first interview, in that wave; 21-84 = a new birth reported at wave WBOD // 10, that is,
+# after her previous interview. For new births it matches the wave of her own report (`P15PG*`)
+# in 1,263 of 1,263 cases, and for retrospective ones her first interview in 22,761 of 22,761.
+
+
+def align_to_record(dated, person, wave, retrospective):
+    """Dated births (`birth_dates`) put on the right side of the interviews that bound them.
+
+    A birth recorded at the interview of wave `wave` happened on or before that interview and,
+    unless it is `retrospective` (part of her life story at her first interview), after her
+    previous interview. Dated on the 15th of its month, a birth in the same month as one of these
+    interviews can fall on the wrong side of it: such a birth (with a known month) is moved to the
+    edge of its window, the day of the interview that recorded it or the day after the previous
+    one. A birth whose month itself is outside the window is left as dated: there the date and
+    the record disagree, which the 15th does not explain.
+
+    `person` needs `OPID`, `Pwave` and `interview_date` (`interview_dates`); `wave` and
+    `retrospective` have the index of `dated`.
+    """
+    interviews = (person[["OPID", "Pwave", "interview_date"]]
+                  .set_index(["OPID", "Pwave"]).sort_index())
+    interviews["previous"] = interviews.groupby(level="OPID")["interview_date"].shift()
+    record = pd.MultiIndex.from_arrays([dated["OPID"].astype(int), wave.astype(int)])
+    window = interviews.reindex(record).set_axis(dated.index)
+    end, start = window["interview_date"], window["previous"].mask(retrospective)
+    date = dated["birth_date"]
+    month = date.dt.to_period("M")
+    late = dated["month_known"] & (date > end) & (month == end.dt.to_period("M"))
+    early = dated["month_known"] & (date <= start) & (month == start.dt.to_period("M"))
+    out = dated.copy()
+    out.loc[late, "birth_date"] = end[late]
+    out.loc[early, "birth_date"] = start[early] + pd.Timedelta(days=1)
+    return out
+
+
+def history_birth_dates(births, person):
+    """`birth_dates` of the birth history, put on the right side of the interviews with `WBOD`
+    (`align_to_record`): 21 of the 24,004 dated births move, by 14 days at most, and 23 whose
+    month is outside their window stay as dated.
+
+    `births` needs `OPID`, `BTY`, `BTM` and `WBOD`; `person` needs `OPID`, `Pwave` and
+    `interview_date` (`interview_dates`).
+    """
+    dated = birth_dates(births)
+    retrospective = dated["WBOD"] <= LAST_HISTORY_WAVE   # a wave, not a `w1`...`w4` code
+    wave = dated["WBOD"].where(retrospective, dated["WBOD"] // 10)
+    return align_to_record(dated, person, wave, retrospective)
 
 
 def presence_matrix(person):
@@ -106,6 +194,10 @@ def roster_status(transit, person, household):
     Adds `household_found` (her wave-w household was surveyed in w+1), `in_roster` (her OPID is
     in one of the existing-member slots), `status` (H01LT02C code) and `reason` (H01LA02C code if
     temporarily apart, H01MO03* code if she moved out; members 11-15 have no H01MO03 variable).
+
+    A household that split between w and w+1 has several wave-(w+1) rows with the same wave-w
+    ID. She is looked up in all of them, and the one used is, in this order: one that lists her as
+    a member (lives there or temporarily apart), one that lists her at all, the first in the file.
     """
     out = []
     for w, group in transit.groupby("Pwave"):
@@ -113,17 +205,17 @@ def roster_status(transit, person, household):
         group = group.merge(ids, on="OPID", how="left").rename(columns={f"H{w:02d}HHID": "hhid"})
         nxt = (household[household["Hwave"] == w + 1]
                .dropna(subset=[f"H00HHID{w:02d}"])
-               .drop_duplicates(f"H00HHID{w:02d}")
-               .set_index(f"H00HHID{w:02d}"))
-        found = group["hhid"].isin(nxt.index).to_numpy()
-        roster = nxt.reindex(group["hhid"])
-        pids = roster[[f"O01ID01C{i}" for i in ROSTER_SLOTS]].to_numpy()
-        match = pids == group["OPID"].to_numpy()[:, None]
+               .rename(columns={f"H00HHID{w:02d}": "hhid"})
+               .assign(file_order=lambda h: np.arange(len(h))))
+        # One row per transition and candidate household (all-NaN roster if there is none)
+        cand = (group[["OPID", "hhid"]].assign(row=np.arange(len(group)))
+                .merge(nxt, on="hhid", how="left"))
+        pids = cand[_roster_columns("O01ID01", new_members=False)].to_numpy()
+        match = pids == cand["OPID"].to_numpy()[:, None]
         in_roster = match.any(axis=1)
         slot = np.where(in_roster, match.argmax(axis=1) + 1, 0)
         status, reason = [], []
-        for row, s in zip(roster.itertuples(index=False), slot):
-            row = row._asdict()
+        for row, s in zip(cand.to_dict("records"), slot):
             st = row[f"H01LT02C{s}"] if s else np.nan
             if st == 2:
                 rs = row[f"H01LA02C{s}"]
@@ -133,8 +225,16 @@ def roster_status(transit, person, household):
                 rs = np.nan
             status.append(st)
             reason.append(rs)
-        out.append(group.assign(household_found=found, in_roster=in_roster,
-                                slot=slot, status=status, reason=reason))
+        rank = np.select([np.isin(status, MEMBER_STATUS), in_roster], [0, 1], default=2)
+        best = (cand[["row", "file_order"]]
+                .assign(in_roster=in_roster, slot=slot, status=status, reason=reason, rank=rank)
+                .sort_values(["row", "rank", "file_order"])
+                .drop_duplicates("row"))
+        out.append(group.assign(household_found=best["file_order"].notna().to_numpy(),
+                                in_roster=best["in_roster"].to_numpy(),
+                                slot=best["slot"].to_numpy(),
+                                status=best["status"].to_numpy(),
+                                reason=best["reason"].to_numpy()))
     return pd.concat(out, ignore_index=True).drop(columns="hhid")
 
 
@@ -213,12 +313,16 @@ def panel_household_columns():
 
 
 def attach_household(person, household, columns):
-    """Add household `columns` to each person row (person `HwwHHID` == household `H00HHIDww`, same wave)."""
+    """Add household `columns` to each person row (person `HwwHHID` == household `H00HHIDww`, same wave).
+
+    Raises `pandas.errors.MergeError` if a household ID appears twice in a wave, so that a
+    duplicated household can never copy a person row.
+    """
     parts = []
     for w, rows in person.groupby("Pwave"):
         h = (household.loc[household["Hwave"] == w, [f"H00HHID{w:02d}", *columns]]
                       .set_index(f"H00HHID{w:02d}"))
-        parts.append(rows.join(h, on=f"H{w:02d}HHID"))
+        parts.append(rows.join(h, on=f"H{w:02d}HHID", validate="many_to_one"))
     return pd.concat(parts).sort_index()
 
 
@@ -311,21 +415,22 @@ def children_ever_born(person, births):
     """Number of children each woman has given birth to by her interview, per wave.
 
     Waves 1-8: births in the birth history dated on or before the interview date (`person` needs an
-    `interview_date` column, see `interview_dates`; see `birth_dates` for how births are dated).
+    `interview_date` column, see `interview_dates`; `births` needs `WBOD`, and
+    `history_birth_dates` says how births are dated).
     A woman with no row in the birth history has 0 children unless she reported a live birth in
     waves 1-8 (`reported_births` > 0; the history should then have it, so her count is NaN), and
     women with an undated birth get NaN in waves 1-8.
     Waves 9-10 (after the birth history): the count of her previous wave plus the live births
     she reports since then (`reported_births`). In waves 2-8, among the 998 women who report a
     live birth since the previous wave, the birth-history count increases by exactly that number
-    in 95.7% of the cases (by at least one in 96.5%); among those who report none, it stays the
+    in 97.8% of the cases (by at least one in 98.2%); among those who report none, it stays the
     same in 99.8%. In her first interview (`first_interview_wave`) the same questions give her
     lifetime births.
     Returns `OPID`, `Pwave`, `children`, `children_source`, `births_reported` (the
     `reported_births` of the wave) and `children_pp15cn` (`PP15CN` as is; it differs from the
     birth-history count in 13-16% of the rows and is not used for `children`).
     """
-    dated = birth_dates(births)
+    dated = history_birth_dates(births, person)
     in_history = set(births["OPID"])
     undated = set(births.loc[births["BTY"].isna(), "OPID"])
     reported = reported_births(person)
@@ -411,7 +516,7 @@ def build_panel():
     person = attach_household(person, household,
                               ["HH01HZ", "H00CI01", "family_type", "household_coresident"])
 
-    births = load_birth_history(["OPID", "BTY", "BTM"])
+    births = load_birth_history(["OPID", "BTY", "BTM", "WBOD"])
     children = children_ever_born(person, births)
     person = person.merge(children, on=["OPID", "Pwave"], how="left", validate="one_to_one")
 
