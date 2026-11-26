@@ -304,6 +304,12 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
   - Daycare use reads all nine services named for preschool child 1 (`P18CC01A`–`09A`), not only the first: kindergarten or daycare (codes 1, 2 or 5 among them), other services only (private institutes, private lessons or other) or none (8). The yes/no measure compares the first with the last, and "other services only" is missing. Reading only the first answer would have missed 52 children with kindergarten or daycare in a later answer.
   - Whether the kindergarten is public (`P18NP01A`) is kept next to the daycare centre (`P18NP02A`), descriptive only: since 2012–13 the Nuri curriculum and its subsidies cover children aged 3–5 in both ([International Journal of Child Care and Education Policy](https://link.springer.com/article/10.1007/2288-6729-6-2-1); [Bokjiro](https://www.bokjiro.go.kr/nwel/html/world/en/WII00000420.html)).
   - **Figure seen:** among married women whose husband has a job, the share of husbands working over 52 hours a week falls from 38% in wave 3 to 12% in wave 10 (unweighted), with no split by births or by her work.
+- **Correction (2026-11-25, before any result):** the job change around a birth (H5, birth history, births from 1990) is defined as follows.
+  - She had a job before the birth if she kept the same job (`WCONS` = 1, 1,817 births) or quit it (`WCHNG` = 2, 903). The 181 births after which she got a new job (`WCHNG` = 1) are left out, because the history does not say whether she had a job before.
+  - `WES` (regular or non-regular) is asked only of wage workers (`WRJ` = 1), so it exists for 2,150 of these 2,720 births, not the 2,256 of the plan (that count included the new jobs).
+  - The reasons for quitting (`WSR`) are grouped as: no one to look after the child (1); to look after the child herself (2); job conditions (6 low pay, 7 poor conditions, 12 no future, 13 harassment, 14 sexual harassment); other (3, 4, 5, 8, 9, 10, 11, 15).
+  - The period of birth is five-year groups from 1990–94 to 2010–14, and 2015–21 together (only 30 births in 2020–21).
+  - **Figures seen:** of the 901 quits with a reason, 551 are to look after the child herself, 249 because no one could look after it and 8 for job conditions, with no split by contract.
 
 ## D-027 — KLoWF fertility analysis: primary estimates and verdict rules
 
@@ -349,6 +355,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Source:** D-026; this entry, committed before notebooks 05–09 exist.
 - **Correction (2026-11-24, before any result):** model B first left out only the women flagged as pregnant and, at first interviews, the births of the first 9 months, with a threshold of −1 point for H1. The flag misses most pregnancies under way at an interview: among all women in waves 1–7, that rule counted 651 births, 175 of them (27%) from pregnancies that had already begun (`notebooks/klowf/04_klowf_panel.ipynb`, section 3.2). Those women may leave their job because they are pregnant, the reverse of what H1 measures. B now dates every birth, and the old rule is a robustness check. The base rate fell from 3.1% to 1.68%, so the H1 threshold became a third of the base rate, as −1 point was of 3.1%. No birth had been split by work status.
 - **Correction (2026-11-25, before any result):** in model D, a husband with no job (`P09JH01` = 2, so no hours are asked) counts as not working over 52 hours. D keeps the whole B sample of its waves: these husbands are 10.8% of the rows of married women aged 25–49 living with their husband in waves 3–9. His weekly hours are his daily hours × his days a week (D-026, correction of 2026-11-25).
+- **Correction (2026-11-25, before any result):** 19 of the 26,731 rows of married women aged 25–49 in waves 2–10 have no intention: 7 did not answer (`P15FP01` = −9) and 12 were not asked (10 of them in wave 6), although the same women answered in all their other 66 rows. Both versions of B leave these rows out, so they still use the same rows, and notebook 06 says how many rows and births this drops (`notebooks/klowf/03_klowf_mechanisms.ipynb`, section 3).
 
 ---
 
