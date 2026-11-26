@@ -310,6 +310,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
   - The reasons for quitting (`WSR`) are grouped as: no one to look after the child (1); to look after the child herself (2); job conditions (6 low pay, 7 poor conditions, 12 no future, 13 harassment, 14 sexual harassment); other (3, 4, 5, 8, 9, 10, 11, 15).
   - The period of birth is five-year groups from 1990–94 to 2010–14, and 2015–21 together (only 30 births in 2020–21).
   - **Figures seen:** of the 901 quits with a reason, 551 are to look after the child herself, 249 because no one could look after it and 8 for job conditions, with no split by contract.
+- **Correction (2026-11-26, after notebook 07):** two planning figures of this entry are not reproduced by the final tables, and the code of that count was not kept. Among employed married women aged 25–39 in waves 2–10 who give a reason for not planning a child (3,381 rows), "worried about my career" is 3.3% unweighted (113 rows) and 4.4% weighted, not 3.0%; "already have enough" is 59.5% and 57.8%; financial reasons are 19.4% and 20.2%, not 22–26% (`notebooks/klowf/07_klowf_fertility_intentions.ipynb`, section 3). Career stays a rare reason. The agreement with `W05WF05` (21% and 46%) is reproduced for all employed women in waves 1–10, unweighted.
 
 ## D-027 — KLoWF fertility analysis: primary estimates and verdict rules
 
