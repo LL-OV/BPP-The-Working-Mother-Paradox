@@ -177,6 +177,7 @@ LAST_HISTORY_WAVE = 8   # the birth history stops at wave 8
 # 2 = stillbirth, 3 = miscarriage, 4 = abortion, 5 = still pregnant at the interview
 PREGNANCY_RESULTS = [f"P15PG05{s}" for s in "ABCDE"]
 LIVE_BIRTH = 1
+STILL_PREGNANT = 5
 REPORTED_BIRTH_COLUMNS = ["P15PG01", "PP15PG02", *PREGNANCY_RESULTS]   # read by reported_births
 
 PANEL_PERSON_COLUMNS = (["OPID", "Pwave", "PDAY", "P99AG", "PGUBUN", "PP02ED01", "PP07ML02B",
@@ -238,6 +239,32 @@ def coresident_size(household):
                      index=household.index)
 
 
+def first_interview_wave(person):
+    """Wave of each woman's first interview, for every row: her first row in the person file, not
+    `ROUNDF` (the wave she entered the sample, which often precedes it)."""
+    return person.groupby("OPID")["Pwave"].transform("min")
+
+
+def pregnant_at_interview(person):
+    """Whether the woman is pregnant at the interview: one of the pregnancies she reports since
+    the last survey has the result "still in pregnancy" (`P15PG05A`-`E` = 5).
+
+    Known only at follow-up interviews, where `P15PG01` = 2 (no pregnancy since the last survey)
+    gives False and every `P15PG01` = 1 has at least one result. At her first interview the
+    pregnancy questions cover her whole life and the results are almost never asked (59 of the
+    15,319 first interviews have one), so the value is NaN: all of wave 1, the entry of the
+    additional panel in wave 6 and 2,612 women who start in other waves.
+
+    It misses many pregnancies (`notebooks/klowf/04_klowf_panel.ipynb`, section 3.2): of the
+    births dated less than 9 months after a follow-up interview in waves 1-7, 37% were flagged
+    at it, and 51.5% of the flagged women report a birth at their next interview.
+    """
+    follow_up = person["Pwave"] > first_interview_wave(person)
+    known = follow_up & person["P15PG01"].isin([1, 2])
+    still = (person[PREGNANCY_RESULTS] == STILL_PREGNANT).any(axis=1)
+    return still.astype("boolean").where(known)
+
+
 def reported_births(person):
     """Live births a woman reports in each wave (since the last survey; lifetime at her first
     interview).
@@ -280,9 +307,8 @@ def children_ever_born(person, births):
     she reports since then (`reported_births`). In waves 2-8, among the 998 women who report a
     live birth since the previous wave, the birth-history count increases by exactly that number
     in 95.7% of the cases (by at least one in 96.5%); among those who report none, it stays the
-    same in 99.8%. In her first interview the same questions give her lifetime births. The first
-    interview is her first row in the person file, not `ROUNDF`, which is the wave she entered
-    the sample and often precedes it.
+    same in 99.8%. In her first interview (`first_interview_wave`) the same questions give her
+    lifetime births.
     Returns `OPID`, `Pwave`, `children`, `children_source`, `births_reported` (the
     `reported_births` of the wave) and `children_pp15cn` (`PP15CN` as is; it differs from the
     birth-history count in 13-16% of the rows and is not used for `children`).
@@ -309,7 +335,7 @@ def children_ever_born(person, births):
            .assign(births_reported=reported)
            .merge(early[["OPID", "Pwave", "history_count"]], on=["OPID", "Pwave"], how="left")
            .sort_values(["OPID", "Pwave"]))
-    first_interview = out.groupby("OPID")["Pwave"].transform("min")
+    first_interview = first_interview_wave(out)
     previous, children = {}, []
     for opid, wave, first, history, new in zip(out["OPID"], out["Pwave"], first_interview,
                                                out["history_count"], out["births_reported"]):
@@ -385,6 +411,7 @@ def build_panel():
         # P15PG01: pregnant since the last survey (lifetime "has given birth" at a first interview)
         "pregnancy_reported": person["P15PG01"].map({1: True, 2: False}).astype("boolean"),
         "births_reported": person["births_reported"],
+        "pregnant": pregnant_at_interview(person),
         "children_pp15cn": person["children_pp15cn"],
         "employment_status": _labelled(person["ECST02"], EMPLOYMENT_STATUS),
         "employed": person["ECST03"].map({1: True, 2: False}).astype("boolean"),

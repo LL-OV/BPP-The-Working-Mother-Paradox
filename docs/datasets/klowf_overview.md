@@ -268,7 +268,7 @@ or split-off household), not the family type. Family type has to be derived from
 ## 10. Clean woman × wave panel
 
 `wmp.klowf.build_panel()` combines the person file, the household file and the birth history
-into one row per woman and wave (89,680 rows, 24 columns). `notebooks/klowf/04_klowf_panel.ipynb`
+into one row per woman and wave (89,680 rows, 25 columns). `notebooks/klowf/04_klowf_panel.ipynb`
 builds it, checks it and saves it as `data/processed/klowf/klowf_panel.parquet` (`KLOWF_PANEL`,
 about 2.5 MB, git-ignored: it is person-level data). The job history is not used yet.
 
@@ -278,6 +278,7 @@ about 2.5 MB, git-ignored: it is person-level data). The job history is not used
 | `age`, `panel`, `education`, `region` | `P99AG`; `PGUBUN` (exists from wave 6; earlier rows are all the existing panel); `PP02ED01`; `H00CI01` |
 | `children` | Children ever born by the interview. Waves 1–8: birth history (births dated on or before the interview). Waves 9–10: previous count + live births reported since then (`births_reported`, D-025); in the first interview these questions give lifetime births |
 | `pregnancy_reported`, `births_reported` | `P15PG01` (pregnant since the last survey; lifetime births at a first interview) and the live births reported in the wave (`reported_births`: 0 for a pregnancy not ended in a birth) |
+| `pregnant` | Pregnant at the interview: a pregnancy reported since the last survey is still going on (`P15PG05A`–`E` = 5). Unknown (NaN) at every first interview; misses many pregnancies (`pregnant_at_interview`, notebook 04 section 3.2) |
 | `children_pp15cn` | `PP15CN` as is (waves 7–10); differs from the birth history in 13–16% of rows and is not used for `children` |
 | `employment_status`, `employed` | `ECST02` (employed / unemployed / inactive), `ECST03` (employed yes/no) |
 | `weekly_hours` | `JOBWH`, employed women only (`ECST03` = 1) |
@@ -333,6 +334,11 @@ results per wave, the table is enough; nothing needs to be run.
   married women leave the panel, and fewer of those who stay report a pregnancy (14.1–21.3% of
   women aged 25–39 living with a spouse in waves 3–8, 4.2% in wave 10). Analyses of births report
   how many each wave contributes (`notebooks/klowf/04_klowf_panel.ipynb`, section 3.1).
+- **Pregnancy at the interview is under-reported.** Of the births dated less than 9 months after a
+  follow-up interview (waves 1–7), only 37% were flagged as "still in pregnancy" (`P15PG05*` = 5)
+  at it, and half of the flagged women report a birth at the next interview. Analyses of births
+  must also use the birth dates to tell who was already pregnant (`notebooks/klowf/04_klowf_panel.ipynb`,
+  section 3.2).
 - **Uneven coverage:** only 690 of the 2,584 person variables have responses in all 10 waves. 445 appear in a single wave, and 229 have no counted responses in the codebook. Before using a variable, check its per-wave frequency in the codebook.
 - **Panel change in wave 6:** the jump in sample size is the additional panel. Use `PweiCA` for
   cross-sections that pool both panels, and `PGUBUN` to separate them.
