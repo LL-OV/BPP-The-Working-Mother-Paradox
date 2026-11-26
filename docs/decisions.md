@@ -327,7 +327,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
     - Contradiction: H1 is contradicted robustly, that is, in the main estimate and also with a negative estimate and a CI excluding 0 in the logit (average marginal effect) and unweighted versions.
     - Anything else is partial evidence, explained piece by piece.
     - H3 does not count towards the overall verdict (two opposite predictions, indirect measure) and is described apart.
-  - **Power rule.** A model is fitted only with at least 10 events per parameter, controls included. If C, or the model of estimate 7, fails the rule, estimate 6 or 7 becomes a difference in rates with a 95% CI.
+  - **Power rule.** A model is fitted only with at least 10 events per parameter, controls included. If C, or the model of estimate 7, fails the rule, estimate 6 or 7 becomes a difference in rates with a 95% CI. If D fails it, estimates 3–5 are not estimated and count as inconclusive for their piece.
   - **Fixed robustness checks**, for the models behind estimates 1–5 (B + intention, B and D), wherever they apply:
     - logit;
     - unweighted;
