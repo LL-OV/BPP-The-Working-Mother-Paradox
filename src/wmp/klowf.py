@@ -590,12 +590,16 @@ KINDERGARTEN_OR_DAYCARE = [1, 2, 5]   # kindergarten, daycare centre, workplace 
 NO_SERVICE = 8                        # 3, 4, 6, 7, 9: private institutes, private lessons, other
 CARE_DAYCARE, CARE_OTHER_ONLY, CARE_NONE = "kindergarten or daycare", "other services only", "none"
 PRESCHOOL_CARE = [CARE_DAYCARE, CARE_OTHER_ONLY, CARE_NONE]   # category order
+CHILDCARE_ANSWERS = [*PRESCHOOL_SERVICES, "P18NP01A", "P18NP02A"]
+# Preschool child 1 is the first preschool child living with her, not always her own (P18RCA,
+# waves 2-10): 2 a grandchild (labelled "paternal grandmother"), 3 a relative's or other child.
+PRESCHOOL_RELATIONSHIP, NOT_HER_CHILD = "P18RCA", [2, 3]
 
 MECHANISM_PERSON_COLUMNS = ["OPID", "Pwave", "PP07ML02B", "ECST03", "JOBSAL",
                             "P09JH01", "P09WH07", "P09WD", "P09IN02", "PP08HW17F", "PP08HW17FF",
                             *OWN_PARENTS, *HUSBAND_PARENTS,
                             "W05WF05", "P15FP01", "P15FP05", "P27FV05",
-                            *PRESCHOOL_SERVICES, "P18NP01A", "P18NP02A"]
+                            *CHILDCARE_ANSWERS, PRESCHOOL_RELATIONSHIP]
 
 
 def _known(true, false):
@@ -650,7 +654,7 @@ def build_mechanisms(person=None):
     """Woman x wave table (same rows and key as `build_panel`) with the mechanism variables of
     the hypothesis map (D-026). Questions asked only of some women are missing for the rest:
     married women for the husband, employed women for the conflict, mothers of a preschool child
-    for childcare, women with a living parent for where the parents live.
+    living with them for childcare, women with a living parent for where the parents live.
 
     `person` is the person file with at least `MECHANISM_PERSON_COLUMNS`; it is read if not
     given. Each read scans the whole 4.7 GB file, so a notebook that needs other columns too can
@@ -664,7 +668,10 @@ def build_mechanisms(person=None):
     - housework: weekday minutes, her own (`PP08HW17F`; not asked of never-married women in
       waves 1-6) and her husband's (`PP08HW17FF`);
     - grandparents: see `grandparents`; childcare: see `preschool_care`, and whether the
-      kindergarten (`P18NP01A`) and the daycare centre (`P18NP02A`) she uses are public;
+      kindergarten (`P18NP01A`) and the daycare centre (`P18NP02A`) she uses are public. All
+      four are missing when preschool child 1 is not hers (`P18RCA` 2 or 3; 59 rows answer the
+      services for a grandchild or a relative's child whose parents live elsewhere). Wave 1 does
+      not ask the relationship, so its children are taken as hers;
     - `work_family_conflict`: "my working hours are too long and disrupt my family life"
       (`W05WF05`); `values_children_necessary`: "having children is necessary" (`P27FV05`,
       waves 2-10); `fertility_intention` and `no_plan_reason` (`P15FP01`, `P15FP05`, waves 2-10).
@@ -676,7 +683,8 @@ def build_mechanisms(person=None):
     both_earn = (married & (person["ECST03"] == 1)
                  & person["JOBSAL"].gt(0) & person["P09IN02"].gt(0))
     grand = grandparents(person)
-    care = preschool_care(person)
+    childcare = person[CHILDCARE_ANSWERS].mask(person[PRESCHOOL_RELATIONSHIP].isin(NOT_HER_CHILD))
+    care = preschool_care(childcare)
     mechanisms = pd.DataFrame({
         "OPID": person["OPID"],
         "Pwave": wave,
@@ -698,8 +706,8 @@ def build_mechanisms(person=None):
         "preschool_care": care,
         # kindergarten or daycare vs none; other services only is missing
         "preschool_uses_daycare": _known(care.eq(CARE_DAYCARE), care.eq(CARE_NONE)),
-        "preschool_public_kindergarten": _yes_no(person["P18NP01A"]),
-        "preschool_public_daycare": _yes_no(person["P18NP02A"]),
+        "preschool_public_kindergarten": _yes_no(childcare["P18NP01A"]),
+        "preschool_public_daycare": _yes_no(childcare["P18NP02A"]),
     })
     return mechanisms.sort_values(["OPID", "Pwave"]).reset_index(drop=True)
 

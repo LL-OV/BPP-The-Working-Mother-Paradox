@@ -273,7 +273,7 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 | Work-family conflict ("my working hours are too long and disrupt my family life") | `W05WF05` | 1–10, employed women |
 | Fertility intention / reason for not planning a child | `P15FP01`, `P15FP05` | 2–10 married women aged 49 or less (wave 2: all women); wave 1 asked with an undocumented filter, not used (D-026) |
 | "Having children is necessary" | `P27FV05` | 2–10 |
-| Services used by preschool child 1 / public or private | `P18CC01A`–`P18CC09A` (up to 9 answers), `P18NP01A` (kindergarten), `P18NP02A` (daycare centre) | 1–10, mothers of a preschool child |
+| Services used by preschool child 1 / public or private | `P18CC01A`–`P18CC09A` (up to 9 answers), `P18NP01A` (kindergarten), `P18NP02A` (daycare centre) | 1–10, women living with a preschool child; for a child that is not hers, only when its parents live elsewhere (see `P18CN02` above) |
 | Household income | `HH03TI03` (household file) | 1–10 |
 | Maternity-leave pay / parental-leave benefit received by the household | `H03SI03H`, `H03SI03R` (육아휴직급여, labelled "maternity leave allowances" in English) (household file) | 3 / 4 waves |
 | Region | `H00CI01` (household file, 17 cities/provinces) | 1–10 |
@@ -351,6 +351,7 @@ each question and saves it as `data/processed/klowf/klowf_mechanisms.parquet`
 | `values_children_necessary` | Waves 2–10: `P27FV05`, strongly agree … strongly disagree |
 | `preschool_care`, `preschool_uses_daycare` | Preschool child 1, from all 9 answers: kindergarten or daycare / other services only (private institutes, private lessons, other) / none; yes/no compares the first with the last |
 | `preschool_public_kindergarten`, `preschool_public_daycare` | The kindergarten (`P18NP01A`) or the daycare centre (`P18NP02A`) she uses is public |
+| (all four `preschool_*`) | Missing when preschool child 1 is not hers (`P18RCA` 2 or 3: 59 rows in waves 2–10); wave 1 does not ask the relationship, so its children are taken as hers |
 
 ### The dated births table
 
