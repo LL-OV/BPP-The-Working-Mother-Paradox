@@ -1,0 +1,2 @@
+estimate,difference_pp,ci_low_pp,ci_high_pp,std_error_pp,p_value,births,mothers,quits,parameters,threshold_pp,predicted_side,verdict
+"8 (H5): leaving the job around a birth, non-regular vs regular job",17.7041,11.3184,24.0899,3.2557,0.0000,2150,1653,825,5,0,above 0,holds

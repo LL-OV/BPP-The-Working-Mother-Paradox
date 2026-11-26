@@ -1,0 +1,15 @@
+ages,waves,job_type,quits_with_reason,family_and_children,pregnancy,pregnancy_or_childcare,jobs_held_before,held_and_quit_for_pregnancy_or_childcare,family_and_children_%,pregnancy_%,pregnancy_or_childcare_%,per_100_jobs_held
+all ages,waves 2-5,regular wage job,844,195,101,125,3688,115,23.1,12.0,14.8,3.1
+all ages,waves 2-5,non-regular wage job,1670,253,38,80,4186,70,15.1,2.3,4.8,1.7
+all ages,waves 6-8,regular wage job,829,105,24,58,3994,58,12.7,2.9,7.0,1.5
+all ages,waves 6-8,non-regular wage job,1715,101,13,39,4506,38,5.9,0.8,2.3,0.8
+all ages,waves 6-8,own business,502,38,<10,18,3025,17,7.6,<10,3.6,0.6
+all ages,waves 6-8,unpaid family work,229,13,0,<10,2864,<10,5.7,0.0,<10,<10
+all ages,waves 6-8,special-type work,132,12,<10,<10,553,<10,9.1,<10,<10,<10
+under 40,waves 2-5,regular wage job,527,154,98,115,2205,107,29.2,18.6,21.8,4.9
+under 40,waves 2-5,non-regular wage job,542,110,36,60,1207,55,20.3,6.6,11.1,4.6
+under 40,waves 6-8,regular wage job,351,76,22,46,1604,46,21.7,6.3,13.1,2.9
+under 40,waves 6-8,non-regular wage job,313,48,12,26,650,26,15.3,3.8,8.3,4.0
+under 40,waves 6-8,own business,60,10,<10,<10,228,<10,16.7,<10,<10,<10
+under 40,waves 6-8,unpaid family work,<10,<10,0,<10,50,<10,<10,<10,<10,<10
+under 40,waves 6-8,special-type work,21,<10,<10,<10,48,<10,<10,<10,<10,<10
