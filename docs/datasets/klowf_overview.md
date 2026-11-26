@@ -76,7 +76,9 @@ names are kept as they come out of the KWDI zips, spaces and brackets included.
 - **Household follow-up:** the household file only contains households that were surveyed in that
   wave. A row of wave `w+1` carries the household's earlier IDs (`H00HHID{w}`), so the household of a
   woman seen in wave `w` can be looked up in wave `w+1`; if it is not there, the whole household was
-  not surveyed. `H00ANww` (1 = Success, 2 = Non-success) records the household's response history.
+  not surveyed. A household that split carries the same earlier ID in two or more rows of wave `w+1`
+  (4 to 63 such IDs per transition): look her up in all of them, as `wmp.klowf.roster_status`
+  does (D-014). `H00ANww` (1 = Success, 2 = Non-success) records the household's response history.
 - **Response flags:** `WAVE1` … `WAVE10` record whether the woman responded in each wave.
   `ROUNDF` = wave in which she entered the sample. It is not always her first interview: in 12% of
   the person rows her first row in the file is a later wave (e.g. women listed in a wave-1

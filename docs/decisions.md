@@ -166,6 +166,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:** An exit is a transition: the woman answers wave `w` and not `w+1` (w = 1–9; permanent if she never answers again). Each exit is classified with the roster of wave `w+1`: household not surveyed, lives there but not interviewed, temporarily apart, moved out (with reason) or died (`H01LT02C*`, `H01LA02C*`, `H01MO03*`). The helpers live in `src/wmp/klowf.py`.
 - **Consequences:** Attrition analyses use these definitions (`transitions`, `roster_status`). For 88% of the exits (lost household or not interviewed) the reason stays unknown.
 - **Source:** `notebooks/klowf/02_klowf_attrition.ipynb`.
+- **Correction (2026-11-26, audit of the KLoWF pipeline):** a household that split between `w` and `w+1` has several wave-`w+1` rows with the same wave-`w` ID, and only the first one in the file was searched. She is now looked up in all of them, and the one used is one that lists her as a member (lives there or temporarily apart), then one that lists her at all, then the first in the file (`wmp.klowf.roster_status`). This affects 546 transitions. Of the 540 women who stay, 279 were either not found or listed as moved out in the other household; the women who stay listed as living there go from 99.37% to 99.75%. Of the 8,879 exits, 4 change class: 3 from "not in the roster" to "moved out" and 1 to "lives there, not interviewed".
 
 ## D-015 — Figures in one SVG folder per notebook, committed to git
 

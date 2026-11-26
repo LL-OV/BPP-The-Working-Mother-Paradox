@@ -157,6 +157,10 @@ def roster_status(transit, person, household):
     Adds `household_found` (her wave-w household was surveyed in w+1), `in_roster` (her OPID is
     in one of the existing-member slots), `status` (H01LT02C code) and `reason` (H01LA02C code if
     temporarily apart, H01MO03* code if she moved out; members 11-15 have no H01MO03 variable).
+
+    A household that split between w and w+1 has several wave-(w+1) rows with the same wave-w
+    ID. She is looked up in all of them, and the one used is, in this order: one that lists her as
+    a member (lives there or temporarily apart), one that lists her at all, the first in the file.
     """
     out = []
     for w, group in transit.groupby("Pwave"):
@@ -164,17 +168,17 @@ def roster_status(transit, person, household):
         group = group.merge(ids, on="OPID", how="left").rename(columns={f"H{w:02d}HHID": "hhid"})
         nxt = (household[household["Hwave"] == w + 1]
                .dropna(subset=[f"H00HHID{w:02d}"])
-               .drop_duplicates(f"H00HHID{w:02d}")
-               .set_index(f"H00HHID{w:02d}"))
-        found = group["hhid"].isin(nxt.index).to_numpy()
-        roster = nxt.reindex(group["hhid"])
-        pids = roster[[f"O01ID01C{i}" for i in ROSTER_SLOTS]].to_numpy()
-        match = pids == group["OPID"].to_numpy()[:, None]
+               .rename(columns={f"H00HHID{w:02d}": "hhid"})
+               .assign(file_order=lambda h: np.arange(len(h))))
+        # One row per transition and candidate household (all-NaN roster if there is none)
+        cand = (group[["OPID", "hhid"]].assign(row=np.arange(len(group)))
+                .merge(nxt, on="hhid", how="left"))
+        pids = cand[_roster_columns("O01ID01", new_members=False)].to_numpy()
+        match = pids == cand["OPID"].to_numpy()[:, None]
         in_roster = match.any(axis=1)
         slot = np.where(in_roster, match.argmax(axis=1) + 1, 0)
         status, reason = [], []
-        for row, s in zip(roster.itertuples(index=False), slot):
-            row = row._asdict()
+        for row, s in zip(cand.to_dict("records"), slot):
             st = row[f"H01LT02C{s}"] if s else np.nan
             if st == 2:
                 rs = row[f"H01LA02C{s}"]
@@ -184,8 +188,16 @@ def roster_status(transit, person, household):
                 rs = np.nan
             status.append(st)
             reason.append(rs)
-        out.append(group.assign(household_found=found, in_roster=in_roster,
-                                slot=slot, status=status, reason=reason))
+        rank = np.select([np.isin(status, MEMBER_STATUS), in_roster], [0, 1], default=2)
+        best = (cand[["row", "file_order"]]
+                .assign(in_roster=in_roster, slot=slot, status=status, reason=reason, rank=rank)
+                .sort_values(["row", "rank", "file_order"])
+                .drop_duplicates("row"))
+        out.append(group.assign(household_found=best["file_order"].notna().to_numpy(),
+                                in_roster=best["in_roster"].to_numpy(),
+                                slot=best["slot"].to_numpy(),
+                                status=best["status"].to_numpy(),
+                                reason=best["reason"].to_numpy()))
     return pd.concat(out, ignore_index=True).drop(columns="hhid")
 
 
