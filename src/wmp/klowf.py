@@ -597,6 +597,61 @@ def build_mechanisms(person=None):
     return mechanisms.sort_values(["OPID", "Pwave"]).reset_index(drop=True)
 
 
+# --- Job change around a birth (birth history, waves 1-8) -----------------------------------------
+# H5 (D-026, correction of 2026-11-25): births from 1990, the year around each birth. The history
+# also asks about earlier births; the cut is the plan's choice, not a limit of the data.
+JOB_CHANGE_FROM_YEAR = 1990
+# Five-year groups, 2015-2021 together (only 30 births in 2020-2021)
+BIRTH_PERIOD_EDGES = [JOB_CHANGE_FROM_YEAR, 1995, 2000, 2005, 2010, 2015, 2022]
+BIRTH_PERIODS = ["1990-1994", "1995-1999", "2000-2004", "2005-2009", "2010-2014", "2015-2021"]
+# WSR in four groups; job conditions = 6 low pay, 7 poor conditions, 12 no future, 13 harassment,
+# 14 sexual harassment
+QUIT_REASON = {1: "no one to look after the child", 2: "to look after the child herself",
+               **dict.fromkeys([6, 7, 12, 13, 14], "job conditions"),
+               **dict.fromkeys([3, 4, 5, 8, 9, 10, 11, 15], "other")}
+JOB_CHANGE_COLUMNS = ["OPID", "BTNUM", "BTY", "MOMBTY", "WCONS", "WCHNG", "WSR", "WRJ", "WES"]
+
+
+def childbirth_job_change(births=None):
+    """One row per birth from 1990 (birth history, waves 1-8) with her job in the year before and
+    after it (D-026, correction of 2026-11-25). Each column is missing where the history has no
+    answer (1,606 births since 1990 have none).
+
+    - `employed_before`: she kept the same job (`WCONS` = 1) or quit it (`WCHNG` = 2); False if
+      she had no job and still had none (`WCONS` = 2); missing if she got a new job (`WCHNG` = 1),
+      because the history does not say whether she had one before;
+    - `quit`: among the women with a job before, she quit it rather than keeping it;
+    - `quit_reason`: `WSR` in four groups (`QUIT_REASON`), for the women who quit;
+    - `wage_worker` (`WRJ` = 1) and `non_regular` (`WES` = 2, asked only of wage workers; the
+      panel's `non_regular`, not a temporary contract), for the women with a job before;
+    - `birth_order` (`BTNUM`; 12 births are dated before a lower number), `birth_year`,
+      `birth_period` (five-year groups, 2015-2021 together) and `mother_age` (`BTY` - `MOMBTY`,
+      from the years only).
+
+    `births` is the birth history with at least `JOB_CHANGE_COLUMNS`; it is read if not given.
+    """
+    if births is None:
+        births = load_birth_history(JOB_CHANGE_COLUMNS)
+    b = births[births["BTY"] >= JOB_CHANGE_FROM_YEAR]
+    kept, quit_ = b["WCONS"] == 1, b["WCHNG"] == 2
+    had_job = kept | quit_
+    employed_before = _known(had_job, b["WCONS"] == 2)
+    change = pd.DataFrame({
+        "OPID": b["OPID"].astype(int),
+        "birth_order": b["BTNUM"].astype(int),
+        "birth_year": b["BTY"].astype(int),
+        "birth_period": pd.cut(b["BTY"], BIRTH_PERIOD_EDGES, right=False, labels=BIRTH_PERIODS),
+        "mother_age": b["BTY"] - b["MOMBTY"],
+        "employed_before": employed_before,
+        "quit": _known(quit_, kept),
+        "quit_reason": _labelled(b["WSR"].where(quit_), QUIT_REASON, ordered=False),
+        "wage_worker": _known(b["WRJ"] == 1, b["WRJ"].notna()).where(had_job),
+        "non_regular": _yes_no(b["WES"], yes=2, no=1).where(had_job),
+    })
+    return change.sort_values(["OPID", "birth_order"]).reset_index(drop=True)
+
+
+# --- Weights and balance statistics ---------------------------------------------------------------
 def cross_section_weight(data, cross="weight_cross", pooled="weight_cross_pooled"):
     """Cross-sectional weight of each row (D-013): `cross` in waves 1-5 and `pooled` (existing +
     additional panel) in waves 6-10. The defaults are the panel's column names; on the raw

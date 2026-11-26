@@ -190,6 +190,12 @@ median 2). Read with `pyreadstat.read_sav`; labels are in English.
 since 1990), and 1,034 of them have a quit reason in `WSR`. `WES` and `WET` are asked only of wage
 workers (`WRJ` = 1).
 
+`wmp.klowf.childbirth_job_change()` gives one row per birth since 1990 with her job in the year
+around it: whether she had a job before (she kept it or quit it; a new job after the birth does
+not say), whether she quit, the reason in four groups, whether the job was a wage job and a
+non-regular one (as the panel's `non_regular`), the birth order, year and five-year period, and
+her age at the birth (D-026, correction of 2026-11-25).
+
 ### Job history (`JOB_HISTORY_DTA`)
 
 One row per job and wave (45,322 rows, 9,657 women): every job held at the survey, or held at the
