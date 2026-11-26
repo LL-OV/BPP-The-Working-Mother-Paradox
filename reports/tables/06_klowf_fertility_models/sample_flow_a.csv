@@ -1,0 +1,6 @@
+step,rows,women,rows_dropped,women_dropped
+"women aged 25-49, waves 1-10",41419,9836,,
+cross-sectional weight above 0,41418,9836,<10,0
+work status known (employed women with hours),41328,9830,90,<10
+children ever born known,41316,9826,12,<10
+"controls known (education, marital status)",41292,9818,24,<10

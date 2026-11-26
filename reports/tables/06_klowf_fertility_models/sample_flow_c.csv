@@ -1,0 +1,7 @@
+step,rows,women,births,rows_dropped,women_dropped,births_dropped
+controls known,25937,6039,383,14,<10,0
+wage worker at w,8020,2719,108,17917,3320,275
+regular / non-regular known,8014,2718,108,<10,<10,0
+full / part time known,8012,2716,108,<10,<10,0
+employer family support known,7458,2653,102,554,63,<10
+monthly wage above 0,7432,2645,102,26,<10,0

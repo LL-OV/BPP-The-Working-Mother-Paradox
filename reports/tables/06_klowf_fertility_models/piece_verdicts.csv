@@ -1,0 +1,5 @@
+piece,estimates,verdict,note
+H1,inconclusive,inconclusive,also checked for a robust contradiction (above)
+H2,"inconclusive, inconclusive",inconclusive,estimates 2 and 3
+H4,"inconclusive, inconclusive",inconclusive,estimates 4 and 5
+H3,holds,holds,described apart: does not count towards the overall verdict (D-027)
