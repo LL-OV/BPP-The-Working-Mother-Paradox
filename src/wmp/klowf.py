@@ -271,7 +271,13 @@ JOB_TYPE = {1: "wage worker", 2: "self-employed or employer", 3: "unpaid family 
 # says "maternity leave"; WCBE141 was not asked in wave 2.
 EMPLOYER_BENEFITS = {"employer_parental_leave": "WCBE071", "employer_childcare_cost": "WCBE141",
                      "employer_childcare_facility": "WCBE151"}
-JOBSAL_UNIT_KRW = 10_000   # JOBSAL is in 10,000 KRW (notebook 04, section 4.3)
+JOBSAL_UNIT_KRW = 10_000   # JOBSAL and P09IN02 are in 10,000 KRW (notebooks 04 §4.3 and 03 §4)
+# Hourly minimum wage (KRW) by calendar year, Minimum Wage Commission of Korea
+# (https://www.minimumwage.go.kr/minWage/policy/decisionMain.do); the test of the pay unit
+MINIMUM_WAGE_KRW = {2007: 3480, 2008: 3770, 2009: 4000, 2010: 4110, 2011: 4320, 2012: 4580,
+                    2013: 4860, 2014: 5210, 2015: 5580, 2016: 6030, 2017: 6470, 2018: 7530,
+                    2019: 8350, 2020: 8590, 2021: 8720, 2022: 9160, 2023: 9620, 2024: 9860,
+                    2025: 10030}
 # Code 2 is labelled "Preschool" in English but 초졸 (primary school graduate) in Korean
 EDUCATION = {1: "no schooling", 2: "primary school", 3: "middle school", 4: "high school",
              5: "2-3 year college", 6: "university", 7: "graduate school"}
@@ -498,6 +504,27 @@ def _yes_no(values, yes=1, no=2):
 def interview_dates(person):
     """Interview date of each person row (`PDAY` is text `YYYY-MM-DD`)."""
     return pd.to_datetime(person["PDAY"].str.strip(), format="%Y-%m-%d")
+
+
+def pay_unit_check(monthly_pay_krw, weekly_hours, dates, wave):
+    """Test that monthly pay is in 10,000 KRW: pay per hour against the legal minimum wage.
+
+    The four Series are aligned and already filtered to the people tested (pay and hours above
+    0). Pay per hour is the monthly pay (KRW) divided by the weekly hours x 52/12, over the hourly
+    minimum wage of the interview year. One row per wave: `people`, the median pay in 10,000 KRW,
+    the median ratio to the minimum wage, the share (%) below it, and the share (%) that would
+    be below it if pay were in 1,000 KRW (notebooks 04 section 4.3 and 03 section 4).
+    """
+    hourly = monthly_pay_krw / (weekly_hours * 52 / 12)
+    ratio = hourly / dates.dt.year.map(MINIMUM_WAGE_KRW)
+    assert ratio.notna().all(), "an interview year without a minimum wage"
+    return pd.DataFrame({
+        "people": ratio.groupby(wave).size(),
+        "median pay (10,000 KRW)": monthly_pay_krw.groupby(wave).median() / JOBSAL_UNIT_KRW,
+        "median pay / minimum wage": ratio.groupby(wave).median(),
+        "below minimum wage (%)": ratio.lt(1).groupby(wave).mean() * 100,
+        "below it if in 1,000 KRW (%)": ratio.lt(JOBSAL_UNIT_KRW / 1_000).groupby(wave).mean() * 100,
+    })
 
 
 def build_panel():

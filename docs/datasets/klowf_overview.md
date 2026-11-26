@@ -292,7 +292,10 @@ most and by less than 1 hour in 7 of the 10 waves, so it is used in all 10 waves
 `JOBSAL` has no unit in the codebook. Checked against the legal minimum wage, it is in 10,000 KRW:
 read that way, the median full-time wage is 1.24–1.59 times the minimum wage in every wave, while
 in units of 1,000 KRW 99.9–100% of full-time wage workers would earn less than it
-(`notebooks/klowf/04_klowf_panel.ipynb`, section 4.3).
+(`notebooks/klowf/04_klowf_panel.ipynb`, section 4.3). The husband's pay, `P09IN02`, passes the
+same test: in 10,000 KRW the median husband with a wage job earns 2.10–3.15 times the minimum
+wage per hour, while in 1,000 KRW 98.74–99.82% would earn less than it
+(`notebooks/klowf/03_klowf_mechanisms.ipynb`, section 4).
 
 There is no ready-made family-type variable. `H00TYPEww` is the household *panel* type (original
 or split-off household), not the family type. Family type has to be derived from the household roster.
