@@ -1,0 +1,32 @@
+model,check,n_rows,n_women,births,n_params,events_per_parameter,passes
+B + intention,main,21569,5460,332,22,15.1,True
+B + intention,logit,21569,5460,332,22,15.1,True
+B + intention,unweighted,21569,5460,332,22,15.1,True
+B + intention,balanced panel,13219,2623,156,21,7.4,False
+B + intention,hours capped at 84,21569,5460,332,20,16.6,True
+B + intention,values added,21569,5460,332,25,13.3,True
+B + intention,without 8→9 and 9→10,18069,5362,316,20,15.8,True
+B + intention,returners included,22261,5566,356,23,15.5,True
+B + intention,outcome before the correction,21715,5467,478,22,21.7,True
+B,main,25937,6039,383,21,18.2,True
+B,logit,25937,6039,383,21,18.2,True
+B,unweighted,25937,6039,383,21,18.2,True
+B,balanced panel,15639,2737,182,20,9.1,False
+B,all women,31448,7205,462,21,22.0,True
+B,hours capped at 84,25937,6039,383,19,20.2,True
+B,without 8→9 and 9→10,22437,5943,367,19,19.3,True
+B,returners included,26905,6207,422,22,19.2,True
+B,outcome before the correction,26083,6043,529,21,25.2,True
+D,main,17618,4807,232,22,10.5,True
+D,logit,17618,4807,232,22,10.5,True
+D,unweighted,17618,4807,232,22,10.5,True
+D,balanced panel,10773,2381,101,21,4.8,False
+D,hours capped at 84,17618,4807,232,20,11.6,True
+D,without 8→9 and 9→10,14125,4705,216,20,10.8,True
+D,returners included,18147,4902,249,23,10.8,True
+D,outcome before the correction,17702,4812,316,22,14.4,True
+D,waves 4-9 only,14363,4287,168,21,8.0,False
+"B, waves 2-9",main,21569,5460,332,20,16.6,True
+C,main,7432,2645,102,14,7.3,False
+second births (exploratory),main,1943,904,169,20,8.4,False
+C fallback,main,7432,2645,102,2,51.0,True

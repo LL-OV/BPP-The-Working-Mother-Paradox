@@ -1,0 +1,7 @@
+estimate_id,piece,estimate_of,model,threshold,predicted,estimate,ci_low,ci_high,n_rows,n_women,births,p_value,verdict,method
+1,H1,Working 35-40 h vs not employed,B + intention,-0.5131,above the threshold,-0.7603,-1.7666,0.2461,21569,5460,332,0.1386,inconclusive,linear probability model
+2,H2,Working over 52 h vs 35-40 h,B,0.0000,below the threshold,0.4444,-1.4673,2.3561,25937,6039,383,0.6486,inconclusive,linear probability model
+3,H2,Husband works over 52 h,D,0.0000,below the threshold,-0.1793,-1.2789,0.9203,17618,4807,232,0.7492,inconclusive,linear probability model
+4,H4,Husband does weekday housework,D,0.0000,above the threshold,0.7089,-0.3024,1.7202,17618,4807,232,0.1694,inconclusive,linear probability model
+5,H4,Grandparents nearby,D,0.0000,above the threshold,0.6188,-0.1836,1.4213,17618,4807,232,0.1306,inconclusive,linear probability model
+6,H3,Non-regular vs regular job,C fallback,0.0000,below the threshold,-2.1524,-3.3474,-0.9575,7432,2645,102,0.0004,holds,weighted difference in rates (power rule)

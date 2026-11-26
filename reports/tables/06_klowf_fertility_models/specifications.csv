@@ -1,0 +1,32 @@
+model,check,fit,weights,formula
+B + intention,main,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + C(fertility_intention)
+B + intention,logit,logit,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + C(fertility_intention)
+B + intention,unweighted,linear,none,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + C(fertility_intention)
+B + intention,balanced panel,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + C(Pwave) + C(fertility_intention)
+B + intention,hours capped at 84,linear,weight_next,birth_next ~ employed + hours_84 + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + C(fertility_intention)
+B + intention,values added,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + C(fertility_intention) + C(values_children_necessary)
+B + intention,without 8→9 and 9→10,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + C(fertility_intention)
+B + intention,returners included,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + C(fertility_intention) + np.log(months_between)
+B + intention,outcome before the correction,linear,weight_next,birth_any ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + C(fertility_intention)
+B,main,linear,weight_next,"birth_next ~ C(work_status, Treatment('35-40 h')) + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)"
+B,logit,logit,weight_next,"birth_next ~ C(work_status, Treatment('35-40 h')) + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)"
+B,unweighted,linear,none,"birth_next ~ C(work_status, Treatment('35-40 h')) + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)"
+B,balanced panel,linear,weight_next,"birth_next ~ C(work_status, Treatment('35-40 h')) + parity + recent_birth_w + age + I(age**2) + education_level + C(Pwave)"
+B,all women,linear,weight_next,"birth_next ~ C(work_status, Treatment('35-40 h')) + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)"
+B,hours capped at 84,linear,weight_next,birth_next ~ employed + hours_84 + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)
+B,without 8→9 and 9→10,linear,weight_next,"birth_next ~ C(work_status, Treatment('35-40 h')) + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)"
+B,returners included,linear,weight_next,"birth_next ~ C(work_status, Treatment('35-40 h')) + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + np.log(months_between)"
+B,outcome before the correction,linear,weight_next,"birth_any ~ C(work_status, Treatment('35-40 h')) + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)"
+D,main,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near
+D,logit,logit,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near
+D,unweighted,linear,none,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near
+D,balanced panel,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near
+D,hours capped at 84,linear,weight_next,birth_next ~ employed + hours_84 + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near
+D,without 8→9 and 9→10,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near
+D,returners included,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near + np.log(months_between)
+D,outcome before the correction,linear,weight_next,birth_any ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near
+D,waves 4-9 only,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave) + husband_long_hours + husband_does_housework + grandparents_near
+"B, waves 2-9",main,linear,weight_next,birth_next ~ work_status + parity + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)
+C,main,linear,weight_next,birth_next ~ non_regular + part_time + employer_family_support + log_wage + parity + recent_birth_w + age + I(age**2) + education_level + period
+second births (exploratory),main,linear,weight_next,birth_next ~ preschool_uses_daycare + work_status + recent_birth_w + age + I(age**2) + education_level + panel + C(Pwave)
+C fallback,main,linear,weight_next,birth_next ~ non_regular

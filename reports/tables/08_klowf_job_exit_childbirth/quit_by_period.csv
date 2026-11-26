@@ -1,0 +1,19 @@
+job,birth_period,births,quits,share_%
+all mothers with a job,1990-1994,545,125,22.9
+all mothers with a job,1995-1999,630,205,32.5
+all mothers with a job,2000-2004,654,280,42.8
+all mothers with a job,2005-2009,532,197,37.0
+all mothers with a job,2010-2014,229,61,26.6
+all mothers with a job,2015-2021,130,35,26.9
+regular job,1990-1994,327,90,27.5
+regular job,1995-1999,431,162,37.6
+regular job,2000-2004,455,200,44.0
+regular job,2005-2009,359,143,39.8
+regular job,2010-2014,174,48,27.6
+regular job,2015-2021,111,24,21.6
+non-regular job,1990-1994,37,24,64.9
+non-regular job,1995-1999,59,30,50.8
+non-regular job,2000-2004,83,52,62.7
+non-regular job,2005-2009,77,37,48.1
+non-regular job,2010-2014,27,<10,<10
+non-regular job,2015-2021,10,<10,<10

@@ -4,3 +4,10 @@ seaborn==0.13.2
 numpy==2.5.4
 pyreadstat==1.3.6
 pyarrow==26.0.1
+statsmodels==0.15.0
+# Imported directly by wmp.regression; both also come with statsmodels
+patsy==1.0.3
+scipy==1.18.1
+# Not used directly: formulaic (a statsmodels dependency) asks for wrapt>=1.17.0rc1,
+# which lets pip pick a wrapt pre-release; pin the latest stable one instead.
+wrapt==2.5.2

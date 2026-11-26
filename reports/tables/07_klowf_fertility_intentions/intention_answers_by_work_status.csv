@@ -1,0 +1,9 @@
+,rows,rows,rows,"share (%, weighted)","share (%, weighted)","share (%, weighted)"
+fertility_intention,yes,no,does not know,yes,no,does not know
+work_status,,,,,,
+not employed,605,8206,498,9.9,82.7,7.4
+under 35 h,81,1826,54,5.3,90.8,3.9
+35-40 h,263,3358,189,12.9,79.4,7.7
+41-52 h,94,1347,61,11.7,82.3,5.9
+over 52 h,65,1106,31,10.4,84.6,4.9
+all,1108,15843,833,10.3,82.9,6.9

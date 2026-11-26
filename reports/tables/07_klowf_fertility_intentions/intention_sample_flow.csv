@@ -1,0 +1,11 @@
+step,rows,women,yes answers,rows_dropped,yes answers_dropped
+all rows (woman x wave),89680,15319,1925,,
+waves 2-10,79683,14248,1925,9997,0
+married,56676,9502,1423,23007,502
+aged 25-44,18278,5137,1362,38398,61
+intention known,18268,5137,1362,10,0
+"not pregnant (flagged, or a birth within 9 months)",17818,5122,1112,450,250
+positive cross-sectional weight,17817,5122,1112,<10,0
+work status known (employed women with hours),17789,5119,1108,28,<10
+"controls known (parity, education, values)",17784,5117,1108,<10,0
+answer is yes or no ('does not know' apart),16951,5031,1108,833,0

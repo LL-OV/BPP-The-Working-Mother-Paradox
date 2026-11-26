@@ -1,0 +1,6 @@
+step,rows,women,births,rows_dropped,women_dropped,births_dropped
+controls known,25937,6039,383,14,<10,0
+starts in waves 3-9,17750,4815,238,8187,1224,145
+husband's hours known (or he has no job),17728,4813,232,22,<10,<10
+husband's housework known,17713,4813,232,15,0,0
+grandparents' distance known,17618,4807,232,95,<10,0

@@ -1,0 +1,11 @@
+group,category,births,quits,share_%
+all,all mothers with a job,2720,903,33.2
+job before the birth,regular job,1857,667,35.9
+job before the birth,non-regular job,293,158,53.9
+job before the birth,not a wage job,557,74,13.3
+job before the birth,job type unknown,13,<10,<10
+birth order,first birth,1782,716,40.2
+birth order,second birth,938,187,19.9
+education,high school or less,1122,401,35.7
+education,2-3 year college,511,191,37.4
+education,university or more,1087,311,28.6

@@ -1,0 +1,10 @@
+term,estimate,ci_low,ci_high,p_value
+parity[T.1],-40.997624,-47.310272,-34.684976,0.000000
+parity[T.2+],-55.459933,-61.426111,-49.493755,0.000000
+education_level[T.2-3 year college],0.984242,-0.937103,2.905586,0.315298
+education_level[T.university or more],2.763441,1.016463,4.510419,0.001939
+values_children_necessary[T.somewhat agree],-1.793067,-3.495788,-0.090346,0.039026
+values_children_necessary[T.somewhat disagree],-4.130798,-6.286081,-1.975516,0.000174
+values_children_necessary[T.strongly disagree],-8.351548,-12.970625,-3.732471,0.000397
+age,-14.798934,-17.801451,-11.796417,0.000000
+I(age ** 2),0.179828,0.140292,0.219364,0.000000

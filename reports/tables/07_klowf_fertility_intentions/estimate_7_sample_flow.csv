@@ -1,0 +1,12 @@
+step,rows,women,births,rows_dropped,births_dropped
+all transitions,74361,13140,683,,
+transition starts in waves 2-9,65435,12384,585,8926,98
+next interview at w + 1,63413,12184,465,2022,120
+"married, living with her husband at w",45704,8493,367,17709,98
+aged 25-49 at w,22198,5545,362,23506,<10
+not pregnant at w,21798,5529,346,400,16
+positive longitudinal weight at w + 1,21630,5469,335,168,11
+work status known (employed women with hours),21595,5464,332,35,<10
+intention known (waves 2-9),21579,5463,332,16,0
+controls known,21569,5460,332,10,0
+wants a child at w (intention 'yes'),885,638,175,20684,157
