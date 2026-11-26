@@ -1,0 +1,6 @@
+piece,piece_name,oecd_factor,estimates,estimate_verdicts,verdict,in_overall_verdict
+H1,Work in itself,Female employment,1,inconclusive,inconclusive,True
+H2,Long hours,Annual hours,"2, 3","inconclusive, inconclusive",inconclusive,True
+H4,Childcare support,Public spending on early childhood education and care,"4, 5","inconclusive, inconclusive",inconclusive,True
+H5,Work as a barrier,— (mechanism),"7, 8","inconclusive, holds",holds,True
+H3,Wage gap (indirect),Gender wage gap,6,holds,holds,False

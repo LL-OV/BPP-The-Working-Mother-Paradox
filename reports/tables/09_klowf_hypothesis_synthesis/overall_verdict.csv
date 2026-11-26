@@ -1,0 +1,2 @@
+overall_verdict,h1_verdict,h1_contradicted_robustly,holding_among_h2_h4_h5,n_holding_among_h2_h4_h5,rule
+partial evidence,inconclusive,False,H5,1,"support at the individual level: H1 holds and at least two of H2, H4 and H5 hold; contradiction: H1 contradicted robustly; otherwise partial evidence; H3 not used (D-027)"
