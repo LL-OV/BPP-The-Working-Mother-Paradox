@@ -56,6 +56,43 @@ def load_job_history(columns):
     return _read(pyreadstat.read_dta, JOB_HISTORY_DTA, columns)
 
 
+# Reason for quitting a job (job history), grouped into families that mean the same in all waves;
+# the codes were read from the Korean value labels. A quit job answers one question at most:
+# in waves 1-5 the one of its kind of job, in waves 6-8 `JOBRED`. A code not listed is "other".
+_WAGE_QUIT_CODES = {"family and children": [6, 7, 8, 9, 16, 19], "health or age": [11, 18],
+                    "workplace": [1, 2, 3, 4, 5, 12, 13, 14, 20]}
+QUIT_REASON_CODES = {
+    "WRED02": _WAGE_QUIT_CODES,   # wage workers
+    "SRED02": _WAGE_QUIT_CODES,   # special-type workers: the same 21 codes
+    # own business: 4 housework and childcare; 5 health, 6 old age; 1 no profit, 3 rent,
+    # 11 trouble managing staff
+    "NRED01": {"family and children": [4], "health or age": [5, 6], "workplace": [1, 3, 11]},
+    # unpaid family worker: 4 housework and childcare, 9 family conflict; 3 health, 5 old age;
+    # 1 no income
+    "NRED02": {"family and children": [4, 9], "health or age": [3, 5], "workplace": [1]},
+    # waves 6-8: 1 workplace, 2 personal, 3 work-family reconciliation and family conflict;
+    # JOBRED02 details "personal" (it is answered exactly when JOBRED = 2), so it comes after
+    "JOBRED": {"workplace": [1], "family and children": [3]},
+    "JOBRED02": {"health or age": [5, 6]},
+}
+_QUIT_CENS = [2, 4]   # JOBCENS: the job (held at the last wave or started since) was quit
+QUIT_REASON_COLUMNS = ["JOBCENS", *QUIT_REASON_CODES]
+
+
+def quit_reasons(jobs):
+    """Reason family of each quit job (`QUIT_REASON_CODES`): "family and children",
+    "health or age", "workplace", "other" or "reason not given"; NaN if the job was not quit.
+    Needs `QUIT_REASON_COLUMNS`.
+    """
+    out = pd.Series("reason not given", index=jobs.index, dtype="str")
+    for column, families in QUIT_REASON_CODES.items():
+        code = jobs[column]
+        out[code.notna()] = "other"
+        for family, codes in families.items():
+            out[code.isin(codes)] = family
+    return out.where(jobs["JOBCENS"].isin(_QUIT_CENS))
+
+
 def birth_dates(births):
     """Add `birth_date` and `month_known` to the birth history.
 

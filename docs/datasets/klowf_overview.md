@@ -207,7 +207,7 @@ are in Korean** (despite `_eng_` in the name); the variable labels are in Englis
 | Wage workers | regular/non-regular `WCSEL01`, full/part-time `WCSEL03`, contract (`WCT*`), company type and size `WCKD` / `WCEMP`, union `WCUNI*`, **benefits `WCBE*`** (childbirth leave, maternity leave, husband's parental leave, childbirth subsidy, childcare cost support, workplace childcare, shorter hours for childcare…; suffix 1 = provided, 2 = received, 3 = days used) |
 | Non-wage / special-type | `NC*`, `NF*`, `SC*` |
 | Intentions | keep or change the job (`JOBMCH*` waves 6–8; `WM*`, `NM*`, `SM*` waves 1–5) |
-| **Reasons for quitting** | waves 1–5: `WRED01` (employer's demand / own will), `WRED02` (21 reasons, incl. pregnancy or childbirth, no one to look after the children, children's education, housework); waves 6–8: `JOBRED` (workplace / personal / work–family reconciliation), with details in `JOBRED01`, `JOBRED02` and `JOBRED03` (no childcare, marriage, pregnancy or childbirth, childcare, children's education…); severance and unemployment benefit (`WROUT*`, `JOBROUT*`) |
+| **Reasons for quitting** | waves 1–5, one question per kind of job (a quit job answers at most one): wage jobs `WRED01` (employer's demand / own will) and `WRED02` (21 reasons, incl. pregnancy or childbirth, no one to look after the children, children's education, housework), special-type jobs `SRED01` (employer's decision / contract not renewed / own will) and `SRED02` (the 21 codes of `WRED02`), own business `NRED01`, unpaid family work `NRED02`; `wmp.klowf.quit_reasons` groups them all; waves 6–8: `JOBRED` (workplace / personal / work–family reconciliation), with details in `JOBRED01`, `JOBRED02` and `JOBRED03` (no childcare, marriage, pregnancy or childbirth, childcare, children's education…); severance and unemployment benefit (`WROUT*`, `JOBROUT*`) |
 
 ## 8. Weights
 
@@ -255,7 +255,7 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 | Job change around each birth and reason for quitting | `WSTAT`, `WCONS`, `WCHNG`, `WSY`, **`WSR`** (birth history) | 1–8 |
 | Job held at the birth | `WCJ`, `WRJ`, `WES`, `WET` (birth history) | 1–8 |
 | Start and end date of every job | `JOBSTARTY`/`M`, `JOBENDY`/`M` (job history) | 1–8 |
-| Reason for quitting a job (incl. pregnancy, childbirth, childcare) | `WRED01`, `WRED02` (waves 1–5); `JOBRED`, `JOBRED01`–`03` (waves 6–8) (job history) | 1–8 |
+| Reason for quitting a job (incl. pregnancy, childbirth, childcare) | `WRED01`, `WRED02`, `SRED02`, `NRED01`, `NRED02` (waves 1–5, by kind of job); `JOBRED`, `JOBRED01`–`03` (waves 6–8) (job history) | 1–8 |
 
 `JOBWH` and `JOBSAL` are labelled "(1st–7th wave)", but the file has valid values in all 10 waves
 (about 4,000–5,600 per wave). `JOBWH` was checked against the OECD series for Korea (usual weekly
