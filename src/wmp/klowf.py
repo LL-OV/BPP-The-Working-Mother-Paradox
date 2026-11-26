@@ -251,12 +251,16 @@ def panel_household_columns():
 
 
 def attach_household(person, household, columns):
-    """Add household `columns` to each person row (person `HwwHHID` == household `H00HHIDww`, same wave)."""
+    """Add household `columns` to each person row (person `HwwHHID` == household `H00HHIDww`, same wave).
+
+    Raises `pandas.errors.MergeError` if a household ID appears twice in a wave, so that a
+    duplicated household can never copy a person row.
+    """
     parts = []
     for w, rows in person.groupby("Pwave"):
         h = (household.loc[household["Hwave"] == w, [f"H00HHID{w:02d}", *columns]]
                       .set_index(f"H00HHID{w:02d}"))
-        parts.append(rows.join(h, on=f"H{w:02d}HHID"))
+        parts.append(rows.join(h, on=f"H{w:02d}HHID", validate="many_to_one"))
     return pd.concat(parts).sort_index()
 
 
