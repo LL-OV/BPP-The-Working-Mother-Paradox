@@ -29,8 +29,10 @@ Download the KLoWF files from KWDI and unzip them into `data/raw/klowf/` (see `d
 
 The clean KLoWF woman × wave panel (`data/processed/klowf/klowf_panel.parquet`) is not in the
 repository, because it is licensed person-level data: run `notebooks/klowf/04_klowf_panel.ipynb` to
-build it on your computer. Why it is not shared and the steps to rebuild it are in
-`docs/datasets/klowf_overview.md` (section 10).
+build it on your computer. The same goes for the mechanisms table (husband, grandparents,
+intentions, childcare; `klowf_mechanisms.parquet`), built by `notebooks/klowf/03_klowf_mechanisms.ipynb`.
+Why they are not shared and the steps to rebuild them are in `docs/datasets/klowf_overview.md`
+(section 10).
 
 ## Student Names and ID Numbers:
 - Keyvan Goddard (12264787)

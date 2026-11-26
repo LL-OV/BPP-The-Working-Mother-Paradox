@@ -453,6 +453,150 @@ def build_panel():
     return panel.sort_values(["OPID", "Pwave"]).reset_index(drop=True)
 
 
+# --- Woman x wave mechanisms table ----------------------------------------------------------------
+# The variables of the hypothesis map (D-026) that are not in the panel: husband, grandparents,
+# work-family conflict, intention, values and childcare. Same key as the panel (`OPID`, `Pwave`).
+
+# The parents' distance (P22HF06, P23HF07) is asked from wave 3. The husband's hours, days and
+# income (P09WH07, P09WD, P09IN02) also start in wave 3 because the data are empty before it
+# (checked in notebook 03); waves 1-2 ask his weekly hours by type of job instead, which do not
+# give the same share over 52 hours (D-026), so they are not used.
+DISTANCE_FROM_WAVE = 3
+# Intention (P15FP01) and the reason for not planning a child (P15FP05) are used from wave 2: in
+# wave 1 they were asked with a filter the documentation does not describe (D-026)
+INTENTION_FROM_WAVE = 2
+AGREEMENT = {1: "strongly agree", 2: "somewhat agree", 3: "somewhat disagree",
+             4: "strongly disagree"}   # W05WF05 and P27FV05 (W05WF05 code 9, N/A, -> missing)
+FERTILITY_INTENTION = {1: "yes", 2: "no", 3: "does not know"}
+NO_PLAN_REASON = {1: "financial", 2: "health", 3: "too old", 4: "worried about career",
+                  5: "has enough children", 6: "no need for children",
+                  7: "not confident raising children", 8: "other"}
+# Her own parents (P22*) and her husband's (P23*): alive (4 = both have died), live with her
+# (1 = yes; asked if one is alive) and, if not, distance (1 walking, 2 under 30 minutes by car,
+# 3-5 farther). P22AP codes 2 and 3 are both labelled "only father" in English; both mean alive.
+OWN_PARENTS = ("P22AP", "P22LT03", "P22HF06")        # alive, live with her, distance
+HUSBAND_PARENTS = ("P23AP", "P23LT04", "P23HF07")
+NO_PARENT_ALIVE, LIVES_WITH_HER, WITHIN_30_MINUTES = 4, 1, 2
+# Preschool child 1: up to 9 services she sends the child to (P18CC01A-09A, in any order)
+PRESCHOOL_SERVICES = [f"P18CC0{i}A" for i in range(1, 10)]
+KINDERGARTEN_OR_DAYCARE = [1, 2, 5]   # kindergarten, daycare centre, workplace childcare centre
+NO_SERVICE = 8                        # 3, 4, 6, 7, 9: private institutes, private lessons, other
+CARE_DAYCARE, CARE_OTHER_ONLY, CARE_NONE = "kindergarten or daycare", "other services only", "none"
+PRESCHOOL_CARE = [CARE_DAYCARE, CARE_OTHER_ONLY, CARE_NONE]   # category order
+
+MECHANISM_PERSON_COLUMNS = ["OPID", "Pwave", "PP07ML02B", "ECST03", "JOBSAL",
+                            "P09JH01", "P09WH07", "P09WD", "P09IN02", "PP08HW17F", "PP08HW17FF",
+                            *OWN_PARENTS, *HUSBAND_PARENTS,
+                            "W05WF05", "P15FP01", "P15FP05", "P27FV05",
+                            *PRESCHOOL_SERVICES, "P18NP01A", "P18NP02A"]
+
+
+def _known(true, false):
+    """Nullable boolean: True where `true`, else False where `false`, else missing."""
+    out = pd.Series(pd.NA, index=true.index, dtype="boolean")
+    out[false] = False
+    out[true] = True
+    return out
+
+
+def _parents_side(person, alive, lives, distance, no_side=False):
+    """One side of the grandparents (see `grandparents`): False where no parent is alive or where
+    `no_side` (there is no such side), missing where not answered."""
+    none_alive = (person[alive] == NO_PARENT_ALIVE) | no_side
+    with_her = person[lives] == LIVES_WITH_HER
+    return pd.DataFrame({
+        "coresident": _known(with_her, none_alive | person[lives].notna()),
+        "near": _known(with_her | (person[distance] <= WITHIN_30_MINUTES),
+                       none_alive | person[distance].notna())})
+
+
+def grandparents(person):
+    """Whether her own parents or her husband's live with her (`coresident`, waves 1-10) or live
+    with her or within 30 minutes by car (`near`, waves 3-10, when the distance was asked).
+
+    Each side is False when no parent is alive and missing when not answered. The husband's side
+    is False for women who are not married and were not asked about his parents. A woman has
+    grandparents nearby if either side does; she does not if both sides do not.
+    """
+    no_husband = (person["PP07ML02B"] != 2) & person[HUSBAND_PARENTS[0]].isna()
+    either = (_parents_side(person, *OWN_PARENTS)
+              | _parents_side(person, *HUSBAND_PARENTS, no_side=no_husband))
+    return either.assign(near=either["near"].where(person["Pwave"] >= DISTANCE_FROM_WAVE))
+
+
+def preschool_care(person):
+    """Services used by preschool child 1, from all 9 answers (`P18CC01A`-`09A`): kindergarten or
+    daycare (a kindergarten, daycare centre or workplace centre among them), other services only
+    (private institutes, private lessons or other) or none. Missing when she has no preschool
+    child, or when she answers "none" and also names a service (17 rows)."""
+    services = person[PRESCHOOL_SERVICES]
+    named = services.notna().sum(axis=1)
+    none = services.eq(NO_SERVICE).any(axis=1)
+    # The first condition that holds wins: "none" plus a service is a contradiction (missing)
+    kind = np.select([none & (named > 1), services.isin(KINDERGARTEN_OR_DAYCARE).any(axis=1),
+                      none, named > 0],
+                     [None, CARE_DAYCARE, CARE_NONE, CARE_OTHER_ONLY], default=None)
+    return pd.Series(pd.Categorical(kind, categories=PRESCHOOL_CARE), index=person.index)
+
+
+def build_mechanisms(person=None):
+    """Woman x wave table (same rows and key as `build_panel`) with the mechanism variables of
+    the hypothesis map (D-026). Questions asked only of some women are missing for the rest:
+    married women for the husband, employed women for the conflict, mothers of a preschool child
+    for childcare, women with a living parent for where the parents live.
+
+    `person` is the person file with at least `MECHANISM_PERSON_COLUMNS`; it is read if not
+    given. Each read scans the whole 4.7 GB file, so a notebook that needs other columns too can
+    read them all at once and pass them here.
+
+    - `husband_weekly_hours`: `P09WH07` (his daily hours) x `P09WD` (days a week), waves 3-10;
+      missing if he has no job (`husband_employed` False);
+    - `husband_monthly_earnings_krw`: `P09IN02` x 10,000 (nominal won), waves 3-10;
+    - `wife_earnings_share`: `JOBSAL / (JOBSAL + P09IN02)`, married employed women with both
+      incomes positive;
+    - housework: weekday minutes, her own (`PP08HW17F`; not asked of never-married women in
+      waves 1-6) and her husband's (`PP08HW17FF`);
+    - grandparents: see `grandparents`; childcare: see `preschool_care`, and whether the
+      kindergarten (`P18NP01A`) and the daycare centre (`P18NP02A`) she uses are public;
+    - `work_family_conflict`: "my working hours are too long and disrupt my family life"
+      (`W05WF05`); `values_children_necessary`: "having children is necessary" (`P27FV05`,
+      waves 2-10); `fertility_intention` and `no_plan_reason` (`P15FP01`, `P15FP05`, waves 2-10).
+    """
+    if person is None:
+        person = load_person(MECHANISM_PERSON_COLUMNS)
+    wave = person["Pwave"]
+    married = person["PP07ML02B"] == 2
+    both_earn = (married & (person["ECST03"] == 1)
+                 & person["JOBSAL"].gt(0) & person["P09IN02"].gt(0))
+    grand = grandparents(person)
+    care = preschool_care(person)
+    mechanisms = pd.DataFrame({
+        "OPID": person["OPID"],
+        "Pwave": wave,
+        "husband_employed": _yes_no(person["P09JH01"]),
+        "husband_weekly_hours": person["P09WH07"] * person["P09WD"],
+        "husband_monthly_earnings_krw": person["P09IN02"] * JOBSAL_UNIT_KRW,   # same unit as JOBSAL
+        "wife_earnings_share": (person["JOBSAL"]
+                                / (person["JOBSAL"] + person["P09IN02"])).where(both_earn),
+        "wife_housework_min": person["PP08HW17F"],
+        "husband_housework_min": person["PP08HW17FF"],
+        "grandparents_coresident": grand["coresident"],
+        "grandparents_near": grand["near"],
+        "work_family_conflict": _labelled(person["W05WF05"], AGREEMENT),
+        "fertility_intention": _labelled(person["P15FP01"].where(wave >= INTENTION_FROM_WAVE),
+                                         FERTILITY_INTENTION, ordered=False),
+        "no_plan_reason": _labelled(person["P15FP05"].where(wave >= INTENTION_FROM_WAVE),
+                                    NO_PLAN_REASON, ordered=False),
+        "values_children_necessary": _labelled(person["P27FV05"], AGREEMENT),
+        "preschool_care": care,
+        # kindergarten or daycare vs none; other services only is missing
+        "preschool_uses_daycare": _known(care.eq(CARE_DAYCARE), care.eq(CARE_NONE)),
+        "preschool_public_kindergarten": _yes_no(person["P18NP01A"]),
+        "preschool_public_daycare": _yes_no(person["P18NP02A"]),
+    })
+    return mechanisms.sort_values(["OPID", "Pwave"]).reset_index(drop=True)
+
+
 def cross_section_weight(data, cross="weight_cross", pooled="weight_cross_pooled"):
     """Cross-sectional weight of each row (D-013): `cross` in waves 1-5 and `pooled` (existing +
     additional panel) in waves 6-10. The defaults are the panel's column names; on the raw

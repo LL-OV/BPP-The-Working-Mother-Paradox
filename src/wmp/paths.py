@@ -41,3 +41,5 @@ JOB_HISTORY_DTA = (RAW_KLOWF / "KLoWF_08_job history(220422)_eng_STATA"
 
 # Clean woman x wave panel built by `wmp.klowf.build_panel` (git-ignored: derived microdata)
 KLOWF_PANEL = PROCESSED_KLOWF / "klowf_panel.parquet"
+# Woman x wave mechanism variables built by `wmp.klowf.build_mechanisms` (same key, git-ignored)
+KLOWF_MECHANISMS = PROCESSED_KLOWF / "klowf_mechanisms.parquet"

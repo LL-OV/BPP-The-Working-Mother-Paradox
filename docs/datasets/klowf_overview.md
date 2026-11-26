@@ -242,10 +242,16 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 | Marital status | `PP07ML02B` | 1–10 |
 | Lives apart from husband (married women) / reason | `P10LA01`, `P10LA02` | 1–10 |
 | Lives with spouse or not / reason (all women) | `P99LT01`, `P99LT10` | 1–2 |
-| Husband's working hours | `P09WH*` | — |
+| Husband has a job | `P09JH01` | 1–10, married women |
+| Husband's working hours, days and monthly income | `P09WH07` (hours **per day**, despite its label "average working hours"), `P09WD` (days a week), `P09IN02` (10,000 KRW, like `JOBSAL`) | 3–10, married women whose husband has a job. Waves 1–2 ask weekly hours and pay by type of job instead (`P09WH01K`, `PP09WH01L`, `P09WH01N`; `PP09IN02F`, `P09IN02L`, `P09IN02N`), not comparable at 52 hours (D-026) |
 | Household size | `HH01HZ` (household file) | 1–10 |
 | Relationship of each member to the household head (to derive family type) | `HH01RHC*` (existing members), `HH01RHD*` (new members) (household file) | 1–10 |
-| Housework time | `PP08HW*` | 7+ waves |
+| Weekday housework minutes, her own and her husband's | `PP08HW17F`, `PP08HW17FF` (created; care work `PP08HW18*` from wave 4) | 1–10. Her own: women who have ever been married in waves 1–6, all women from wave 7; husband's: married women |
+| Her parents and her husband's: alive, live with her, distance | `P22AP`, `P22LT03`, `P22HF06`; `P23AP`, `P23LT04`, `P23HF07` | 1–10; distance 3–10 (asked if they do not live with her). `P22AP` codes 2 and 3 are both "only father alive" in English (3 is only the mother) |
+| Work-family conflict ("my working hours are too long and disrupt my family life") | `W05WF05` | 1–10, employed women |
+| Fertility intention / reason for not planning a child | `P15FP01`, `P15FP05` | 2–10 married women aged 49 or less (wave 2: all women); wave 1 asked with an undocumented filter, not used (D-026) |
+| "Having children is necessary" | `P27FV05` | 2–10 |
+| Services used by preschool child 1 / public or private | `P18CC01A`–`P18CC09A` (up to 9 answers), `P18NP01A` (kindergarten), `P18NP02A` (daycare centre) | 1–10, mothers of a preschool child |
 | Household income | `HH03TI03` (household file) | 1–10 |
 | Maternity-leave pay / parental-leave benefit received by the household | `H03SI03H`, `H03SI03R` (육아휴직급여, labelled "maternity leave allowances" in English) (household file) | 3 / 4 waves |
 | Region | `H00CI01` (household file, 17 cities/provinces) | 1–10 |
@@ -302,10 +308,32 @@ says "maternity leave". `HH01HZ` counts the members who live in the
 household **or temporarily live apart** (status 1 or 2 in `H01LT02C*`/`H01LT02D*`), not only those
 living there.
 
+### The mechanisms table
+
+`wmp.klowf.build_mechanisms()` builds a second table with the same rows and key as the panel
+(89,680 rows, 18 columns): the variables of the hypothesis map (D-026) that are not about the
+woman's own job. `notebooks/klowf/03_klowf_mechanisms.ipynb` builds it, checks who was asked
+each question and saves it as `data/processed/klowf/klowf_mechanisms.parquet`
+(`KLOWF_MECHANISMS`, about 0.6 MB, git-ignored like the panel). Join it to the panel on `OPID` and
+`Pwave` (one to one).
+
+| Column | Definition |
+|---|---|
+| `husband_employed` | Married women: her husband has a job (`P09JH01`) |
+| `husband_weekly_hours`, `husband_monthly_earnings_krw` | Waves 3–10, husbands with a job: `P09WH07` (hours per day) × `P09WD` (days a week); `P09IN02` × 10,000, nominal won |
+| `wife_earnings_share` | Her pay over the couple's, `JOBSAL / (JOBSAL + P09IN02)`: married employed women, both amounts above 0 (waves 3–10) |
+| `wife_housework_min`, `husband_housework_min` | Weekday minutes of housework (`PP08HW17F`, `PP08HW17FF`); hers is not asked of never-married women in waves 1–6 |
+| `grandparents_coresident`, `grandparents_near` | Her parents or her husband's live with her (waves 1–10); live with her or within 30 minutes by car (waves 3–10). A side with no parent alive counts as no |
+| `work_family_conflict` | Employed women: `W05WF05`, strongly agree … strongly disagree |
+| `fertility_intention`, `no_plan_reason` | Waves 2–10: `P15FP01` (yes / no / does not know), `P15FP05` (asked after "no") |
+| `values_children_necessary` | Waves 2–10: `P27FV05`, strongly agree … strongly disagree |
+| `preschool_care`, `preschool_uses_daycare` | Preschool child 1, from all 9 answers: kindergarten or daycare / other services only (private institutes, private lessons, other) / none; yes/no compares the first with the last |
+| `preschool_public_kindergarten`, `preschool_public_daycare` | The kindergarten (`P18NP01A`) or the daycare centre (`P18NP02A`) she uses is public |
+
 ### Why the panel file is not shared
 
-The panel is not in git and must not be sent to anyone, even inside the team or in a private
-repository:
+The panel and the mechanisms table are not in git and must not be sent to anyone, even inside
+the team or in a private repository:
 
 - **Licence.** It has one row per woman and wave with her interview date, age, region, marital
   status, children and household composition. That is person-level data derived from KLoWF, and
@@ -315,9 +343,10 @@ repository:
 - **It is not needed.** Everyone who works with KLoWF already downloads the raw files from KWDI,
   and the same code rebuilds exactly the same panel in a few minutes.
 
-What is shared instead: the code (`wmp.klowf.build_panel`), the notebook, and the aggregate
-outputs in `reports/tables/04_klowf_panel/` and `reports/figures/04_klowf_panel/`. To use the
-results per wave, the table is enough; nothing needs to be run.
+What is shared instead: the code (`wmp.klowf.build_panel`, `wmp.klowf.build_mechanisms`), the
+notebooks, and the aggregate outputs in `reports/tables/03_klowf_mechanisms/`,
+`reports/tables/04_klowf_panel/` and the matching `reports/figures/` folders. To use the results
+per wave, these tables are enough; nothing needs to be run.
 
 ### How to rebuild it
 
@@ -328,14 +357,18 @@ results per wave, the table is enough; nothing needs to be run.
    `py -m pip install -r requirements.txt` and `py -m pip install -e .`
 4. Run `notebooks/klowf/04_klowf_panel.ipynb` from top to bottom (about 3–6 minutes, mostly reading the
    4.7 GB person file). Its checks stop it if anything differs, and it writes
-   `data/processed/klowf/klowf_panel.parquet`.
-5. Load it in any notebook:
+   `data/processed/klowf/klowf_panel.parquet`. Run `notebooks/klowf/03_klowf_mechanisms.ipynb`
+   the same way for `klowf_mechanisms.parquet` (about 2–5 minutes: it reads the person file
+   once, for the table and its checks).
+5. Load them in any notebook:
 
    ```python
    import pandas as pd
-   from wmp.paths import KLOWF_PANEL
+   from wmp.paths import KLOWF_MECHANISMS, KLOWF_PANEL
 
    panel = pd.read_parquet(KLOWF_PANEL)
+   mechanisms = pd.read_parquet(KLOWF_MECHANISMS)
+   data = panel.merge(mechanisms, on=["OPID", "Pwave"], validate="one_to_one")
    ```
 
 ## 11. Caveats
@@ -380,6 +413,7 @@ Plain-language meaning of the terms used in the KLoWF notebooks.
 | Standardised mean difference (SMD) | The difference between two groups divided by how spread out the values are. Above 0.1 (in absolute value) is usually read as a meaningful difference. Unlike a p-value, it does not grow with the sample size. |
 | Children ever born vs fertility rate | Children ever born counts all the children a woman has had so far. The total fertility rate (TFR, used by the OECD) is the number a woman would have over her life at the birth rates of one year. They are not the same thing. |
 | Fertility intention | Whether a woman says she plans to have a(nother) child (`P15FP01`). |
+| Skip logic | The rules that decide who is asked a question (e.g. only married women, only those who work). An empty answer then usually means "not asked", not "did not answer". |
 | Fixed effects (wave) | A separate starting level for each wave in a model, so that changes that affect everyone in a wave (or a change in the questionnaire or the weights) do not drive the result. |
 | Linear probability model | A regression whose outcome is yes/no (e.g. a birth before the next wave); each coefficient is a change in the probability, in percentage points. |
 | Confidence interval | The range of values compatible with the data (95%: the method captures the true value 95 times in 100). A wide interval means the data cannot tell. |
