@@ -189,8 +189,8 @@ z
    <g id="patch_4">
     <path d="M 259.558504 210.054281 
 L 330.576686 210.054281 
-L 330.576686 151.660031 
-L 259.558504 151.660031 
+L 330.576686 151.03117 
+L 259.558504 151.03117 
 z
 " clip-path="url(#p5876b40ed1)" style="fill: #2a78d6"/>
    </g>
@@ -205,8 +205,8 @@ z
    <g id="patch_6">
     <path d="M 334.754226 210.054281 
 L 405.772408 210.054281 
-L 405.772408 136.066151 
-L 334.754226 136.066151 
+L 405.772408 135.205824 
+L 334.754226 135.205824 
 z
 " clip-path="url(#p5876b40ed1)" style="fill: #eb6834"/>
    </g>
@@ -224,13 +224,13 @@ L 423.526953 210.054281
     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #52514e" x="86.190589" y="104.986349" transform="rotate(-0 86.190589 104.986349)">3.4</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #52514e" x="295.067595" y="147.738156" transform="rotate(-0 295.067595 147.738156)">1.9</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #52514e" x="295.067595" y="147.109295" transform="rotate(-0 295.067595 147.109295)">2.0</text>
    </g>
    <g id="text_13">
     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #52514e" x="161.386311" y="46.390033" transform="rotate(-0 161.386311 46.390033)">5.3</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #52514e" x="370.263317" y="132.144276" transform="rotate(-0 370.263317 132.144276)">2.5</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #52514e" x="370.263317" y="131.283949" transform="rotate(-0 370.263317 131.283949)">2.5</text>
    </g>
    <g id="text_15">
     <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="32.926953" y="15.558281" transform="rotate(-0 32.926953 15.558281)">Women who left and came back had more births while away</text>

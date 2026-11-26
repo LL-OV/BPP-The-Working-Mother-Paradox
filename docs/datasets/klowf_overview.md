@@ -180,7 +180,7 @@ median 2). Read with `pyreadstat.read_sav`; labels are in English.
 | Block | Variables |
 |---|---|
 | Survey info | `OPID`, `ENTERW` (wave of first entry), `PwaveB_1`…`_8` (new/existing response by wave), `FIRST` / `LAST` (first / last birth) |
-| Birth | `BTNUM` (birth order), `BTY` / `BTM` (year / month, 1958–2021), `BTSEX`; `WBOD` = where the birth was recorded: 1–8 = retrospective record at entry in that wave, `w1`…`w4` (e.g. 21, 84) = new birth reported in wave `w` |
+| Birth | `BTNUM` (birth order), `BTY` / `BTM` (year / month, 1958–2021), `BTSEX`; `WBOD` = where the birth was recorded: 1–8 = retrospective record at her first interview, in that wave; `w1`…`w4` (e.g. 21, 84) = new birth reported in wave `w`, so after her previous interview. `wmp.klowf.history_birth_dates` uses it to put the births dated on the 15th on the right side of an interview (D-025) |
 | After the birth | breastfeeding `LACTA`, child's and mother's health `HTHBABY` / `HTHMOM` (wave 6+), postnatal depression `HTHDEP` (wave 7+) — few cases (≤ 1,243) |
 | Mother | birth year/month `MOMBTY` / `MOMBTM`, death `MOMDTY` / `MOMDTM`, first marriage `MLY` / `MLM` |
 | **Job around the birth** | `WSTAT` job changed in the year before/after the birth (1 = yes, 2 = no); if not, `WCONS` (kept the same job / stayed jobless); if yes, `WCHNG` (got a new job / quit); start of new job `WNY` / `WNM`; quit date `WSY` / `WSM`; **`WSR` main reason for quitting** (15 codes, e.g. "to devote myself to childcare", "no one to take care of the child"); job held: occupation `WCJ`, wage/non-wage `WRJ`, regular/non-regular `WES`, contract length `WET`; `WORKW` = wave the job information comes from |
