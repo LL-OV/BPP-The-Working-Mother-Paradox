@@ -348,10 +348,20 @@ each question and saves it as `data/processed/klowf/klowf_mechanisms.parquet`
 | `preschool_care`, `preschool_uses_daycare` | Preschool child 1, from all 9 answers: kindergarten or daycare / other services only (private institutes, private lessons, other) / none; yes/no compares the first with the last |
 | `preschool_public_kindergarten`, `preschool_public_daycare` | The kindergarten (`P18NP01A`) or the daycare centre (`P18NP02A`) she uses is public |
 
+### The dated births table
+
+`wmp.klowf.build_births()` gives one row per dated birth (24,051 rows): the 24,004 births of the
+birth history (waves 1–8) and the 47 live births reported in waves 9–10 with the end date of the
+pregnancy (`dated_births`). Columns: `OPID`, `birth_date` (the 15th of the birth month) and
+`month_known` (19 births have no month). It needs the person file, so
+`notebooks/klowf/06_klowf_fertility_models.ipynb` saves it once as
+`data/processed/klowf/klowf_births.parquet` (`KLOWF_BIRTHS`, about 0.1 MB, git-ignored like the
+panel) and the models read that file.
+
 ### Why the panel file is not shared
 
-The panel and the mechanisms table are not in git and must not be sent to anyone, even inside
-the team or in a private repository:
+The panel, the mechanisms table and the births table are not in git and must not be sent to
+anyone, even inside the team or in a private repository:
 
 - **Licence.** It has one row per woman and wave with her interview date, age, region, marital
   status, children and household composition. That is person-level data derived from KLoWF, and
@@ -377,7 +387,9 @@ per wave, these tables are enough; nothing needs to be run.
    4.7 GB person file). Its checks stop it if anything differs, and it writes
    `data/processed/klowf/klowf_panel.parquet`. Run `notebooks/klowf/03_klowf_mechanisms.ipynb`
    the same way for `klowf_mechanisms.parquet` (about 2–5 minutes: it reads the person file
-   once, for the table and its checks).
+   once, for the table and its checks). The first run of
+   `notebooks/klowf/06_klowf_fertility_models.ipynb` writes `klowf_births.parquet` (it reads the
+   person file once more).
 5. Load them in any notebook:
 
    ```python

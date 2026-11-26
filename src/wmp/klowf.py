@@ -692,6 +692,12 @@ def dated_births(reported, history=None):
     return births
 
 
+def build_births():
+    """Dated births of every woman (`dated_births`), saved as `KLOWF_BIRTHS` by notebook 06 so
+    that the models do not read the person file (4.7 GB) each time."""
+    return dated_births(reported_birth_dates(load_person(REPORTED_BIRTH_DATE_COLUMNS)))
+
+
 def next_wave_births(panel, births):
     """One row per woman and wave w = 1..9 after which she answers again (D-014), with the births
     between the interview at w and her next one (D-027, model B).
