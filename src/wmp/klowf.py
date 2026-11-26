@@ -757,7 +757,8 @@ JOB_CHANGE_COLUMNS = ["OPID", "BTNUM", "BTY", "MOMBTY", "WCONS", "WCHNG", "WSR",
 def childbirth_job_change(births=None):
     """One row per birth from 1990 (birth history, waves 1-8) with her job in the year before and
     after it (D-026, correction of 2026-11-25). Each column is missing where the history has no
-    answer (1,606 births since 1990 have none).
+    answer (1,606 births since 1990 have none; 1,347 of them are third or later births, which
+    the history never asks about, D-027).
 
     - `employed_before`: she kept the same job (`WCONS` = 1) or quit it (`WCHNG` = 2); False if
       she had no job and still had none (`WCONS` = 2); missing if she got a new job (`WCHNG` = 1),

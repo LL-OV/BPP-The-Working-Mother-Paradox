@@ -187,9 +187,12 @@ median 2). Read with `pyreadstat.read_sav`; labels are in English.
 | Mother | birth year/month `MOMBTY` / `MOMBTM`, death `MOMDTY` / `MOMDTM`, first marriage `MLY` / `MLM` |
 | **Job around the birth** | `WSTAT` job changed in the year before/after the birth (1 = yes, 2 = no); if not, `WCONS` (kept the same job / stayed jobless); if yes, `WCHNG` (got a new job / quit); start of new job `WNY` / `WNM`; quit date `WSY` / `WSM`; **`WSR` main reason for quitting** (15 codes, e.g. "to devote myself to childcare", "no one to take care of the child"); job held: occupation `WCJ`, wage/non-wage `WRJ`, regular/non-regular `WES`, contract length `WET`; `WORKW` = wave the job information comes from |
 
-`WSTAT` is answered for 19,689 births of all years, and for 11,005 of the 12,611 births since 1990
-(87%); −9/−8 codes are not counted as answers. 1,036 births are followed by quitting a job (903
-since 1990), and 1,034 of them have a quit reason in `WSR`. `WES` and `WET` are asked only of wage
+**The job block is asked only for the first and second births:** all 4,116 births of order 3 or
+more (`BTNUM` ≥ 3) have it empty, with no −9/−8 codes either, so nothing is known about her job
+around a third or later birth (1,347 of the 1,606 births since 1990 without an answer; D-027).
+`WSTAT` is answered for 19,689 births of all years (10,779 first and 8,910 second births), and for
+11,005 of the 12,611 births since 1990 (87%); −9/−8 codes are not counted as answers. 1,036
+births are followed by quitting a job (903 since 1990), and 1,034 of them have a quit reason in `WSR`. `WES` and `WET` are asked only of wage
 workers (`WRJ` = 1).
 
 `wmp.klowf.childbirth_job_change()` gives one row per birth since 1990 with her job in the year
