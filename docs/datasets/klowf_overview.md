@@ -230,7 +230,7 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 |---|---|---|
 | Pregnancy since the last survey / live births / result of each pregnancy | `P15PG01`, `PP15PG02`, `P15PG05A`–`E` (1 birth, 2 stillbirth, 3 miscarriage, 4 abortion, 5 still pregnant) | 1–10, all women. Follow-up waves: **pregnancy** since the last survey, not "has given birth"; first interview: lifetime births. Use `wmp.klowf.reported_births` (D-025) |
 | Number of children (created) | `PP15CN`; living with her / apart: `PP15CN14`, `P15CN13` | 7–10 |
-| Number of preschool children at home | `P18CN02` | 1–10. Waves 1–9: asked only to mothers of preschool children (empty = none); wave 10: everyone (0 = none). `P18CN02` ≥ 1 means "has a preschool child" in every wave |
+| Number of preschool children living with her | `P18CN02`; preschool child 1: relationship `P18RCA` (1 her own child, 2 grandchild, labelled "paternal grandmother", 3 relative or other), child's parents in the household `P18LT05A` (1 yes, 2 no; asked when the child is not hers) | 1–10 (`P18RCA`, `P18LT05A`: 2–10). The children who **live with her**, not only her own: in waves 2–10, child 1 is her own child in 7,905 of the 8,671 rows with `P18CN02` ≥ 1, a grandchild in 652 and a relative or other child in 113. Waves 1–9: filled only when a preschool child lives with her (empty = none); wave 10: everyone (0 = none). `P18CN02` ≥ 1 means "a preschool child lives with her" in every wave. The childcare-service questions (`P18CC01A`…) are not asked when the child's parents live in the household (`P18LT05A` = 1, 687 rows); for a child that is not hers they are answered only when its parents live elsewhere (59 rows) |
 | Childcare arrangements (who cares for the child) | `PP18CA07A`… | some waves only |
 | Employment status | `ECST02` (1-month basis), `ECST03`/`ECST04` (employed yes/no) | 1–10 |
 | Weekly working hours (main job) | `JOBWH` | 1–10 |
@@ -338,7 +338,7 @@ results per wave, the table is enough; nothing needs to be run.
 - **Uneven coverage:** only 690 of the 2,584 person variables have responses in all 10 waves. 445 appear in a single wave, and 229 have no counted responses in the codebook. Before using a variable, check its per-wave frequency in the codebook.
 - **Panel change in wave 6:** the jump in sample size is the additional panel. Use `PweiCA` for
   cross-sections that pool both panels, and `PGUBUN` to separate them.
-- **Skip logic:** many sections only apply to subgroups (married, mothers of preschool children, wage
+- **Skip logic:** many sections only apply to subgroups (married, women living with preschool children, wage
   workers…). An empty value usually means "not asked", not missing at random.
 - **History files stop at wave 8.** Births and job spells after 2021 are only in the main files
   (e.g. `PP15CN`, `ECST03`), and the 2022 release may differ slightly from the 2026 release of the
