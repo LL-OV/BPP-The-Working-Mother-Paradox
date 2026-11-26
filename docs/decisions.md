@@ -276,7 +276,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Status:** Accepted
 - **Context:** The project hypothesis is that female employment alone does not lower fertility, but does when it comes with long hours, a large wage gap and little childcare support. KLoWF can test its pieces within Korea, but births are few (838 in 26,765 transitions of married women aged 25–49, counted before D-025), and a result read after the fact can be bent to fit. So each piece gets a measure, a prediction and the result that would contradict it before any model is run.
 - **Decision:**
-  - **Outcomes:** children ever born (descriptive) and, in the main model, a birth between waves w and w+1.
+  - **Outcomes:** children ever born (descriptive) and, in the main model, a birth by wave w+1 from a pregnancy that began after the interview at wave w (D-027).
   - **Samples:** labour descriptives use women aged 25–54 (as the OECD); the samples of the models are in D-027.
   - **Work status:** not employed, or employed working under 35 h, 35–40 h, 41–52 h or over 52 h a week (`JOBWH`). 52 h is Korea's legal weekly maximum (40 normal hours plus 12 of overtime), phased in by firm size from 2018 to 2021. Employed women with no hours (67 rows of the model sample) are dropped and counted.
   - **Pieces**, in the table below. The last column gives only the opposite direction; the verdict rules are in D-027.
@@ -290,11 +290,12 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | H5 Work as a barrier | — (mechanism) | Leaving the job in the year around a birth (`WSTAT`, `WCONS`, `WCHNG`; reason `WSR`) by contract (`WES`); wanting a child at w and not having one by w+1; reasons for not planning a child (`P15FP05`) | Mothers on temporary contracts leave their job more often; employed women who want a child have it less often than non-employed women with the same intention | Temporary mothers leave less, or employed women fulfil their intention more |
 
 - **Limits checked before the results:** values (`P27FV05`) and intention (`P15FP01`) are used from wave 2 only: in wave 1 values were not asked and intention was asked with a filter the documentation does not describe. Intention is asked only of married women in most waves. Public daycare (`P18NP02A`, 31–126 users per wave) is descriptive only. The husband's hours and income (and so her earnings share) and the grandparents' distance exist from wave 3 only.
-- **Figures already seen while planning** (declared here; computed before D-025):
+- **Figures already seen while planning** (declared here; the first three were computed before D-025):
   - the next-wave birth rate is 4.4% for non-employed and about 2% for employed married women, which goes against H1 before any control;
   - agreement with `W05WF05` rises from 21% (under 35 h) to 46% (over 52 h);
   - "worried about my career" is the reason for not planning a child for only 3.0% of employed married women aged 25–39 ("already have enough": 57%; economic reasons: 22–26%), so this measure gives H5 little support;
-  - among employed women in the model sample, the share working over 52 h falls from 29% in wave 1 to 7% in wave 9, so H2 rests mostly on the early waves.
+  - among employed women in the model sample, the share working over 52 h falls from 29% in wave 1 to 7% in wave 9, so H2 rests mostly on the early waves;
+  - with the outcome of D-027, the birth rate of the model sample in waves 1–7 is 1.68% per interval (380 births in 22,647 transitions), with no split by work status.
 - **Consequences:** The KLoWF notebooks 05–09 report these pieces as their primary results (D-027 lists which estimates are primary). Each KLoWF result is linked to an OECD factor, so the two parts of the project can be read together.
 - **Source:** this entry, committed before notebooks 05–09 exist.
 
@@ -306,7 +307,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Decision:**
   - **Models.**
     - A (cross-section): `children ~ work_status + C(age5) + education + marital_status + panel + C(Pwave)`, women aged 25–49, cross-sectional weight (D-013). It shows an association only: causality runs both ways.
-    - B (main): `birth_next ~ work_status + C(parity) + recent_birth + age + age² + education + panel + C(Pwave)`, with parity 0 / 1 / 2+ and `recent_birth` = a birth in the 24 months before w. Married women living with their husband, aged 25–49 and not pregnant at w, in transitions between consecutive waves (D-014), with the longitudinal weight of w+1. Where pregnancy at w is unknown (a woman's first interview), births in the 9 months after w are not counted.
+    - B (main): `birth_next ~ work_status + C(parity) + recent_birth + age + age² + education + panel + C(Pwave)`, with parity 0 / 1 / 2+ and `recent_birth` = a birth in the 24 months before w. Married women living with their husband, aged 25–49 and not pregnant at w, in transitions between consecutive waves (D-014), with the longitudinal weight of w+1. A woman is pregnant at w if she is flagged (`pregnant`) or gives birth less than 9 months after the interview; she is left out, because she cannot start a new pregnancy. `birth_next` is a birth more than 9 months after the interview at w and by the one at w+1, that is, from a pregnancy that began after w. Births are dated with the birth history up to wave 8 and with the reported end of each pregnancy in waves 9–10.
     - "B + intention" adds `C(fertility_intention)` (yes / no / don't know) on transitions starting in waves 2–9. B without intention is also fitted on that same sample, only to compare the two.
     - C (employees in the B sample): temporary contract, part time, employer family support (maternity leave or childcare support), log monthly wage, parity, recent birth, age, age², education and three periods (waves 1–3, 4–6, 7–9).
     - D (the couple, transitions starting in waves 3–9): B plus husband over 52 h, husband does any weekday housework and grandparents nearby.
@@ -318,9 +319,9 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
     4. D: husband does housework (H4).
     5. D: grandparents nearby (H4).
     6. C: temporary vs regular contract (H3).
-    7. Women in the B + intention sample who want a child at w: a birth by w+1, employed vs not employed (H5).
+    7. Women in the B + intention sample who want a child at w: `birth_next`, employed vs not employed (H5).
     8. Birth history (births since 1990 to mothers employed before the birth; unweighted, controlling for the mother's age at the birth and birth order): leaving the job around the birth, temporary vs regular contract (H5).
-  - **Verdict of each estimate.** Each estimate is compared with a threshold: −1 point for H1 (the base rate is 3.1% per interval, before D-025) and 0 for H2–H5. A 95% CI entirely on the predicted side of the threshold means it holds, entirely on the other side means it contradicts, and a CI that includes the threshold means inconclusive.
+  - **Verdict of each estimate.** Each estimate is compared with a threshold: for H1, minus one third of the birth rate of the B + intention sample (all women together, computed before any model is fitted; about −0.56 points at the 1.68% of D-026), and 0 for H2–H5. A 95% CI entirely on the predicted side of the threshold means it holds, entirely on the other side means it contradicts, and a CI that includes the threshold means inconclusive.
   - **Verdict of a piece with two estimates** (H2, H4, H5). It holds if at least one estimate holds and the other does not contradict it; it is contradicted if at least one contradicts and none holds; otherwise it is inconclusive.
   - **Overall verdict.**
     - Support at the individual level: H1 holds and at least two of H2, H4 and H5 hold.
@@ -337,9 +338,10 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
     - values (`P27FV05`) added to B + intention;
     - without the transitions 8→9 and 9→10;
     - including women who return after an absence, with `log(months_between)`;
-    - dated outcome: only births conceived after interview w, in every transition.
+    - the outcome before the correction below: every birth by w+1, leaving out only the flagged women and, at first interviews, the births of the first 9 months.
 - **Consequences:** Everything not listed here is exploratory, including second births by daycare use. There is no correction for multiple testing: with eight independent estimates, the chance that at least one excludes 0 by chance alone is about one in three (1 − 0.95⁸ = 0.34), and the synthesis notebook says so. A change to these rules after the results needs a new entry that says what had been seen first.
 - **Source:** D-026; this entry, committed before notebooks 05–09 exist.
+- **Correction (2026-11-24, before any result):** model B first left out only the women flagged as pregnant and, at first interviews, the births of the first 9 months, with a threshold of −1 point for H1. The flag misses most pregnancies under way at an interview: among all women in waves 1–7, that rule counted 651 births, 175 of them (27%) from pregnancies that had already begun (`notebooks/klowf/04_klowf_panel.ipynb`, section 3.2). Those women may leave their job because they are pregnant, the reverse of what H1 measures. B now dates every birth, and the old rule is a robustness check. The base rate fell from 3.1% to 1.68%, so the H1 threshold became a third of the base rate, as −1 point was of 3.1%. No birth had been split by work status.
 
 ---
 
