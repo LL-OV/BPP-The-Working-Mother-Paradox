@@ -1,0 +1,5 @@
+outcome,version,n_rows,n_women,n_events,n_params,events_per_parameter,passes,estimate,ci_low,ci_high,p_value
+intends_child,difference in weighted rates,8134,3130,503,2,251.5000,True,-4.7108,-7.7601,-1.6615,0.0025
+intends_child,adjusted,8134,3130,503,22,22.8636,True,-1.7843,-3.5273,-0.0414,0.0448
+birth_next,difference in weighted rates,12937,3968,139,2,69.5000,True,-0.2454,-1.2530,0.7622,0.6330
+birth_next,adjusted,12937,3968,139,21,6.6190,False,,,,
