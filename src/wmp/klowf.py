@@ -162,6 +162,16 @@ FAMILY_TYPES = ["one person", "couple only", "couple with children", "single par
 
 MARITAL_STATUS = {1: "never married", 2: "married", 3: "separated", 4: "divorced", 5: "widowed"}
 EMPLOYMENT_STATUS = {1: "employed", 2: "unemployed", 3: "inactive"}
+# JOBTYPE (employed women only). Codes 3 and 4 are both unpaid work in a family business; their
+# English and Korean labels disagree on which one is 18 hours a week or more, so they are merged.
+JOB_TYPE = {1: "wage worker", 2: "self-employed or employer", 3: "unpaid family worker",
+            4: "unpaid family worker", 5: "special-type worker"}
+# Asked of wage workers only (JOBTYPE = 1). Benefits: does the employer provide it (1 yes, 2 no,
+# 3 does not know -> missing). WCBE071 is 육아휴직 (parental leave), although its English label
+# says "maternity leave"; WCBE141 was not asked in wave 2.
+EMPLOYER_BENEFITS = {"employer_parental_leave": "WCBE071", "employer_childcare_cost": "WCBE141",
+                     "employer_childcare_facility": "WCBE151"}
+JOBSAL_UNIT_KRW = 10_000   # JOBSAL is in 10,000 KRW (notebook 04, section 4.3)
 # Code 2 is labelled "Preschool" in English but 초졸 (primary school graduate) in Korean
 EDUCATION = {1: "no schooling", 2: "primary school", 3: "middle school", 4: "high school",
              5: "2-3 year college", 6: "university", 7: "graduate school"}
@@ -182,6 +192,7 @@ REPORTED_BIRTH_COLUMNS = ["P15PG01", "PP15PG02", *PREGNANCY_RESULTS]   # read by
 
 PANEL_PERSON_COLUMNS = (["OPID", "Pwave", "PDAY", "P99AG", "PGUBUN", "PP02ED01", "PP07ML02B",
                          "P10LA01", "P10LA02", "ECST02", "ECST03", "JOBWH",
+                         "JOBTYPE", "JOBSAL", "WCSEL01", "WCSEL03", *EMPLOYER_BENEFITS.values(),
                          *REPORTED_BIRTH_COLUMNS, "PP15CN",
                          "PweiC", "PweiCA", "PweiL"]
                         + [f"H{w:02d}HHID" for w in WAVES])
@@ -367,8 +378,15 @@ def spousal_arrangement(person):
 
 
 def _labelled(values, labels, ordered=True):
-    """Codes -> categorical with the given labels (unlisted codes become NaN)."""
-    return pd.Categorical(values.map(labels), categories=list(labels.values()), ordered=ordered)
+    """Codes -> categorical with the given labels (unlisted codes become NaN; codes that share a
+    label become one category)."""
+    return pd.Categorical(values.map(labels), categories=list(dict.fromkeys(labels.values())),
+                          ordered=ordered)
+
+
+def _yes_no(values, yes=1, no=2):
+    """Codes -> nullable boolean: `yes` is True, `no` is False, anything else is missing."""
+    return values.map({yes: True, no: False}).astype("boolean")
 
 
 def interview_dates(person):
@@ -409,13 +427,19 @@ def build_panel():
         "children": person["children"],
         "children_source": person["children_source"].astype("category"),
         # P15PG01: pregnant since the last survey (lifetime "has given birth" at a first interview)
-        "pregnancy_reported": person["P15PG01"].map({1: True, 2: False}).astype("boolean"),
+        "pregnancy_reported": _yes_no(person["P15PG01"]),
         "births_reported": person["births_reported"],
         "pregnant": pregnant_at_interview(person),
         "children_pp15cn": person["children_pp15cn"],
         "employment_status": _labelled(person["ECST02"], EMPLOYMENT_STATUS),
-        "employed": person["ECST03"].map({1: True, 2: False}).astype("boolean"),
+        "employed": _yes_no(person["ECST03"]),
         "weekly_hours": person["JOBWH"].where(employed),
+        "job_type": _labelled(person["JOBTYPE"], JOB_TYPE, ordered=False),
+        # nominal; 0 for unpaid family workers
+        "monthly_earnings_krw": person["JOBSAL"] * JOBSAL_UNIT_KRW,
+        "non_regular": _yes_no(person["WCSEL01"], yes=2, no=1),
+        "part_time": _yes_no(person["WCSEL03"], yes=2, no=1),
+        **{name: _yes_no(person[code]) for name, code in EMPLOYER_BENEFITS.items()},
         "marital_status": _labelled(person["PP07ML02B"], MARITAL_STATUS),
         "spousal_arrangement": spousal_arrangement(person),
         "spouse_apart_reason": _labelled(person["P10LA02"], SPOUSE_APART_REASON, ordered=False),

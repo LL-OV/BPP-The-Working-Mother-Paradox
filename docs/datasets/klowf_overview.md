@@ -231,9 +231,10 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 | Number of preschool children at home | `P18CN02` | 1–10. Waves 1–9: asked only to mothers of preschool children (empty = none); wave 10: everyone (0 = none). `P18CN02` ≥ 1 means "has a preschool child" in every wave |
 | Childcare arrangements (who cares for the child) | `PP18CA07A`… | some waves only |
 | Employment status | `ECST02` (1-month basis), `ECST03`/`ECST04` (employed yes/no) | 1–10 |
+| Type of job | `JOBTYPE` (wage worker / own business / unpaid family worker / special-type worker) | 1–10, employed women |
 | Weekly working hours (main job) | `JOBWH` | 1–10 |
-| Monthly wage (main job) | `JOBSAL` | 1–10 |
-| Regular / non-regular, full / part-time | `WCSEL01`, `WCSEL03` | wage workers |
+| Monthly pay (main job), in 10,000 KRW | `JOBSAL` | 1–10, employed women (0 for unpaid family workers) |
+| Regular / non-regular, full / part-time | `WCSEL01`, `WCSEL03` | 1–10, wage workers (`JOBTYPE` = 1) |
 | Workplace childbirth, maternity and parental leave, childcare support | `WCBE05*`, `WCBE07*`, `WCBE08*`, `WCBE14*`, `WCBE15*`, `WCBE21*` (suffix 1 = provided by employer, 2 = respondent benefits) | wage workers |
 | Maternity-protection awareness/use | `W07MP*` | mostly waves 1–2 |
 | Job change around childbirth | `P16WC*`, `P17WC*` | — |
@@ -260,7 +261,10 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 hours of employed women aged 25–54, main job): the weighted means differ from it by 2.2 hours at
 most and by less than 1 hour in 7 of the 10 waves, so it is used in all 10 waves
 (`notebooks/klowf/04_klowf_panel.ipynb`, section 4.1).
-`JOBSAL` has not been checked yet.
+`JOBSAL` has no unit in the codebook. Checked against the legal minimum wage, it is in 10,000 KRW:
+read that way, the median full-time wage is 1.24–1.59 times the minimum wage in every wave, while
+in units of 1,000 KRW 99.9–100% of full-time wage workers would earn less than it
+(`notebooks/klowf/04_klowf_panel.ipynb`, section 4.3).
 
 There is no ready-made family-type variable. `H00TYPEww` is the household *panel* type (original
 or split-off household), not the family type. Family type has to be derived from the household roster.
@@ -268,9 +272,9 @@ or split-off household), not the family type. Family type has to be derived from
 ## 10. Clean woman × wave panel
 
 `wmp.klowf.build_panel()` combines the person file, the household file and the birth history
-into one row per woman and wave (89,680 rows, 25 columns). `notebooks/klowf/04_klowf_panel.ipynb`
+into one row per woman and wave (89,680 rows, 32 columns). `notebooks/klowf/04_klowf_panel.ipynb`
 builds it, checks it and saves it as `data/processed/klowf/klowf_panel.parquet` (`KLOWF_PANEL`,
-about 2.5 MB, git-ignored: it is person-level data). The job history is not used yet.
+about 2.7 MB, git-ignored: it is person-level data). The job history is not used yet.
 
 | Column | Definition |
 |---|---|
@@ -282,13 +286,19 @@ about 2.5 MB, git-ignored: it is person-level data). The job history is not used
 | `children_pp15cn` | `PP15CN` as is (waves 7–10); differs from the birth history in 13–16% of rows and is not used for `children` |
 | `employment_status`, `employed` | `ECST02` (employed / unemployed / inactive), `ECST03` (employed yes/no) |
 | `weekly_hours` | `JOBWH`, employed women only (`ECST03` = 1) |
+| `job_type`, `monthly_earnings_krw` | Employed women only: `JOBTYPE` (codes 3 and 4, unpaid family work, merged); `JOBSAL` × 10,000, in nominal won (0 for unpaid family workers) |
+| `non_regular`, `part_time` | Wage workers only: `WCSEL01`, the regular / non-regular split (비정규직), which is not a temporary contract (93.2% of part-time jobs are non-regular); `WCSEL03` |
+| `employer_parental_leave`, `employer_childcare_cost`, `employer_childcare_facility` | Wage workers only: the employer offers it (`WCBE071`, `WCBE141`, `WCBE151`; "does not know" is missing). `WCBE141` was not asked in wave 2 |
 | `marital_status`, `spousal_arrangement`, `spouse_apart_reason` | `PP07ML02B`; lives with spouse / lives apart from spouse (`P10LA01`) / separated / no spouse; `P10LA02` |
 | `family_type` | Household seen from its head (`HH01RHC*`, `HH01RHD*`): one person, couple only, couple with children, single parent, extended family, other |
 | `household_size`, `household_coresident` | `HH01HZ` (members living there or temporarily apart); members living there now |
 | `weight_cross`, `weight_cross_pooled`, `weight_long` | `PweiC`, `PweiCA`, `PweiL`; `wmp.klowf.cross_section_weight` picks the cross-sectional weight by wave (D-013) |
 
 Value labels to know: `PP02ED01` = 2 is labelled "Preschool" in English but 초졸 (primary school
-graduate) in Korean; the panel uses "primary school". `HH01HZ` counts the members who live in the
+graduate) in Korean; the panel uses "primary school". `JOBTYPE` codes 3 and 4 (unpaid family
+work) swap "18 hours a week or more" and "less than 18 hours" between the English and Korean
+labels, so the panel merges them. `WCBE071` is 육아휴직 (parental leave), although its English label
+says "maternity leave". `HH01HZ` counts the members who live in the
 household **or temporarily live apart** (status 1 or 2 in `H01LT02C*`/`H01LT02D*`), not only those
 living there.
 
