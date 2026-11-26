@@ -147,7 +147,7 @@ Counts by variable-name prefix (`H01`/`HH01`/`O01`/`E01` = A, `H02` = B, …; `H
 |---|---|---|
 | A | Household members and family: a roster with 15 slots for existing members (suffix `C1`…`C15`) and 5 for new members (`D1`…`D5`); also `HH01HZ` = household size | 854 |
 | B | Housing status: tenure, housing type, value/rent, moved since the last survey (`H02HS15`) and reason for moving (`H02HS15B`, waves 7–10) | 35 |
-| C | Household income: earned, financial, property, social insurance (incl. maternity pay `H03SI03H` and maternity-leave allowance `H03SI03R`), public/private transfers, total (`HH03TI03`) | 72 |
+| C | Household income: earned, financial, property, social insurance (incl. maternity-leave pay `H03SI03H` and parental-leave benefit `H03SI03R`), public/private transfers, total (`HH03TI03`) | 72 |
 | D | Household spending (incl. children's public/private education `H04LE03`/`H04LE04`; `HH04LE17` = total living expenses), savings | 14 |
 | E | Assets and debts | 40 |
 | F | Changes in family life due to COVID-19 | 11 |
@@ -202,7 +202,7 @@ are in Korean** (despite `_eng_` in the name); the variable labels are in Englis
 | Job status | `JOBCENS` / `JOBCLASS` (previous-wave job kept or quit; new job since the last survey kept or quit; by job type), `JOBTYPE` (wage / own business / unpaid family worker / special-type), `JOBOX` (has a job at the survey), `ECST01`–`ECST05` |
 | Dates | start `JOBSTARTY` / `JOBSTARTM`, end `JOBENDY` / `JOBENDM` |
 | Job | industry `JOB_IND*`, occupation `JOB_OCC*`, weekly hours `JOBWH`, monthly pay `JOBSAL`, workplace location and commuting `JOBLO` / `JOBST`, social insurance `JOBSI*`, job search and reason for taking the job (`JOBSEARCH*`, `JOBREASON`) |
-| Wage workers | regular/non-regular `WCSEL01`, full/part-time `WCSEL03`, contract (`WCT*`), company type and size `WCKD` / `WCEMP`, union `WCUNI*`, **benefits `WCBE*`** (childbirth leave, maternity leave, husband's parental leave, childbirth subsidy, childcare cost support, workplace childcare, shorter hours for childcare…; suffix 1 = provided, 2 = received, 3 = days used) |
+| Wage workers | regular/non-regular `WCSEL01`, full/part-time `WCSEL03`, contract (`WCT*`), company type and size `WCKD` / `WCEMP`, union `WCUNI*`, **benefits `WCBE*`** (maternity leave `WCBE05*`, parental leave `WCBE07*`, father's parental leave `WCBE08*`, childbirth subsidy, childcare cost support, workplace childcare, shorter hours for childcare…; suffix 1 = provided, 2 = received, 3 = days used) |
 | Non-wage / special-type | `NC*`, `NF*`, `SC*` |
 | Intentions | keep or change the job (`JOBMCH*` waves 6–8; `WM*`, `NM*`, `SM*` waves 1–5) |
 | **Reasons for quitting** | waves 1–5: `WRED01` (employer's demand / own will), `WRED02` (21 reasons, incl. pregnancy or childbirth, no one to look after the children, children's education, housework); waves 6–8: `JOBRED` (workplace / personal / work–family reconciliation), with details in `JOBRED01`, `JOBRED02` and `JOBRED03` (no childcare, marriage, pregnancy or childbirth, childcare, children's education…); severance and unemployment benefit (`WROUT*`, `JOBROUT*`) |
@@ -235,7 +235,7 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 | Weekly working hours (main job) | `JOBWH` | 1–10 |
 | Monthly pay (main job), in 10,000 KRW | `JOBSAL` | 1–10, employed women (0 for unpaid family workers) |
 | Regular / non-regular, full / part-time | `WCSEL01`, `WCSEL03` | 1–10, wage workers (`JOBTYPE` = 1) |
-| Workplace childbirth, maternity and parental leave, childcare support | `WCBE05*`, `WCBE07*`, `WCBE08*`, `WCBE14*`, `WCBE15*`, `WCBE21*` (suffix 1 = provided by employer, 2 = respondent benefits) | wage workers |
+| Workplace maternity leave, parental leave, father's parental leave, childcare support | `WCBE05*` (출산휴가), `WCBE07*` (육아휴직, labelled "maternity leave" in English), `WCBE08*`, `WCBE14*`, `WCBE15*`, `WCBE21*` (suffix 1 = provided by employer, 2 = respondent benefits) | wage workers |
 | Maternity-protection awareness/use | `W07MP*` | mostly waves 1–2 |
 | Job change around childbirth | `P16WC*`, `P17WC*` | — |
 | Education | `PP02ED01` (attainment), `PP99ED15` (years) | 1–10 |
@@ -247,7 +247,7 @@ step there while the unweighted ones stay flat. See the D-013 note for the rule 
 | Relationship of each member to the household head (to derive family type) | `HH01RHC*` (existing members), `HH01RHD*` (new members) (household file) | 1–10 |
 | Housework time | `PP08HW*` | 7+ waves |
 | Household income | `HH03TI03` (household file) | 1–10 |
-| Maternity pay / maternity-leave allowance received by the household | `H03SI03H`, `H03SI03R` (household file) | 3 / 4 waves |
+| Maternity-leave pay / parental-leave benefit received by the household | `H03SI03H`, `H03SI03R` (육아휴직급여, labelled "maternity leave allowances" in English) (household file) | 3 / 4 waves |
 | Region | `H00CI01` (household file, 17 cities/provinces) | 1–10 |
 | Moved since the last survey / reason | `H02HS15`, `H02HS15B` (household file) | 9 / 7–10 |
 | Full birth history: date, order, sex of each child | `BTY`, `BTM`, `BTNUM`, `BTSEX` (birth history) | 1–8 |
