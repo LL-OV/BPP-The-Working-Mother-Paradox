@@ -36,6 +36,7 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 | [D-023](#d-023--weekly-hours-one-raw-file-for-the-37-country-and-the-usa-downloads) | Weekly hours: one raw file for the 37-country and the USA downloads | Accepted | 2026-11-21 |
 | [D-024](#d-024--oecd-clean-tables-four-columns-one-series-per-file-short-gaps-filled) | OECD clean tables: four columns, one series per file, short gaps filled | Proposed | 2026-11-23 |
 | [D-025](#d-025--reported-births-pregnancies-without-a-live-birth-count-as-zero) | Reported births: pregnancies without a live birth count as zero | Accepted | 2026-11-23 |
+| [D-028](#d-028--quit-reasons-four-families-read-from-every-job-question) | Quit reasons: four families read from every job question | Accepted | 2026-11-26 |
 
 ---
 
@@ -270,6 +271,15 @@ one: if a decision is replaced, set its status to `Superseded by D-NNN` and link
 - **Consequences:** 449 panel rows go from NaN to a count (NaN rows per wave fall from about 60 to about 15). The panel gains two columns: `pregnancy_reported` (`P15PG01`) and `births_reported`, so the counts can be checked and used without reading the raw person file again. Among the 998 women reporting a live birth in waves 2–8, the birth-history count rises by that number in 95.7% of the cases (the 99.9% of D-019 was over all rows, mostly zeros). Very few births are observed in the transitions 8→9 and 9→10: fewer women report a pregnancy in the source data and married young women leave the panel (figures in `notebooks/klowf/04_klowf_panel.ipynb`, section 3.1).
 - **Source:** `src/wmp/klowf.py` (`reported_births`, `children_ever_born`), `notebooks/klowf/04_klowf_panel.ipynb`.
 - **Correction (2026-11-26, audit of the KLoWF pipeline):** births are dated on the 15th of their month, so a birth in the same month as an interview could fall on the wrong side of it. The birth history says which interview recorded each birth (`WBOD`: her first interview for a retrospective record, or the interval since her previous interview for a new birth; it matches her own report in 1,263 of 1,263 new births). 44 births are dated outside that window: 21 only because of the 15th (they are in the same month as the interview at the edge of the window), and 23 with their month itself outside it (up to three years), where the date and the record disagree. The 21 are now moved to the edge of their window (by 14 days at most) and the 23 are left as dated (`wmp.klowf.history_birth_dates`). Of the 46 births in the same month as an interview that she also reported, 46 are now on the side her report gives (25 before). Among the 998 women reporting a live birth in waves 2–8, the birth-history count now rises by that number in 97.8% of the cases (95.7% before).
+
+## D-028 — Quit reasons: four families read from every job question
+
+- **Date:** 2026-11-26
+- **Status:** Accepted
+- **Context:** Notebook 02 (section 5.2) compares exit rates by the reason for quitting a job. In waves 1–5 the job history asks the reason in a different question for each kind of job (`WRED02` wage jobs, `SRED02` special-type jobs, `NRED01` own business, `NRED02` unpaid family work); in waves 6–8 one question covers every job (`JOBRED`, with `JOBRED02` detailing personal reasons). The first version read only `WRED02` and `JOBRED`, so the 852 quit jobs that answered one of the other questions counted as "reason not given".
+- **Decision:** `wmp.klowf.quit_reasons` gives each quit job (`JOBCENS` 2 or 4) one family, from whichever question it answers (`QUIT_REASON_CODES`): family and children, health or age, workplace or other; "reason not given" if it answers none. `SRED02` has the same 21 codes as `WRED02`. The codes of `NRED01` and `NRED02` were matched to the families by their Korean value labels. A code that is not listed is "other".
+- **Consequences:** Of the 7,132 quit jobs, 357 are left with no reason (1,209 before). No quit job answers more than one question. Exit rates are 9.6–12.8% for every family, against 10.8% for women who did not quit (notebook 02, section 5.2). Any later analysis that groups quit reasons calls this function instead of its own copy.
+- **Source:** `src/wmp/klowf.py` (`QUIT_REASON_CODES`, `quit_reasons`), `notebooks/klowf/02_klowf_attrition.ipynb` (section 5.2), `docs/datasets/klowf_overview.md` (sections 7 and 9), commit `9b2d1bc`.
 
 ---
 
