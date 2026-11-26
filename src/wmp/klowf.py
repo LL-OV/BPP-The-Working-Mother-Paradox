@@ -362,7 +362,7 @@ def spousal_arrangement(person):
     kind = np.select(
         [married & (person["P10LA01"] == 2), married & (person["P10LA01"] == 1),
          person["PP07ML02B"] == 3, person["PP07ML02B"].isin([1, 4, 5])],
-        SPOUSAL_ARRANGEMENTS, default="")
+        SPOUSAL_ARRANGEMENTS, default=None)   # no marital status: missing
     return pd.Series(pd.Categorical(kind, categories=SPOUSAL_ARRANGEMENTS), index=person.index)
 
 
